@@ -1,0 +1,58 @@
+{
+  "$comment": "Plans set on 16 December 2026, as PL_08 specifies, under the three pricing rules: the judgement is never for sale; adding people stays free; plans may unlock capability, never the judgement or the protections. Prices in USD; no plan carries the QuidQuo name.",
+  "version": "2026-12-16",
+  "currency": "USD",
+  "credits_per_dollar": 8,
+  "scheduled_work_rate": 0.5,
+  "pause_at_estimate_multiple": 1.5,
+  "free_assessment": {
+    "id": "free_assessment",
+    "label": "The free assessment",
+    "is_plan": false,
+    "price_monthly": 0,
+    "rule": "One per venture; the way in, never called a plan. Depth follows the stage. Same judge as paid; capped per assessment; ends with each recommended senior's first three tasks drafted, none run until purchase."
+  },
+  "plans": [
+    {
+      "id": "team",
+      "label": "Team",
+      "price_monthly_from": 79,
+      "contains": "Base team plus each recommended senior at its price",
+      "pricing": "base_plus_recommended_seniors"
+    },
+    {
+      "id": "full_team",
+      "label": "Full team",
+      "price_monthly": 499,
+      "contains": "Every senior; stronger working models; priority compute; larger pool; longer runs; early access to released kits",
+      "note": "Stronger working models change the hands, never the judge: score and Finding run on the strongest model on every plan."
+    },
+    {
+      "id": "organisation",
+      "label": "Organisation",
+      "pricing": "per_venture_by_volume",
+      "volume_discount": { "min": 0.30, "max": 0.50, "bands": "set by the founding team" },
+      "governance_monthly": 299,
+      "pilot": { "price": 3000, "days": 90 },
+      "contains": "Per venture by volume; pooled capacity; roll-up; governance layer; pilot"
+    }
+  ],
+  "kits": { "price_monthly": 29, "rule": "A kit equips a senior for a job. Kits sell specialisation, never power or visibility." },
+  "overflow": { "price_per_credit": 0.10, "rule": "Beyond the pool; a money threshold, always confirmed." },
+  "founding_members": {
+    "closed_beta": "free as design partners",
+    "year_one_discount": 0.50,
+    "year_two_discount": 0.25,
+    "applies_to_metered_capacity": false,
+    "entry": "by partner referral; capped cohort per side; numbers open for the founding team"
+  },
+  "rules": [
+    "Nothing is priced on ticket size or capital raised: meter work, never amounts.",
+    "Adding people is always free.",
+    "Match ranking is never for sale.",
+    "Priority means compute only.",
+    "Privacy, compliance and the residency baseline are the same on every plan.",
+    "QuidQuo's own loops are never charged.",
+    "A task is never stopped midway; at the limit: wait, change plan or overflow."
+  ]
+}

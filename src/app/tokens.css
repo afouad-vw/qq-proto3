@@ -1,0 +1,58 @@
+/* Generated from tokens/tokens.json by build/build_tokens.mjs. Do not edit. */
+:root {
+  --qq-carbon: #0A0B0A;
+  --qq-carbon-800: #151714;
+  --qq-carbon-600: #282B26;
+  --qq-bone: #F4F6EE;
+  --qq-bone-line: #D9DDCF;
+  --qq-paper: #FFFFFF;
+  --qq-pale-lime: #E4FFA6;
+  --qq-lime: #C6FF34;
+  --qq-olive: #4C6B0C;
+  --qq-signal-up: #00E5A0;
+  --qq-signal-hold: #FFB020;
+  --qq-signal-down: #FF3B5C;
+  --qq-font-display: 'Sora Variable', Sora, system-ui, sans-serif;
+  --qq-font-text: 'Inter Variable', Inter, system-ui, sans-serif;
+  --qq-font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+  --qq-radius-sm: 4px;
+  --qq-radius-md: 8px;
+  --qq-radius-lg: 16px;
+  --qq-space-1: 4px;
+  --qq-space-2: 8px;
+  --qq-space-3: 12px;
+  --qq-space-4: 16px;
+  --qq-space-6: 24px;
+  --qq-space-8: 32px;
+  --qq-motion-fast: 120ms;
+  --qq-motion-base: 200ms;
+  --qq-motion-slow: 320ms;
+}
+:root, [data-mode="dark"] {
+  --qq-surface: #0A0B0A;
+  --qq-panel: #151714;
+  --qq-border: #282B26;
+  --qq-text: #F4F6EE;
+  --qq-action: #C6FF34;
+  --qq-agent: #E4FFA6;
+  --qq-agent-mark: transparent;
+}
+[data-mode="light"] {
+  --qq-surface: #F4F6EE;
+  --qq-panel: #FFFFFF;
+  --qq-border: #D9DDCF;
+  --qq-text: #0A0B0A;
+  --qq-action: #4C6B0C;
+  --qq-agent: #0A0B0A;
+  --qq-agent-mark: #E4FFA6;
+}
+@media (prefers-color-scheme: light) { :root:not([data-mode="dark"]) {
+  --qq-surface: #F4F6EE;
+  --qq-panel: #FFFFFF;
+  --qq-border: #D9DDCF;
+  --qq-text: #0A0B0A;
+  --qq-action: #4C6B0C;
+  --qq-agent: #0A0B0A;
+  --qq-agent-mark: #E4FFA6;
+} }
+@media (prefers-reduced-motion: reduce) { :root { --qq-motion-fast: 0ms; --qq-motion-base: 0ms; --qq-motion-slow: 0ms; } }

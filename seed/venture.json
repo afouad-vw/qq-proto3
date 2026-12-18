@@ -1,0 +1,2909 @@
+{
+ "$comment": "Canonical seed for the prototype (Prototype Brief v1.1, section 7 and X1). Built to the sample-venture fact sheet in Landing Page Brief v2.2. Every screen reads it through the typed contract, never directly. All names are invented. Amounts in USD. Time is counted in days from the invitation (day 1), never calendar dates.",
+ "label": "Illustrative example. Not a real venture's data.",
+ "schema_version": "1.0.0",
+ "chapters": [
+  {
+   "id": "day1",
+   "title": "Day 1",
+   "day": 1,
+   "screens": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "key_moments": [
+    "agent_handoff",
+    "team_forms"
+   ]
+  },
+  {
+   "id": "week1",
+   "title": "Week 1",
+   "day": 8,
+   "screens": [
+    "S7",
+    "S8",
+    "S9"
+   ],
+   "key_moments": [
+    "first_morning_briefing",
+    "confirmation"
+   ]
+  },
+  {
+   "id": "month3",
+   "title": "Month 3",
+   "day": 90,
+   "screens": [
+    "S10",
+    "S16"
+   ],
+   "key_moments": []
+  },
+  {
+   "id": "raise",
+   "title": "The raise",
+   "day": 160,
+   "screens": [
+    "S11",
+    "S12",
+    "S13"
+   ],
+   "key_moments": [
+    "seal_and_check_page",
+    "waiting_on_other_side"
+   ]
+  },
+  {
+   "id": "close",
+   "title": "The close",
+   "day": 270,
+   "screens": [
+    "S11",
+    "S14"
+   ],
+   "key_moments": [
+    "confirmation"
+   ]
+  },
+  {
+   "id": "between",
+   "title": "Between rounds",
+   "day": 330,
+   "screens": [
+    "S14",
+    "S15",
+    "S10"
+   ],
+   "key_moments": []
+  }
+ ],
+ "venture": {
+  "id": "ven_sanad",
+  "name": "Sanad",
+  "status": "in_formation",
+  "company_formed": false,
+  "description": "A cold-chain record for pharmaceutical distributors",
+  "home_market": "EG",
+  "city": "Cairo",
+  "expansion_markets": [
+   "SA",
+   "AE"
+  ],
+  "stage": "building",
+  "stage_label": "Building",
+  "stage_evidence": "A prototype tested with three operators, median 74 seconds per handover",
+  "price": {
+   "amount": 20,
+   "currency": "USD",
+   "unit": "vehicle",
+   "period": "month"
+  },
+  "market": {
+   "counted": {
+    "units": 9000,
+    "unit": "vehicles",
+    "countries": 3,
+    "annual_value": 2200000,
+    "currency": "USD"
+   },
+   "wider_regional_annual_value": 29000000,
+   "deck_claim": {
+    "annual_value": 7000000,
+    "basis": "all logistics spend"
+   },
+   "correction": "The deck says USD 7M (all logistics spend); counted, it is USD 2.2M"
+  },
+  "traction": {
+   "paid_pilots": [
+    {
+     "id": "pilot_1",
+     "amount": 1800,
+     "currency": "USD",
+     "renewed": false
+    },
+    {
+     "id": "pilot_2",
+     "amount": 1800,
+     "currency": "USD",
+     "renewed": false
+    }
+   ],
+   "interviews": 11,
+   "subscribers": 0
+  },
+  "raise": {
+   "round": "pre_seed",
+   "target": 400000,
+   "currency": "USD"
+  },
+  "brand_exists": false
+ },
+ "parties": [
+  {
+   "id": "pty_nour",
+   "name": "Nour Halim",
+   "kind": "person",
+   "is_user": true
+  },
+  {
+   "id": "pty_hany",
+   "name": "Hany Adly",
+   "kind": "person",
+   "is_user": true
+  },
+  {
+   "id": "pty_salma",
+   "name": "Salma Fathy",
+   "kind": "person",
+   "is_user": false,
+   "capture_route": "proxy"
+  },
+  {
+   "id": "pty_inv_mariam",
+   "name": "Mariam Sobhy",
+   "kind": "person",
+   "is_user": false,
+   "counterparty_of": "ven_sanad"
+  },
+  {
+   "id": "pty_inv_basalt",
+   "name": "Basalt Seed Fund",
+   "kind": "organisation",
+   "is_user": false,
+   "counterparty_of": "ven_sanad"
+  },
+  {
+   "id": "pty_inv_tarek",
+   "name": "Tarek Mansour",
+   "kind": "person",
+   "is_user": false,
+   "counterparty_of": "ven_sanad"
+  }
+ ],
+ "memberships": [
+  {
+   "id": "mem_nour",
+   "party": "pty_nour",
+   "venture": "ven_sanad",
+   "role": "founder",
+   "commitment": "full_time",
+   "equity_intended": 0.5,
+   "domain": "domain",
+   "access": "owner",
+   "rhythm": {
+    "morning_briefing": true,
+    "realtime": "when_it_touches_the_case",
+    "weekly_summary": [
+     "Market"
+    ]
+   }
+  },
+  {
+   "id": "mem_hany",
+   "party": "pty_hany",
+   "venture": "ven_sanad",
+   "role": "founder",
+   "commitment": "part_time_to_month_6",
+   "equity_intended": 0.35,
+   "domain": "technical",
+   "access": "member",
+   "rhythm": {
+    "morning_briefing": true,
+    "realtime": "when_it_touches_the_case",
+    "weekly_summary": []
+   }
+  },
+  {
+   "id": "mem_salma",
+   "party": "pty_salma",
+   "venture": "ven_sanad",
+   "role": "founder",
+   "commitment": "unknown",
+   "equity_intended": 0.15,
+   "access": "none_until_invited",
+   "note": "Recorded by proxy: nothing evaluative is written about her (F_01)."
+  }
+ ],
+ "processing_activities": [
+  {
+   "id": "pa_onboarding",
+   "purpose": "Onboarding the founding team",
+   "lawful_basis": "contract"
+  },
+  {
+   "id": "pa_assessment",
+   "purpose": "The free assessment",
+   "lawful_basis": "contract"
+  },
+  {
+   "id": "pa_counterparties",
+   "purpose": "Investors logged by the founder",
+   "lawful_basis": "legitimate_interest",
+   "flag": "counsel_at_onboarding"
+  },
+  {
+   "id": "pa_improvement",
+   "purpose": "Improving QuidQuo's agents",
+   "lawful_basis": "consent",
+   "default": "off"
+  }
+ ],
+ "consents": [
+  {
+   "membership": "mem_nour",
+   "improvement_permission": false,
+   "asked_on_day": 1
+  },
+  {
+   "membership": "mem_hany",
+   "improvement_permission": false,
+   "asked_on_day": 1
+  }
+ ],
+ "agents": [
+  {
+   "id": "aether",
+   "name": "Aether",
+   "tier": "orchestrator",
+   "exposure": "user_addressable",
+   "autonomy": "routes_only",
+   "version": "1.0.0"
+  },
+  {
+   "id": "identity",
+   "name": "Identity",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "high_on_questions_escalates_access",
+   "version": "1.0.0"
+  },
+  {
+   "id": "assessment",
+   "name": "Assessment",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "scores_alone_escalates_disputes",
+   "version": "1.0.0"
+  },
+  {
+   "id": "staffing",
+   "name": "Staffing",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "recommends_never_charges",
+   "version": "1.0.0"
+  },
+  {
+   "id": "build",
+   "name": "Build",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "drafts_alone_escalates_invalidation",
+   "version": "1.0.0"
+  },
+  {
+   "id": "deal_flow",
+   "name": "Deal Flow",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "close_to_deterministic",
+   "version": "1.0.0"
+  },
+  {
+   "id": "deal_terms",
+   "name": "Deal Terms",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "escalates_every_proposal",
+   "version": "1.0.0"
+  },
+  {
+   "id": "investor_relations",
+   "name": "Investor Relations",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "escalates_every_release",
+   "version": "1.0.0"
+  },
+  {
+   "id": "presence",
+   "name": "Presence",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "escalates_everything_that_leaves",
+   "version": "1.0.0"
+  },
+  {
+   "id": "market",
+   "name": "Market",
+   "tier": "senior",
+   "exposure": "user_addressable",
+   "autonomy": "highly_autonomous",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_orchestrator",
+   "name": "Control orchestrator",
+   "tier": "control_plane",
+   "exposure": "internal",
+   "autonomy": "may_pause_never_move",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_qa",
+   "name": "Quality assurance",
+   "tier": "control_plane",
+   "exposure": "internal",
+   "autonomy": "may_pause_never_move",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_eval",
+   "name": "Evaluation",
+   "tier": "control_plane",
+   "exposure": "internal",
+   "autonomy": "may_pause_never_move",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_trust",
+   "name": "Trust and safety",
+   "tier": "control_plane",
+   "exposure": "internal",
+   "autonomy": "may_pause_never_move",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_support",
+   "name": "Support",
+   "tier": "control_plane",
+   "exposure": "through_aether",
+   "autonomy": "answers_platform_questions",
+   "version": "1.0.0"
+  },
+  {
+   "id": "cp_impact",
+   "name": "Impact steward",
+   "tier": "control_plane",
+   "exposure": "internal",
+   "autonomy": "computes_alti",
+   "version": "1.0.0"
+  }
+ ],
+ "assessment": {
+  "id": "asm_1",
+  "venture": "ven_sanad",
+  "depth": "building",
+  "model_version": "strongest-model@seed",
+  "composite": 48,
+  "out_of": 100,
+  "confidence": 0.38,
+  "dimensions": [
+   {
+    "id": "desirability",
+    "score": 55,
+    "confidence": 0.45,
+    "evidence": "own_documents"
+   },
+   {
+    "id": "viability",
+    "score": 36,
+    "confidence": 0.25,
+    "evidence": "own_documents",
+    "held_back": [
+     {
+      "area": "customer_retention",
+      "label": "Held back: not enough evidence yet",
+      "reason": "Neither pilot renewed and there is no subscriber"
+     }
+    ]
+   },
+   {
+    "id": "feasibility",
+    "score": 52,
+    "confidence": 0.42,
+    "evidence": "own_documents"
+   },
+   {
+    "id": "impact",
+    "score": 46,
+    "confidence": 0.35,
+    "evidence": "public_source"
+   }
+  ],
+  "dimension_scores_note": "The fact sheet fixes the composite (48), its confidence (0.38) and one area held back. The four dimension values are seed values chosen to be consistent with them.",
+  "finding": {
+   "id": "fnd_1",
+   "statement": "Nobody has yet paid for the subscription the model sells",
+   "why_it_matters": "The business model rests on a monthly subscription per vehicle; the only payments so far were one-off pilots.",
+   "what_would_change_it": "A renewed pilot, or a first subscriber paying the per-vehicle price.",
+   "evidence": [
+    {
+     "text": "Two paid pilots at USD 1,800 each, neither renewed",
+     "source": "own_documents"
+    },
+    {
+     "text": "No subscriber yet",
+     "source": "own_documents"
+    },
+    {
+     "text": "Counted market of 9,000 vehicles in three countries",
+     "source": "public_source"
+    }
+   ],
+   "model_version": "strongest-model@seed",
+   "sealed": true
+  },
+  "team_preview": [
+   {
+    "senior": "build",
+    "first_three_tasks": [
+     "Rework the market sizing to the counted USD 2.2M",
+     "Draft the expansion plan for Saudi Arabia and the UAE",
+     "Build the financial model on the per-vehicle price"
+    ]
+   },
+   {
+    "senior": "market",
+    "first_three_tasks": [
+     "Watch cold-chain regulation in the three markets",
+     "Track distributors asking for temperature records",
+     "Flag competitors' raises to Deal Flow"
+    ]
+   },
+   {
+    "senior": "presence",
+    "first_three_tasks": [
+     "Draft a post on handover times",
+     "List gatherings for pharmaceutical distributors",
+     "Prepare the founders' public profiles"
+    ]
+   }
+  ],
+  "evidence_rail": [
+   {
+    "text": "Two paid pilots at USD 1,800 each, neither renewed",
+    "source": "own_documents",
+    "grade": "primary"
+   },
+   {
+    "text": "Eleven customer interviews",
+    "source": "own_documents",
+    "grade": "interview"
+   },
+   {
+    "text": "No subscriber yet",
+    "source": "own_documents",
+    "grade": "primary"
+   },
+   {
+    "text": "9,000 vehicles counted in three countries",
+    "source": "public_source",
+    "grade": "supported"
+   },
+   {
+    "text": "Willingness to pay USD 20 per vehicle",
+    "source": "own_documents",
+    "grade": "estimated"
+   },
+   {
+    "text": "Retention after a paid pilot",
+    "source": "own_documents",
+    "grade": "gap"
+   }
+  ],
+  "unscanned": [
+   {
+    "measure": "Revenue retention",
+    "why": "No subscriber yet",
+    "would_fill": "A first subscriber, or a renewed pilot"
+   },
+   {
+    "measure": "Unit economics",
+    "why": "No recurring revenue",
+    "would_fill": "Three months of subscription revenue"
+   }
+  ],
+  "bridge": {
+   "from": {
+    "label": "Deck claim",
+    "value": 7000000,
+    "basis": "All logistics spend"
+   },
+   "to": {
+    "label": "Counted",
+    "value": 2200000,
+    "basis": "9,000 vehicles × USD 20 × 12 months"
+   },
+   "steps": [
+    {
+     "label": "Logistics outside cold chain",
+     "value": -4100000
+    },
+    {
+     "label": "Vehicles outside pharmaceutical distribution",
+     "value": -700000
+    }
+   ]
+  },
+  "steps": [
+   "Founder context read",
+   "Documents inventoried",
+   "Facts extracted",
+   "Absences recorded",
+   "Scored",
+   "Finding gated"
+  ],
+  "low_confidence": {
+   "threshold": 0.4,
+   "statement": "Confidence is 0.38, below 0.40. Assessment stops here and says so: the raise materials stay blocked, and the read is shown as uncertain until more evidence arrives.",
+   "would_raise_it": "A renewed pilot, or connected accounting"
+  }
+ },
+ "subscription": {
+  "venture": "ven_sanad",
+  "plan": "team",
+  "seniors": [
+   "build",
+   "market",
+   "presence"
+  ],
+  "kits": [],
+  "founding_member": true,
+  "price_note": "Team: the base team plus Build, Market and Presence at their working prices, $199 a month (Commercial Plan v0.16, 'Building the investment case'). Individual senior prices are set by the founding team.",
+  "price_monthly_working": 199,
+  "founding_member_credit": 199,
+  "charged_in_closed_beta": 0
+ },
+ "capacity": {
+  "venture": "ven_sanad",
+  "pool_credits": 1592,
+  "used_credits": 214,
+  "units_shown": [
+   "runs",
+   "searches",
+   "documents_read"
+  ],
+  "ledger_sample": [
+   {
+    "run": "run_build_1",
+    "agent": "build",
+    "credits": 18,
+    "mode": "immediate"
+   },
+   {
+    "run": "run_aether_brief_1",
+    "agent": "aether",
+    "credits": 2,
+    "mode": "scheduled"
+   }
+  ]
+ },
+ "briefings": [
+  {
+   "id": "brf_week1",
+   "membership": "mem_nour",
+   "day": 7,
+   "written_by_ai": true,
+   "agent": "aether",
+   "items": [
+    {
+     "agent": "market",
+     "text": "Two Saudi distributors now ask for temperature records at handover."
+    },
+    {
+     "agent": "build",
+     "text": "The expansion plan and financial model updated to match."
+    },
+    {
+     "agent": "assessment",
+     "text": "A renewed pilot would move the held-back read on customer retention."
+    },
+    {
+     "agent": "presence",
+     "text": "A post on handover times, drafted and waiting for you.",
+     "state": "awaiting_approval"
+    }
+   ]
+  },
+  {
+   "id": "brf_day8",
+   "membership": "mem_nour",
+   "day": 8,
+   "written_by_ai": true,
+   "agent": "aether",
+   "quiet": true,
+   "items": []
+  }
+ ],
+ "escalations": [
+  {
+   "id": "esc_1",
+   "day": 7,
+   "agent": "presence",
+   "threshold": "something_leaves_the_platform",
+   "action": "Publish the post on handover times",
+   "state": "awaiting_approval"
+  }
+ ],
+ "deals": [
+  {
+   "id": "deal_mariam",
+   "counterparty": "pty_inv_mariam",
+   "positions": {
+    "founder": {
+     "active": true,
+     "state": "in_conversation"
+    },
+    "investor": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "deal_basalt",
+   "counterparty": "pty_inv_basalt",
+   "positions": {
+    "founder": {
+     "active": true,
+     "state": "in_conversation"
+    },
+    "investor": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "deal_tarek",
+   "counterparty": "pty_inv_tarek",
+   "positions": {
+    "founder": {
+     "active": true,
+     "state": "in_conversation"
+    },
+    "investor": {
+     "active": false
+    }
+   }
+  }
+ ],
+ "permissions": [
+  {
+   "id": "perm_basalt_room",
+   "granted_by": "mem_nour",
+   "to": "pty_inv_basalt",
+   "scope": [
+    "data_room.summary",
+    "data_room.financials"
+   ],
+   "metered": true,
+   "link": "verified",
+   "expires_after_days": 30
+  }
+ ],
+ "seals": [
+  {
+   "id": "seal_finding_1",
+   "subject": "fnd_1",
+   "issued_by": "platform",
+   "service_version": "seal@1",
+   "code": "QQ-SND-0001"
+  },
+  {
+   "id": "seal_room_1",
+   "subject": "data_room_v1",
+   "issued_by": "platform",
+   "service_version": "seal@1",
+   "code": "QQ-SND-0002"
+  },
+  {
+   "id": "seal_room_2",
+   "subject": "financial_plan_v1",
+   "issued_by": "platform",
+   "service_version": "seal@1",
+   "code": "QQ-SND-0003"
+  }
+ ],
+ "capability_flags": {
+  "EG": {
+   "landing": "beta_only",
+   "assessment": "beta_only",
+   "capital_formation": "beta_only",
+   "direct_door": "off",
+   "news_emails": "off"
+  }
+ },
+ "events": [
+  {
+   "seq": 1,
+   "day": 1,
+   "chapter": "day1",
+   "type": "invitation.accepted",
+   "actor": "pty_hany",
+   "activity": "pa_onboarding"
+  },
+  {
+   "seq": 2,
+   "day": 1,
+   "chapter": "day1",
+   "type": "consent.improvement_permission.declined",
+   "actor": "pty_nour",
+   "activity": "pa_improvement"
+  },
+  {
+   "seq": 3,
+   "day": 1,
+   "chapter": "day1",
+   "type": "handoff",
+   "from": "aether",
+   "to": "identity"
+  },
+  {
+   "seq": 4,
+   "day": 1,
+   "chapter": "day1",
+   "type": "onboarding.confirmed",
+   "actor": "pty_hany",
+   "activity": "pa_onboarding"
+  },
+  {
+   "seq": 5,
+   "day": 1,
+   "chapter": "day1",
+   "type": "assessment.scored",
+   "agent": "assessment",
+   "composite": 48,
+   "confidence": 0.38
+  },
+  {
+   "seq": 6,
+   "day": 1,
+   "chapter": "day1",
+   "type": "handoff",
+   "from": "assessment",
+   "to": "staffing",
+   "travels": "capability_need_and_team_preview"
+  },
+  {
+   "seq": 7,
+   "day": 1,
+   "chapter": "day1",
+   "type": "purchase.confirmed",
+   "actor": "pty_nour",
+   "plan": "team",
+   "seniors": [
+    "build",
+    "market",
+    "presence"
+   ]
+  },
+  {
+   "seq": 8,
+   "day": 1,
+   "chapter": "day1",
+   "type": "team.formed"
+  },
+  {
+   "seq": 9,
+   "day": 7,
+   "chapter": "week1",
+   "type": "briefing.written",
+   "briefing": "brf_week1"
+  },
+  {
+   "seq": 10,
+   "day": 7,
+   "chapter": "week1",
+   "type": "run.paused",
+   "escalation": "esc_1"
+  },
+  {
+   "day": 9,
+   "chapter": "month3",
+   "type": "post.published",
+   "escalation": "esc_1",
+   "actor": "pty_nour",
+   "confirmed_by": "pty_nour",
+   "note": "Published after Build dropped the UAE; the post now names Egypt only",
+   "seq": 11
+  },
+  {
+   "seq": 12,
+   "day": 20,
+   "chapter": "month3",
+   "type": "boundary.confirmed",
+   "actor": "pty_nour",
+   "boundary": "Pharmaceutical distributors, Egypt, Saudi Arabia, UAE"
+  },
+  {
+   "seq": 13,
+   "day": 60,
+   "chapter": "month3",
+   "type": "validation.verdict.chosen",
+   "actor": "pty_nour",
+   "verdict": "proceed"
+  },
+  {
+   "seq": 14,
+   "day": 75,
+   "chapter": "month3",
+   "type": "gate.held",
+   "gate": "readiness",
+   "unblocks": "Founders' agreement signed and the entity formed"
+  },
+  {
+   "seq": 15,
+   "day": 85,
+   "chapter": "month3",
+   "type": "pivot",
+   "what_moved": "Target narrowed to distributors serving hospitals",
+   "stale_modules": [
+    "market",
+    "business_model"
+   ]
+  },
+  {
+   "seq": 16,
+   "day": 86,
+   "chapter": "month3",
+   "type": "assessment.rerun",
+   "agent": "assessment",
+   "trigger": "pivot",
+   "note": "Re-scored on the narrowed target",
+   "composite": 48,
+   "confidence": 0.38,
+   "moved": [
+    {
+     "what": "Market size",
+     "from": "USD 2.6M",
+     "to": "USD 2.2M",
+     "class": "revealed",
+     "why": "The narrowed target counted bottom-up"
+    }
+   ],
+   "did_not_move": [
+    {
+     "what": "Customer retention",
+     "class": "structural",
+     "why": "Neither pilot renewed; held back"
+    }
+   ]
+  },
+  {
+   "seq": 17,
+   "day": 87,
+   "chapter": "month3",
+   "type": "staffing.proposal",
+   "agent": "staffing",
+   "trigger": "pivot",
+   "keep": [
+    "build",
+    "market",
+    "presence"
+   ],
+   "add": [],
+   "why": "The narrowed target needs the same team; the raise seniors still wait for confidence 0.40, a signed agreement and a formed company"
+  },
+  {
+   "day": 88,
+   "chapter": "month3",
+   "type": "boundary.confirmed",
+   "actor": "pty_nour",
+   "boundary": "Pharmaceutical distributors serving hospitals, Egypt, Saudi Arabia, UAE",
+   "seq": 18
+  },
+  {
+   "day": 118,
+   "chapter": "raise",
+   "type": "pilot.renewed",
+   "pilot": "pilot_2",
+   "note": "The second pilot renewed for six months",
+   "seq": 19
+  },
+  {
+   "day": 120,
+   "chapter": "raise",
+   "type": "assessment.rerun",
+   "agent": "assessment",
+   "trigger": "pilot_renewed",
+   "composite": 52,
+   "confidence": 0.44,
+   "note": "Re-scored after the second pilot renewed",
+   "moved": [
+    {
+     "what": "Customer retention",
+     "from": "held back",
+     "to": "1 of 2 pilots renewed",
+     "class": "earned",
+     "why": "The second pilot renewed"
+    },
+    {
+     "what": "Confidence",
+     "from": "0.38",
+     "to": "0.44",
+     "class": "earned",
+     "why": "Renewal is primary evidence"
+    }
+   ],
+   "did_not_move": [
+    {
+     "what": "Monthly recurring revenue",
+     "class": "structural",
+     "why": "No subscriber yet; accounting not connected"
+    }
+   ],
+   "seq": 20
+  },
+  {
+   "day": 122,
+   "chapter": "raise",
+   "type": "staffing.proposal",
+   "agent": "staffing",
+   "trigger": "assessment",
+   "keep": [
+    "build",
+    "market",
+    "presence"
+   ],
+   "add": [
+    "deal_flow",
+    "deal_terms",
+    "investor_relations"
+   ],
+   "why": "Confidence now reads 0.44; the raise seniors join once the agreement is signed and the company formed",
+   "seq": 21
+  },
+  {
+   "seq": 22,
+   "day": 130,
+   "chapter": "raise",
+   "type": "agreement.signed",
+   "actor": "pty_nour",
+   "note": "Founders' agreement signed by all three founders"
+  },
+  {
+   "seq": 23,
+   "day": 140,
+   "chapter": "raise",
+   "type": "venture.entity_formed"
+  },
+  {
+   "day": 141,
+   "chapter": "raise",
+   "type": "plan.changed",
+   "actor": "pty_nour",
+   "confirmed_by": "pty_nour",
+   "plan": "full_team",
+   "adds": [
+    "deal_flow",
+    "deal_terms",
+    "investor_relations"
+   ],
+   "note": "The raise seniors staffed, with the agreement signed and the company formed",
+   "seq": 24
+  },
+  {
+   "day": 142,
+   "chapter": "raise",
+   "type": "targets.approved",
+   "actor": "pty_nour",
+   "confirmed_by": "pty_nour",
+   "count": 32,
+   "seq": 25
+  },
+  {
+   "day": 148,
+   "chapter": "raise",
+   "type": "seal.issued",
+   "seal": "seal_room_1",
+   "seq": 26
+  },
+  {
+   "day": 148,
+   "chapter": "raise",
+   "type": "seal.issued",
+   "seal": "seal_room_2",
+   "seq": 27
+  },
+  {
+   "seq": 28,
+   "day": 150,
+   "chapter": "raise",
+   "type": "deal.movement",
+   "deal": "deal_basalt",
+   "to": "data_room_shared",
+   "reason": "fit_confirmed_on_call",
+   "confirmed_by": "pty_nour"
+  },
+  {
+   "seq": 29,
+   "day": 160,
+   "chapter": "raise",
+   "type": "deal.movement",
+   "deal": "deal_tarek",
+   "to": "declined",
+   "reason": "stage_mismatch",
+   "confirmed_by": "pty_nour"
+  },
+  {
+   "seq": 30,
+   "day": 200,
+   "chapter": "close",
+   "type": "deal.movement",
+   "deal": "deal_basalt",
+   "to": "terms",
+   "reason": "terms_received",
+   "confirmed_by": "pty_nour"
+  },
+  {
+   "seq": 31,
+   "day": 240,
+   "chapter": "close",
+   "type": "deal.closed",
+   "deal": "deal_basalt",
+   "milestones": [
+    "terms_agreed",
+    "documents_signed",
+    "funds_received",
+    "receipt_confirmed"
+   ]
+  },
+  {
+   "seq": 32,
+   "day": 240,
+   "chapter": "close",
+   "type": "handoff",
+   "from": "deal_flow",
+   "to": "investor_relations",
+   "travels": "ownership_event_and_new_holder"
+  },
+  {
+   "seq": 33,
+   "day": 270,
+   "chapter": "close",
+   "type": "update.released",
+   "agent": "investor_relations",
+   "sealed": true,
+   "confirmed_by": "pty_nour"
+  },
+  {
+   "day": 300,
+   "chapter": "between",
+   "type": "subscriber.signed",
+   "note": "First subscriber at USD 20 per vehicle per month",
+   "seq": 34
+  },
+  {
+   "seq": 35,
+   "day": 330,
+   "chapter": "between",
+   "type": "assessment.rerun",
+   "agent": "assessment",
+   "note": "Re-scored after the round and the first subscriber",
+   "composite": 61,
+   "confidence": 0.52,
+   "moved": [
+    {
+     "what": "Composite",
+     "from": 52,
+     "to": 61,
+     "class": "earned",
+     "why": "A closed round and a first paying subscriber"
+    },
+    {
+     "what": "Confidence",
+     "from": "0.44",
+     "to": "0.52",
+     "class": "earned",
+     "why": "A paying subscriber is primary evidence"
+    }
+   ],
+   "did_not_move": [
+    {
+     "what": "Payback",
+     "class": "structural",
+     "why": "One subscriber is too few to read it"
+    },
+    {
+     "what": "Gross margin",
+     "class": "structural",
+     "why": "Accounting is not connected yet"
+    }
+   ]
+  }
+ ],
+ "notice": {
+  "version": "notice-1.0",
+  "holder": "QuidQuo",
+  "why": "To run your venture's team: onboarding, the assessment and the work you ask for.",
+  "links": [
+   {
+    "label": "Your rights",
+    "href": "#rights"
+   },
+   {
+    "label": "How long we keep data",
+    "href": "#retention"
+   },
+   {
+    "label": "Who processes it",
+    "href": "#processors"
+   }
+  ],
+  "walls": [
+   {
+    "role": "Founders (Nour, Hany)",
+    "sees": "The whole venture record"
+   },
+   {
+    "role": "Salma (recorded by proxy, not yet invited)",
+    "sees": "Nothing until invited"
+   },
+   {
+    "role": "Investors you log",
+    "sees": "Only what you grant, section by section, by verified link"
+   },
+   {
+    "role": "QuidQuo's agents",
+    "sees": "This venture only, one run at a time"
+   }
+  ]
+ },
+ "invitation": {
+  "from": "Nour Halim",
+  "venture": "Sanad",
+  "sent_to": "hany@example.com",
+  "logins": [
+   "Google",
+   "LinkedIn",
+   "Email",
+   "Existing QuidQuo login"
+  ]
+ },
+ "onboarding": {
+  "script": [
+   {
+    "who": "aether",
+    "text": "Good morning, Hany. I'm Aether, Sanad's chief of staff. I'll coordinate your team and keep you briefed. First, the people: Identity will take you through who is building Sanad."
+   },
+   {
+    "who": "handoff",
+    "from": "aether",
+    "to": "identity",
+    "text": "Aether introduces Identity"
+   },
+   {
+    "who": "identity",
+    "text": "Hello, Hany. Are you building Sanad alone, or with other people?"
+   },
+   {
+    "who": "member",
+    "text": "With Nour and Salma."
+   },
+   {
+    "who": "identity",
+    "text": "Thank you. I've added both. Salma isn't here, so I'll record what you tell me about her role and nothing about her character. Three plain questions, once: is the split signed, what happens if someone leaves, and who decides at a deadlock?"
+   },
+   {
+    "who": "member",
+    "text": "Not signed yet. We haven't agreed leaver terms. Nour decides on product, I decide on tech."
+   },
+   {
+    "who": "identity",
+    "text": "Recorded as you said it. I'll raise the unsigned split with Nour separately, never in front of either of you. Last thing: how should your team pace its updates?"
+   }
+  ],
+  "three_questions": [
+   {
+    "q": "Is the split signed?",
+    "a": "Not yet"
+   },
+   {
+    "q": "What happens if someone leaves?",
+    "a": "Not agreed"
+   },
+   {
+    "q": "Who decides at a deadlock?",
+    "a": "Nour on product, Hany on technology"
+   }
+  ],
+  "equity": [
+   {
+    "party": "pty_nour",
+    "share": 0.5,
+    "vesting": "4 years, 1-year cliff (intended)"
+   },
+   {
+    "party": "pty_hany",
+    "share": 0.35,
+    "vesting": "4 years, 1-year cliff (intended)"
+   },
+   {
+    "party": "pty_salma",
+    "share": 0.15,
+    "vesting": "Not discussed",
+    "note": "recorded by proxy"
+   }
+  ],
+  "presets": [
+   "Building",
+   "Raising",
+   "A quiet month"
+  ],
+  "chosen_preset": "Building",
+  "divergence": {
+   "note": "Identity noticed that you and a co-founder describe the deadlock rule differently. It is raised with each of you separately, never in front of either of you.",
+   "visible_to": "each founder, separately"
+  },
+  "profiles": [
+   {
+    "party": "pty_nour",
+    "role": "Domain, full time",
+    "background": "Pharmaceutical distribution operations",
+    "source": "Evidenced · company registry"
+   },
+   {
+    "party": "pty_hany",
+    "role": "Technical, part time to month 6",
+    "background": "Logistics software engineering",
+    "source": "Stated by the founder"
+   },
+   {
+    "party": "pty_salma",
+    "role": "Not yet described",
+    "background": "Recorded by proxy",
+    "source": "Stated by Nour"
+   }
+  ],
+  "captures": {
+   "shifts": {
+    "read": 5,
+    "of": 5,
+    "from": "the same four to six character answers, never asked directly",
+    "shown": "Recorded, read by Identity, never shown on any seat"
+   },
+   "character": {
+    "answers": 5,
+    "shown": "Recorded, held privately for Identity and Staffing, never shown on any seat"
+   },
+   "weekly_framework_read": "Every Monday, Identity re-reads the founders' profiles against the week's work and tells Aether what changed",
+   "collaborators": [
+    {
+     "party": "pty_nour",
+     "role": "Founder, domain",
+     "access": "Owner"
+    },
+    {
+     "party": "pty_hany",
+     "role": "Founder, technical",
+     "access": "Member"
+    },
+    {
+     "party": "pty_salma",
+     "role": "Founder, not yet described",
+     "access": "None until invited"
+    }
+   ],
+   "confirmer": "pty_hany"
+  }
+ },
+ "staffing": {
+  "recommended": {
+   "plan": "team",
+   "seniors": [
+    "build",
+    "market",
+    "presence"
+   ],
+   "price": 199,
+   "pool": 1592
+  },
+  "gaps": [
+   {
+    "gap": "Investment case incomplete",
+    "answer": "agent",
+    "who": "Build"
+   },
+   {
+    "gap": "Market evidence in Saudi Arabia and the UAE",
+    "answer": "agent",
+    "who": "Market"
+   },
+   {
+    "gap": "Credibility with distributors and investors",
+    "answer": "agent",
+    "who": "Presence"
+   },
+   {
+    "gap": "A signed founders' agreement",
+    "answer": "person",
+    "who": "A lawyer (counsel-cleared templates only)"
+   },
+   {
+    "gap": "Temperature-sensor integration",
+    "answer": "kit",
+    "who": "Build with the Integrations kit, later"
+   }
+  ],
+  "why_not_higher": "Full team adds the raise seniors (Deal Flow, Deal Terms, Investor Relations). Their materials are blocked below confidence 0.40, and Sanad reads 0.38.",
+  "why_not_lower": "Without Build the investment case does not move, and the held-back read stays held back.",
+  "raise_conditions": [
+   "Confidence of at least 0.40",
+   "The founders' agreement signed",
+   "The company formed"
+  ],
+  "dispute": null,
+  "capacity_estimate": {
+   "credits_per_month": 1180,
+   "of_pool": 1592,
+   "units": {
+    "runs": 96,
+    "searches": 240,
+    "documents_read": 60
+   }
+  },
+  "faq": [
+   {
+    "q": "Do I need a plan?",
+    "a": "No. The free assessment is the way in. A plan staffs your team."
+   },
+   {
+    "q": "What if I run out?",
+    "a": "Your team finishes the task in hand, then you choose: wait, change plan, or overflow at $0.10 a credit."
+   },
+   {
+    "q": "Can I cancel?",
+    "a": "Yes. Your team stands down at no charge; your record is kept and Aether's weekly note continues."
+   },
+   {
+    "q": "What about refunds?",
+    "a": "Refunds follow the consumer law of your market."
+   }
+  ],
+  "ask_aether": [
+   {
+    "q": "Why Team and not Full team?",
+    "a": "Full team adds Deal Flow, Deal Terms and Investor Relations. Their materials stay blocked below confidence 0.40, so you would pay for seniors who cannot work yet."
+   },
+   {
+    "q": "What changes if the assessment moves?",
+    "a": "Staffing re-runs on every new assessment. Once confidence reaches 0.40 and the company is formed, it recommends the raise seniors."
+   },
+   {
+    "q": "Is the judge different on Full team?",
+    "a": "No. The score and the Finding run on the strongest model on every plan. Full team changes the hands, never the judge."
+   }
+  ],
+  "rule": {
+   "raise_seniors": [
+    "deal_flow",
+    "deal_terms",
+    "investor_relations"
+   ],
+   "min_confidence": 0.4,
+   "needs": [
+    "agreement_signed",
+    "company_formed"
+   ]
+  },
+  "compare": [
+   {
+    "group": "Who works",
+    "rows": [
+     [
+      "Aether, the briefing, Identity, Assessment, Staffing",
+      "Included",
+      "Included",
+      "Included per venture"
+     ],
+     [
+      "Recommended seniors",
+      "Each at its price",
+      "All nine",
+      "As each venture's plan"
+     ]
+    ]
+   },
+   {
+    "group": "How hard they work",
+    "rows": [
+     [
+      "Working models",
+      "Standard",
+      "Stronger",
+      "As each venture's plan"
+     ],
+     [
+      "Compute",
+      "Standard",
+      "Priority",
+      "As each venture's plan"
+     ],
+     [
+      "Pool and run length",
+      "Sized to the price",
+      "Larger pool, longer runs",
+      "Pooled across ventures"
+     ]
+    ]
+   },
+   {
+    "group": "What never changes",
+    "rows": [
+     [
+      "The judge behind the score",
+      "Strongest model",
+      "Strongest model",
+      "Strongest model"
+     ],
+     [
+      "Privacy, compliance, residency",
+      "Same",
+      "Same",
+      "Same"
+     ],
+     [
+      "Adding people",
+      "Free",
+      "Free",
+      "Free"
+     ]
+    ]
+   }
+  ],
+  "overflow_cap": 400,
+  "what_if_confidence": 0.45,
+  "dispute_note_none": "No dispute is open on the assessment. If one were, nothing would be recommended until it was settled."
+ },
+ "vital_signs": [
+  {
+   "id": "desirability",
+   "label": "Desirability",
+   "value": 55,
+   "confidence": 0.45
+  },
+  {
+   "id": "viability",
+   "label": "Viability",
+   "value": 36,
+   "confidence": 0.25
+  },
+  {
+   "id": "feasibility",
+   "label": "Feasibility",
+   "value": 52,
+   "confidence": 0.42
+  },
+  {
+   "id": "impact",
+   "label": "Impact",
+   "value": 46,
+   "confidence": 0.35
+  },
+  {
+   "id": "readiness",
+   "label": "Readiness",
+   "value": null,
+   "unknown": "Not yet known: needs the founders' agreement and a confidence of 0.40 against the pre-seed bar"
+  },
+  {
+   "id": "runway",
+   "label": "Runway",
+   "value": null,
+   "unknown": "Not yet known: connect accounting to read burn and cash"
+  }
+ ],
+ "runs": [
+  {
+   "id": "run_build_1",
+   "agent": "build",
+   "task": "Rework the market sizing to the counted USD 2.2M",
+   "state": "done",
+   "specialists": [
+    "Market research specialist",
+    "Spreadsheet specialist"
+   ],
+   "provenance": "Deck v3 · public vehicle registries",
+   "credits": 18
+  },
+  {
+   "id": "run_build_2",
+   "agent": "build",
+   "task": "Draft the expansion plan for Saudi Arabia and the UAE",
+   "state": "working",
+   "doing": "Reading the two distributors' tender rules",
+   "specialists": [
+    "Market research specialist"
+   ],
+   "provenance": "Market's handoff, day 6",
+   "credits": 12
+  },
+  {
+   "id": "run_market_1",
+   "agent": "market",
+   "task": "Track distributors asking for temperature records",
+   "state": "working",
+   "doing": "Checking three curated sources",
+   "specialists": [],
+   "provenance": "Curated sources",
+   "credits": 4,
+   "parallel": true
+  },
+  {
+   "id": "run_presence_1",
+   "agent": "presence",
+   "task": "Draft a post on handover times",
+   "state": "paused",
+   "threshold": "something_leaves_the_platform",
+   "specialists": [
+    "Copy specialist"
+   ],
+   "provenance": "Prototype test, 74 seconds median",
+   "credits": 3
+  }
+ ],
+ "hmi": {
+  "member": "mem_nour",
+  "reading": 0.62,
+  "label": "Human–Machine Index",
+  "note": "Share of active days where the team's work moved the case and you confirmed it. Formula open, set from closed-beta data.",
+  "confidence": 0.3,
+  "provenance": "Session events and the seed's run records, Week 1",
+  "active_day": "A day on which at least one agent's work reached a member and the member confirmed, declined or corrected it",
+  "days": {
+   "active": 5,
+   "of": 7
+  }
+ },
+ "handoffs": [
+  {
+   "from": "market",
+   "to": "build",
+   "what": "Saudi tender rules ask for temperature records",
+   "day": 6
+  },
+  {
+   "from": "assessment",
+   "to": "staffing",
+   "what": "Capability need and team preview",
+   "day": 1
+  }
+ ],
+ "direct_door": {
+  "senior": "build",
+  "script": [
+   {
+    "who": "member",
+    "text": "Build, drop the UAE from the expansion plan for now."
+   },
+   {
+    "who": "build",
+    "text": "Understood. The UAE section is paused, not deleted. One thing first: Presence is drafting a post that mentions the UAE."
+   },
+   {
+    "who": "notice",
+    "to": "aether",
+    "text": "Immediate notice to Aether: a redirect touches Presence's draft in flight."
+   },
+   {
+    "who": "build",
+    "text": "The expansion plan now covers Saudi Arabia only. Summary sent to Aether."
+   },
+   {
+    "who": "summary",
+    "to": "aether",
+    "text": "Summary on completion: expansion plan narrowed to Saudi Arabia; UAE paused; Presence draft flagged."
+   }
+  ],
+  "off_script": "I would revise the plan section you named and stop before anything leaves the platform or changes the price.",
+  "escalations": [
+   {
+    "match": [
+     "delete",
+     "remove",
+     "erase"
+    ],
+    "answer": "Deleting the record is a request to Aether and Support, confirmed by you, never done by Build. I've passed it on; you'll get a confirmation card that names what goes and what the law asks us to keep."
+   },
+   {
+    "match": [
+     "publish",
+     "post",
+     "send",
+     "email"
+    ],
+    "answer": "Anything that leaves the platform stops for your confirmation. I can draft it; it goes out only when you confirm."
+   },
+   {
+    "match": [
+     "price",
+     "pricing",
+     "charge"
+    ],
+    "answer": "A price change is your decision. I'd draft the change and its effect on the financial plan, then stop for your confirmation."
+   },
+   {
+    "match": [
+     "investor",
+     "raise",
+     "deal"
+    ],
+    "answer": "Deal Flow owns the raise, and deal states move only with your confirmation. I'll hand this to Deal Flow through Aether."
+   }
+  ],
+  "notice_after": 3,
+  "summary_after": 5,
+  "aether_view": {
+   "notice": "Immediate notice: a redirect touches Presence's draft",
+   "summary": "Summary on completion: plan narrowed to Saudi Arabia"
+  }
+ },
+ "modules": [
+  {
+   "id": "orientation",
+   "label": "Orientation",
+   "status": "confirmed",
+   "tier": "primary",
+   "next": "—",
+   "gate": "Market boundary confirmed by the founder",
+   "depends_on": []
+  },
+  {
+   "id": "knowledge",
+   "label": "Knowledge curation",
+   "status": "done",
+   "tier": "supported",
+   "next": "Add the two pilot contracts",
+   "depends_on": [
+    "orientation"
+   ]
+  },
+  {
+   "id": "problem",
+   "label": "Problem definition",
+   "status": "done",
+   "tier": "interview",
+   "next": "—",
+   "depends_on": [
+    "orientation",
+    "knowledge"
+   ]
+  },
+  {
+   "id": "ideation",
+   "label": "Ideation",
+   "status": "done",
+   "tier": "interview",
+   "next": "—",
+   "depends_on": [
+    "problem"
+   ]
+  },
+  {
+   "id": "ai_validation",
+   "label": "AI validation",
+   "status": "done",
+   "tier": "simulated",
+   "next": "Opens real-world validation; decides nothing",
+   "simulated": true,
+   "depends_on": [
+    "ideation"
+   ]
+  },
+  {
+   "id": "real_validation",
+   "label": "Real-world validation",
+   "status": "awaiting_founder",
+   "tier": "interview",
+   "next": "Choose the verdict",
+   "verdict_options": [
+    "Proceed",
+    "Pivot",
+    "Persevere with changes",
+    "Stop"
+   ],
+   "depends_on": [
+    "ai_validation"
+   ]
+  },
+  {
+   "id": "market",
+   "label": "Market assessment",
+   "status": "stale",
+   "tier": "supported",
+   "next": "Re-run after the pivot",
+   "methods": [
+    {
+     "name": "Top-down",
+     "value": 2600000
+    },
+    {
+     "name": "Bottom-up",
+     "value": 2200000
+    }
+   ],
+   "disagreement": "Top-down counts refrigerated vans outside pharmaceutical work",
+   "depends_on": [
+    "real_validation"
+   ]
+  },
+  {
+   "id": "business_model",
+   "label": "Business model and strategy",
+   "status": "stale",
+   "tier": "estimated",
+   "next": "Re-run after the pivot",
+   "depends_on": [
+    "market"
+   ]
+  },
+  {
+   "id": "financial",
+   "label": "Financial plan",
+   "status": "draft",
+   "tier": "estimated",
+   "next": "Connect accounting",
+   "metrics": [
+    {
+     "name": "Burn multiple",
+     "value": null,
+     "unknown": "Needs connected accounting"
+    },
+    {
+     "name": "Gross margin",
+     "value": null,
+     "unknown": "No recurring revenue"
+    },
+    {
+     "name": "Payback",
+     "value": null,
+     "unknown": "No subscriber yet"
+    }
+   ],
+   "depends_on": [
+    "business_model",
+    "market"
+   ]
+  },
+  {
+   "id": "investment",
+   "label": "Investment readiness",
+   "status": "blocked",
+   "tier": "gap",
+   "next": "Blocked",
+   "unblock": [
+    "Sign the founders' agreement",
+    "Form the company",
+    "Raise confidence to 0.40 (a renewed pilot would do it)"
+   ],
+   "depends_on": [
+    "financial",
+    "business_model",
+    "market"
+   ]
+  }
+ ],
+ "pipeline": {
+  "states": [
+   "Contact logged",
+   "In conversation",
+   "Data room shared",
+   "Terms",
+   "Closed",
+   "Declined"
+  ],
+  "reasons": [
+   "fit_confirmed_on_call",
+   "asked_for_materials",
+   "stage_mismatch",
+   "sector_out_of_mandate",
+   "timing",
+   "terms_received"
+  ],
+  "blocked_until": [
+   "Founders' agreement signed",
+   "Company formed"
+  ],
+  "contact_fields": [
+   "Name",
+   "Organisation",
+   "Role",
+   "How you met",
+   "Notice given"
+  ],
+  "link": {
+   "purpose": "Pre-seed review",
+   "scope": [
+    "Summary",
+    "Financial plan"
+   ],
+   "expires_after_days": 30,
+   "opened": [
+    "Summary (day 151)"
+   ],
+   "shared_on_day": 150
+  },
+  "state_ids": [
+   "contact_logged",
+   "in_conversation",
+   "data_room_shared",
+   "terms",
+   "closed",
+   "declined"
+  ],
+  "contact_options": {
+   "How you met": [
+    "Introduction",
+    "Event",
+    "They reached out",
+    "Founder outreach"
+   ],
+   "Role": [
+    "Partner",
+    "Associate",
+    "Angel",
+    "Programme manager"
+   ]
+  },
+  "short_link": "qq.example/c/QQ-SND-0002"
+ },
+ "data_room": {
+  "sections": [
+   {
+    "id": "summary",
+    "label": "Summary",
+    "granted": true,
+    "sealed": "QQ-SND-0002"
+   },
+   {
+    "id": "financials",
+    "label": "Financial plan",
+    "granted": true,
+    "sealed": "QQ-SND-0003"
+   },
+   {
+    "id": "cap_table",
+    "label": "Ownership",
+    "granted": false
+   },
+   {
+    "id": "contracts",
+    "label": "Pilot contracts",
+    "granted": false
+   }
+  ],
+  "optins": [
+   {
+    "label": "News from QuidQuo",
+    "default": false
+   },
+   {
+    "label": "Tell me when investors can join",
+    "default": false
+   }
+  ]
+ },
+ "seal_check": {
+  "code": "QQ-SND-0002",
+  "results": [
+   "authentic_and_unchanged",
+   "altered",
+   "superseded",
+   "withdrawn",
+   "unknown"
+  ],
+  "shown": "authentic_and_unchanged",
+  "issued_on_day": 148,
+  "origin": "Sanad, issued by the QuidQuo platform",
+  "evidence": "Two pilots and eleven interviews on record"
+ },
+ "investor_relations": {
+  "milestones": [
+   "Terms agreed",
+   "Documents signed",
+   "Funds received",
+   "Receipt confirmed by the founders"
+  ],
+  "holdings": [
+   {
+    "event": "Instrument issued",
+    "holder": "Basalt Seed Fund",
+    "amount": 400000,
+    "day": 240
+   }
+  ],
+  "monthly_recap": [
+   "The round closed on day 240 with Basalt Seed Fund",
+   "The second pilot renewed on day 118 for six months",
+   "Expansion plan: Saudi Arabia, hospital distributors first"
+  ],
+  "update": {
+   "title": "Update to holders, month 1",
+   "sealed": true,
+   "tracking": "none"
+  },
+  "year_in_review": [
+   "Day 1: the team formed",
+   "Day 85: the pivot to hospital distributors",
+   "Day 118: the second pilot renewed",
+   "Day 141: the raise seniors joined",
+   "Day 240: the round closed",
+   "Day 300: the first subscriber",
+   "Day 330: reassessed at 61, confidence 0.52"
+  ],
+  "closing_frame": "Basalt Seed Fund opened Sanad's Sealed summary on day 151 as an outsider. When investors join in the next release, Basalt joins on its own side, with its own team, and the same record is there."
+ },
+ "intelligence": [
+  {
+   "text": "Two Saudi distributors now ask for temperature records at handover",
+   "source": "Gulf Pharma Logistics Review (fictional)",
+   "day": 6,
+   "why": "Your customers in Saudi Arabia"
+  },
+  {
+   "text": "A regional cold-chain operator announced a seed round",
+   "source": "Regional Venture Wire (fictional)",
+   "day": 145,
+   "why": "Sent to Deal Flow: a competitor's raise"
+  },
+  {
+   "text": "Egypt's drug authority consults on transport temperature rules",
+   "source": "Official gazette summary (fictional)",
+   "day": 300,
+   "why": "Sent to Build: a regulation"
+  }
+ ],
+ "presence": {
+  "page": {
+   "title": "Sanad: a cold-chain record for pharmaceutical distributors",
+   "access": "Public; investors see more only by verified link"
+  },
+  "drafts": [
+   {
+    "text": "Median 74 seconds per handover across three operators in Egypt and the UAE.",
+    "state": "awaiting_approval",
+    "revised": "Median 74 seconds per handover across three operators in Egypt."
+   }
+  ],
+  "reverse_paths": [
+   "Unpublish",
+   "Edit and republish",
+   "Delete the page"
+  ]
+ },
+ "workspace": {
+  "knowledge": [
+   {
+    "name": "Deck v3",
+    "state": "active"
+   },
+   {
+    "name": "Pilot contract, operator A",
+    "state": "active"
+   },
+   {
+    "name": "Deck v2",
+    "state": "archived"
+   }
+  ],
+  "connectors": [
+   {
+    "name": "Accounting",
+    "scope": "Read invoices and bank feeds",
+    "write": "Always ask",
+    "risky": "Off",
+    "status": "Not connected"
+   },
+   {
+    "name": "Email",
+    "scope": "Draft only; sending asks first",
+    "write": "Always ask",
+    "risky": "Off",
+    "status": "Connected"
+   },
+   {
+    "name": "Calendar",
+    "scope": "Read free and busy",
+    "write": "Always ask",
+    "risky": "Off",
+    "status": "Connected"
+   }
+  ],
+  "rhythm_agents": [
+   "Aether",
+   "Build",
+   "Market",
+   "Presence"
+  ],
+  "rhythm_options": [
+   "Real-time",
+   "Daily",
+   "Weekly",
+   "Off"
+  ],
+  "access_review": [
+   {
+    "who": "Nour Halim",
+    "kind": "Member",
+    "access": "Owner"
+   },
+   {
+    "who": "Hany Adly",
+    "kind": "Member",
+    "access": "Member"
+   },
+   {
+    "who": "Basalt Seed Fund",
+    "kind": "Permission",
+    "access": "Summary and Financial plan, 30 days",
+    "from_day": 150
+   },
+   {
+    "who": "Email",
+    "kind": "Connector",
+    "access": "Draft only"
+   },
+   {
+    "who": "Calendar",
+    "kind": "Connector",
+    "access": "Read free and busy"
+   }
+  ],
+  "help": {
+   "case": "Billing question",
+   "status": "Answered by Support through Aether",
+   "team_contact": "A person from the QuidQuo team replies through Aether within one working day"
+  },
+  "ventures": [
+   {
+    "name": "Sanad",
+    "state": "Living"
+   },
+   {
+    "name": "A second venture in formation",
+    "state": "Seed"
+   }
+  ],
+  "org_rollup": {
+   "name": "An accelerator cohort (illustrative)",
+   "ventures": [
+    {
+     "name": "Sanad",
+     "credits": 214
+    },
+    {
+     "name": "Venture B",
+     "credits": 530
+    },
+    {
+     "name": "Venture C",
+     "credits": 88
+    }
+   ],
+   "pooled_credits": {
+    "used": 832,
+    "pool": 3000
+   },
+   "cohorts": [
+    {
+     "name": "Cohort 1",
+     "ventures": 2,
+     "credits": 744
+    },
+    {
+     "name": "Cohort 2",
+     "ventures": 1,
+     "credits": 88
+    }
+   ],
+   "governance": {
+    "roles": [
+     [
+      "Programme manager",
+      "Sees the roll-up; never venture data"
+     ],
+     [
+      "Venture owner",
+      "Full access to their own venture"
+     ]
+    ],
+    "audit": [
+     [
+      "Day 92",
+      "Programme manager approved the Accounting connector for Cohort 1"
+     ],
+     [
+      "Day 95",
+      "Venture B's owner added a member"
+     ]
+    ],
+    "connector_approval": "New connectors need the programme's approval before any venture in the cohort can add them"
+   }
+  },
+  "rhythm_defaults": {
+   "Aether": "Daily",
+   "Build": "Daily",
+   "Market": "Weekly",
+   "Presence": "Real-time"
+  }
+ },
+ "control_plane": {
+  "agents": [
+   {
+    "id": "cp_orchestrator",
+    "owner": "The CTO"
+   },
+   {
+    "id": "cp_qa",
+    "owner": "The CTO"
+   },
+   {
+    "id": "cp_eval",
+    "owner": "The CTO"
+   },
+   {
+    "id": "cp_trust",
+    "owner": "The CTO"
+   },
+   {
+    "id": "cp_support",
+    "owner": "The CTO"
+   },
+   {
+    "id": "cp_impact",
+    "owner": "The CTO"
+   }
+  ],
+  "pause": {
+   "agent": "cp_trust",
+   "run": "run_venture_b_presence",
+   "reason": "Draft described the venture as checked by QuidQuo",
+   "reviewer": "Karim",
+   "appeal_to": "Fouad",
+   "venture": "Venture B (illustrative, in the cohort)"
+  },
+  "reviews": [
+   {
+    "output": "Sanad Finding",
+    "grade": "Good",
+    "by": "Karim",
+    "case_added": true
+   },
+   {
+    "output": "Expansion plan draft",
+    "grade": "Needs work",
+    "by": "Fouad",
+    "case_added": true
+   }
+  ],
+  "improvement_permission_note": "Outputs from other ventures appear here only if that venture granted the improvement permission. Sanad did not."
+ },
+ "received_terms": {
+  "from": "Basalt Seed Fund",
+  "instrument": "Convertible instrument",
+  "day": 200,
+  "provisions": [
+   {
+    "name": "Valuation cap",
+    "read": "Within the range seen for pre-seed cold-chain software in the region",
+    "flag": null
+   },
+   {
+    "name": "Discount",
+    "read": "Market standard",
+    "flag": null
+   },
+   {
+    "name": "Pro-rata right",
+    "read": "Common at this stage",
+    "flag": null
+   },
+   {
+    "name": "Most-favoured-nation clause",
+    "read": "Common; check how it interacts with later instruments",
+    "flag": "question"
+   },
+   {
+    "name": "Information rights",
+    "read": "Monthly updates requested; heavier than usual at pre-seed",
+    "flag": "question"
+   }
+  ],
+  "dilution_note": "Shown through the next round: each founder's intended share after conversion, from the ownership events, never typed in.",
+  "counsel_questions": [
+   "Does the most-favoured-nation clause reach instruments issued after this one?",
+   "Can information rights move to quarterly after the first year?"
+  ],
+  "conversion": {
+   "holder": "Basalt Seed Fund",
+   "stake_on_conversion": 0.1
+  }
+ },
+ "base_team_tasks": [
+  {
+   "agent": "aether",
+   "tasks": [
+    "Write the first morning briefing",
+    "Set each member's rhythm from the pace you chose",
+    "Route the team's first tasks"
+   ]
+  },
+  {
+   "agent": "identity",
+   "tasks": [
+    "Raise the unsigned split with each founder, separately",
+    "Invite Salma when Nour says so",
+    "Re-read the profiles on Monday"
+   ]
+  },
+  {
+   "agent": "assessment",
+   "tasks": [
+    "Watch for evidence that would move the held-back read",
+    "Re-score when a pilot renews",
+    "Keep the model version on every score"
+   ]
+  },
+  {
+   "agent": "staffing",
+   "tasks": [
+    "Re-run the recommendation on every new assessment",
+    "Watch the raise conditions",
+    "Size the pool against the month's work"
+   ]
+  }
+ ],
+ "rhythm_settings": {
+  "quiet_hours": {
+   "from": "22:00",
+   "to": "07:00",
+   "rule": "Nothing arrives in quiet hours except a threshold item, held for the morning unless it cannot wait"
+  },
+  "per_event": [
+   {
+    "event": "Something needs your confirmation",
+    "setting": "Real-time"
+   },
+   {
+    "event": "A run finishes",
+    "setting": "In the briefing"
+   },
+   {
+    "event": "Intelligence item",
+    "setting": "Weekly"
+   },
+   {
+    "event": "The other side acts on a deal",
+    "setting": "Real-time"
+   }
+  ],
+  "stood_down_note": "If the team stands down, Aether's weekly note continues: one short note a week, what changed in the record, no work run."
+ },
+ "fx": {
+  "as_of": "illustrative rates for the sample",
+  "per_usd": {
+   "EGP": 48.5,
+   "SAR": 3.75,
+   "AED": 3.67
+  },
+  "currency_by_market": {
+   "EG": "EGP",
+   "SA": "SAR",
+   "AE": "AED"
+  }
+ },
+ "venture_file": {
+  "sections": [
+   {
+    "n": 1,
+    "name": "Identity",
+    "by": "F_01",
+    "status": "confirmed",
+    "items": [
+     [
+      "Founders",
+      "Three: Nour Halim, Hany Adly, Salma Fathy (by proxy)"
+     ]
+    ]
+   },
+   {
+    "n": 2,
+    "name": "Venture Assessment",
+    "by": "F_02",
+    "status": "done"
+   },
+   {
+    "n": 3,
+    "name": "Ideation",
+    "by": "F_03O, F_03K, F_03B, F_03C, F_03D",
+    "status": "done"
+   },
+   {
+    "n": 4,
+    "name": "Market Context",
+    "by": "F_04A, F_04V",
+    "status": "stale"
+   },
+   {
+    "n": 5,
+    "name": "Strategic Context",
+    "by": "F_04B1, F_04B2",
+    "status": "stale"
+   },
+   {
+    "n": 6,
+    "name": "Tactical Context",
+    "by": "F_04C1 to F_04C8, F_05C",
+    "status": "draft"
+   },
+   {
+    "n": 7,
+    "name": "Financial Context",
+    "by": "F_04D",
+    "status": "draft"
+   },
+   {
+    "n": 8,
+    "name": "Brand",
+    "by": "F_05A",
+    "status": "draft",
+    "items": [
+     [
+      "Brand",
+      "Not started. Presence uses the working name, Sanad"
+     ]
+    ]
+   },
+   {
+    "n": 9,
+    "name": "Product",
+    "by": "F_05B",
+    "status": "done"
+   },
+   {
+    "n": 10,
+    "name": "Performance",
+    "by": "F_07",
+    "status": "draft",
+    "items": [
+     [
+      "Monthly recurring revenue",
+      "Not yet known. Connect accounting to read it"
+     ]
+    ]
+   },
+   {
+    "n": 11,
+    "name": "Investment Assets",
+    "by": "F_06A, F_06B, F_06C, F_06D, F_06F, F_06G, F_06H",
+    "status": "blocked"
+   },
+   {
+    "n": 12,
+    "name": "Venture Scoring",
+    "by": "F_06E",
+    "status": "done"
+   },
+   {
+    "n": 13,
+    "name": "Investor Relations",
+    "by": "F_09",
+    "status": "draft"
+   },
+   {
+    "n": 14,
+    "name": "Market Intelligence",
+    "by": "F_08",
+    "status": "done",
+    "items": [
+     [
+      "Feed",
+      "Live on S15, from three curated sources"
+     ]
+    ]
+   },
+   {
+    "n": 15,
+    "name": "Presence",
+    "by": "F_10",
+    "status": "draft"
+   }
+  ],
+  "ideation": {
+   "opportunities": [
+    "Temperature records at handover between operators",
+    "Audit-ready logs for hospital tenders",
+    "Spoilage claims between distributors and carriers"
+   ],
+   "problems": [
+    {
+     "text": "Temperature records are lost at handover between operators",
+     "checks": [
+      [
+       "Evidence of the problem",
+       "11 interviews"
+      ],
+      [
+       "Who has it",
+       "Pharmaceutical distributors"
+      ],
+      [
+       "Cost of the problem",
+       "Spoiled stock and lost tenders"
+      ],
+      [
+       "Current workaround",
+       "Paper logs and WhatsApp photos"
+      ]
+     ],
+     "passed": 4,
+     "shortlisted": true
+    },
+    {
+     "text": "Drivers falsify temperature logs",
+     "checks": [
+      [
+       "Evidence of the problem",
+       "None: one founder's view"
+      ],
+      [
+       "Who has it",
+       "Not established"
+      ],
+      [
+       "Cost of the problem",
+       "Not established"
+      ],
+      [
+       "Current workaround",
+       "Spot checks"
+      ]
+     ],
+     "passed": 1,
+     "shortlisted": false,
+     "blocked": "Blocked: no supporting evidence. It fails three of four checks"
+    }
+   ],
+   "thesis": [
+    [
+     "Who",
+     "Pharmaceutical distributors in Egypt, Saudi Arabia and the UAE"
+    ],
+    [
+     "Problem",
+     "Temperature records are lost at handover"
+    ],
+    [
+     "Why now",
+     "Hospital tenders now ask for handover records"
+    ],
+    [
+     "Solution",
+     "A shared cold-chain record, written at each handover"
+    ],
+    [
+     "Why us",
+     "A founder from distribution operations and one from logistics software"
+    ]
+   ],
+   "ai_recommendations": [
+    {
+     "id": "r1",
+     "text": "Interview two hospital procurement leads before pricing",
+     "effect": "Adds buyer evidence to real-world validation"
+    },
+    {
+     "id": "r2",
+     "text": "Drop the carriers segment for now",
+     "effect": "Narrows the boundary"
+    },
+    {
+     "id": "r3",
+     "text": "Test a per-handover price beside per-vehicle",
+     "effect": "Adds a pricing question"
+    }
+   ],
+   "ai_conclusion": "Simulated personas support the handover problem and are split on price. This opens real-world validation; it decides nothing.",
+   "checks_total": 4
+  },
+  "strategic": {
+   "price_label": "Indicative",
+   "price_note": "USD 20 per vehicle per month, on interview evidence, which caps it as indicative",
+   "kill_criteria": [
+    "No pilot renews by month 9",
+    "Fewer than two distributors accept a paid pilot in Saudi Arabia by month 12"
+   ],
+   "runway_check": "Checked month by month against the financial plan (section 07)",
+   "phase_1": "All three founders: Nour on distribution, Hany on the product, Salma's role to be described",
+   "founders_agreement": "Where founders describe a term differently, Identity raises it with each founder privately; it is never shown here"
+  },
+  "tactical": {
+   "som_read": "Read from Market Context: USD 2.2M a year. Commercial reads it and never writes it",
+   "growth_tactics": {
+    "active": [
+     "Pilots with two operators",
+     "Hospital tender partners",
+     "Distributor referrals",
+     "Founder-led sales in Riyadh",
+     "A handover-times post"
+    ],
+    "cap": 5
+   },
+   "operations_tasks": {
+    "count": 18,
+    "cap": 20
+   },
+   "legal": [
+    [
+     "Founders",
+     "Three"
+    ],
+    [
+     "Lawful basis for operator data",
+     "Contract, for counsel to confirm"
+    ],
+    [
+     "Cross-border transfer",
+     "Data leaving Egypt for Saudi Arabia: transfer permit, for counsel"
+    ],
+    [
+     "Data protection officer",
+     "To appoint before real operator data flows"
+    ]
+   ],
+   "org": [
+    {
+     "role": "Build, Market and Presence agents",
+     "owner": "The CTO",
+     "trigger": "From purchase"
+    },
+    {
+     "role": "Head of sales, Saudi Arabia",
+     "owner": "Nour Halim",
+     "trigger": "When two Saudi pilots are paid"
+    },
+    {
+     "role": "Second engineer",
+     "owner": "Hany Adly",
+     "trigger": "When the raise closes"
+    }
+   ],
+   "north_star": "Vehicles under a live cold-chain record",
+   "kpis": {
+    "count": 24,
+    "cap": 30
+   },
+   "includes_impact": "Impact: spoiled doses avoided, from operator records",
+   "metrics_2026": [
+    [
+     "Capital efficiency",
+     "Burn multiple, once revenue exists"
+    ],
+    [
+     "Durable retention",
+     "Pilot renewals, then net revenue retention"
+    ],
+    [
+     "Unit economics",
+     "Gross margin and payback per vehicle"
+    ],
+    [
+     "Clean traction",
+     "Paid vehicles, not signed letters"
+    ]
+   ]
+  },
+  "financial": {
+   "som": 2200000,
+   "year3_revenue": 900000,
+   "corrected_at_source": "The strategy's USD 4.55M year-3 figure is corrected at source to USD 0.9M, so the teaser and the terms read one figure",
+   "monthly_burn": 28000,
+   "cash_after_raise": 430000,
+   "scenarios": [
+    {
+     "name": "Base",
+     "burn": 28000,
+     "revenue_from_month": 7
+    },
+    {
+     "name": "Downside: revenue three months late",
+     "burn": 28000,
+     "revenue_from_month": 10
+    },
+    {
+     "name": "Severe: no revenue",
+     "burn": 28000,
+     "revenue_from_month": null
+    }
+   ],
+   "metrics": [
+    [
+     "Burn multiple",
+     "Not yet known",
+     "Needs connected accounting"
+    ],
+    [
+     "Gross margin",
+     "Not yet known",
+     "No recurring revenue"
+    ],
+    [
+     "Payback",
+     "Not yet known",
+     "No subscriber yet"
+    ]
+   ],
+   "revenue_ramp_per_month": 1000,
+   "metrics_by_event": {
+    "subscriber.signed": {
+     "Payback": "One subscriber is too few to read it",
+     "Gross margin": "Read from accounting once connected; one subscriber so far"
+    }
+   }
+  },
+  "product": {
+   "mode": "Mode A",
+   "mode_note": "The Build Kit handed out for an external build, the default",
+   "participants": 5,
+   "participants_needed": 5,
+   "threshold": "Median handover under 90 seconds (measured 74)"
+  },
+  "investment": {
+   "stage_bar": {
+    "stages": [
+     "1",
+     "2",
+     "2B",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "labels": {
+     "1": "Onboarding",
+     "2": "Assessment",
+     "2B": "Team and capacity",
+     "3": "Ideation",
+     "4": "Business context",
+     "5": "Product and brand",
+     "6": "Investment readiness"
+    },
+    "at": "4",
+    "needs": "5",
+    "needs_confidence": 0.7,
+    "confidence": 0.38,
+    "needs_composite": 55,
+    "composite": 48,
+    "needs_pnl": true,
+    "pnl": false,
+    "round_bar": "Pre-seed",
+    "round_bar_items": [
+     [
+      "Founder-market fit",
+      "Met: a founder from distribution operations"
+     ],
+     [
+      "Speed of execution",
+      "Met: prototype tested with three operators in week 6"
+     ],
+     [
+      "A sharp problem definition",
+      "Met: shortlisted on four of four checks"
+     ],
+     [
+      "Early customer pull",
+      "Missing: neither pilot renewed"
+     ]
+    ],
+    "round_bar_by_event": {
+     "pilot.renewed": [
+      "Early customer pull",
+      "Met: the second pilot renewed"
+     ]
+    }
+   },
+   "documents": [
+    {
+     "id": "F_06A",
+     "name": "Investor materials (deck and memo)",
+     "version": "2",
+     "owner": "Build",
+     "order": "Traction first: problem, traction, market, product, team, ask",
+     "state": "blocked"
+    },
+    {
+     "id": "F_06B",
+     "name": "Valuation",
+     "version": "2",
+     "owner": "Build",
+     "state": "blocked"
+    },
+    {
+     "id": "F_06C",
+     "name": "Data room",
+     "version": "2",
+     "owner": "Build",
+     "state": "draft"
+    },
+    {
+     "id": "F_06G",
+     "name": "Exit strategy",
+     "version": "2",
+     "owner": "Deal Terms",
+     "state": "draft"
+    },
+    {
+     "id": "F_06H",
+     "name": "Terms and conversion",
+     "version": "2",
+     "owner": "Deal Terms",
+     "state": "draft",
+     "pool": "12%, sized from the hiring plan"
+    }
+   ],
+   "rounds": [
+    {
+     "round": "Option pool",
+     "dilution": 0.12
+    },
+    {
+     "round": "Pre-seed, on conversion",
+     "dilution": 0.1
+    },
+    {
+     "round": "Seed",
+     "dilution": 0.2
+    }
+   ],
+   "rounds_note": "Illustrative: the pool from the hiring plan, the pre-seed instrument as received, a seed round at a typical dilution. Counsel confirms before any figure is used outside",
+   "strategy": {
+    "latest_start": "Day 120, to close before runway falls under six months",
+    "window": "Eight weeks, concentrated",
+    "target_list": {
+     "count": 32,
+     "min": 30,
+     "rule": "Organisations first; partners only in their professional role, from what their firm publishes, with sources; approved by the founder"
+    },
+    "targets_sample": [
+     {
+      "name": "Basalt Seed Fund",
+      "fit": "Pre-seed cold-chain and logistics software, from the fund's published portfolio"
+     },
+     {
+      "name": "An Egyptian healthtech angel network (illustrative)",
+      "fit": "Published focus on pharmaceutical supply"
+     },
+     {
+      "name": "A Saudi logistics corporate venture arm (illustrative)",
+      "fit": "Published mandate in cold chain"
+     }
+    ],
+    "meeting_deck": "Blocked with the deck"
+   }
+  }
+ },
+ "coverage": {
+  "stages": [
+   "No idea yet",
+   "Idea",
+   "Building",
+   "Early revenue",
+   "Between rounds"
+  ],
+  "current": "Building",
+  "rows": [
+   {
+    "metric": "Willingness to pay",
+    "by_stage": [
+     "—",
+     "Interviews",
+     "USD 20 per vehicle per month",
+     "Paid price",
+     "Paid price"
+    ],
+    "source": "Interviews",
+    "confidence": 0.4,
+    "usd": 20,
+    "by_event": {
+     "subscriber.signed": "USD 20 per vehicle per month, paid by one subscriber"
+    }
+   },
+   {
+    "metric": "Pilot retention",
+    "by_stage": [
+     "—",
+     "—",
+     "0 of 2 renewed",
+     "Renewals",
+     "Net revenue retention"
+    ],
+    "source": "Own documents",
+    "confidence": 0.8,
+    "by_event": {
+     "pilot.renewed": "1 of 2 renewed"
+    }
+   },
+   {
+    "metric": "Cost per learning milestone",
+    "by_stage": [
+     "—",
+     "—",
+     "USD 1,700 per validated assumption",
+     "—",
+     "—"
+    ],
+    "source": "Estimated from founder time and spend",
+    "confidence": 0.3,
+    "usd": 1700
+   },
+   {
+    "metric": "Monthly recurring revenue",
+    "by_stage": [
+     "—",
+     "—",
+     "Not yet known",
+     "From accounting",
+     "From accounting"
+    ],
+    "source": "Connect accounting to read it",
+    "confidence": null,
+    "by_event": {
+     "subscriber.signed": "First subscriber; amount from accounting once connected"
+    }
+   }
+  ],
+  "markets": [
+   "EG",
+   "SA",
+   "AE"
+  ],
+  "business_model": "B2B subscription, per vehicle"
+ },
+ "rhythm_presets": {
+  "Building": {
+   "Aether": "Daily",
+   "Build": "Daily",
+   "Market": "Daily",
+   "Presence": "Weekly"
+  },
+  "Raising": {
+   "Aether": "Daily",
+   "Build": "Daily",
+   "Market": "Daily",
+   "Presence": "Daily",
+   "Deal Flow": "Real-time",
+   "Investor Relations": "Real-time"
+  },
+  "A quiet month": {
+   "Aether": "Weekly",
+   "Build": "Weekly",
+   "Market": "Daily",
+   "Presence": "Daily"
+  }
+ }
+}

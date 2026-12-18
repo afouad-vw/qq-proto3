@@ -1,0 +1,146 @@
+{
+  "gates": [
+    {
+      "Gate": "End of Onboarding",
+      "Why": "The constraint set governs everything downstream",
+      "Owner": "Identity"
+    },
+    {
+      "Gate": "End of Venture Assessment",
+      "Why": "Depth, stage classification and baseline drive the whole path",
+      "Owner": "Assessment"
+    },
+    {
+      "Gate": "Purchase: plan, seniors, kits, capacity",
+      "Why": "Every charge is the founder's commercial decision, never an agent's. Staffing never completes a payment.",
+      "Owner": "Staffing"
+    },
+    {
+      "Gate": "validation.real.verdict",
+      "Why": "Kill / pivot / proceed is a founder decision, taken on real-world results. The AI validation verdict opens real-world validation; it decides nothing.",
+      "Owner": "Build › Validation"
+    },
+    {
+      "Gate": "Entry to Business model & strategy",
+      "Why": "Committing to build against this concept",
+      "Owner": "Build"
+    },
+    {
+      "Gate": "Invalidating completed work, or changing the venture's direction",
+      "Why": "Build says which work becomes obsolete and waits",
+      "Owner": "Build"
+    },
+    {
+      "Gate": "Any pricing change",
+      "Why": "Cascades wider than any other single field",
+      "Owner": "Build › Tactical plan"
+    },
+    {
+      "Gate": "brand_assets.logo.selected",
+      "Why": "The founder wears the mark in every meeting for years. The agent scores, shortlists and recommends — it does not select.",
+      "Owner": "Build › Brand"
+    },
+    {
+      "Gate": "brand_assets.palette.selected",
+      "Why": "Same reason, and it cannot be set before the logo.",
+      "Owner": "Build › Brand"
+    },
+    {
+      "Gate": "Before any investor-facing artifact leaves",
+      "Why": "Nothing investor-facing auto-publishes. It leaves with the QuidQuo Seal, issued by the platform, never by an agent.",
+      "Owner": "Build › Investment readiness"
+    },
+    {
+      "Gate": "Any deal state movement",
+      "Why": "Deal state is the founder's assertion about reality. Deal Flow proposes; a person confirms.",
+      "Owner": "Deal Flow"
+    },
+    {
+      "Gate": "Any document or data-room section shared, and to whom",
+      "Why": "A Permission is granted by the owner, scoped, metered and revocable",
+      "Owner": "Deal Flow"
+    },
+    {
+      "Gate": "Any terms proposal or counter-proposal; any document sent or signed",
+      "Why": "What is agreed is the founder's decision",
+      "Owner": "Deal Terms"
+    },
+    {
+      "Gate": "Any report or update released; any governance action; any correction to an issued report",
+      "Why": "Holders act on what they receive",
+      "Owner": "Investor Relations"
+    },
+    {
+      "Gate": "Any post, message or invitation; anything mentioning the raise",
+      "Why": "It leaves the platform and cannot be recalled. Publishing is a write ability that asks first (PL_10).",
+      "Owner": "Presence"
+    },
+    {
+      "Gate": "Any write ability on a connected system",
+      "Why": "A write through a connector asks first, with one short-lived, scoped credential per run (PL_10)",
+      "Owner": "The senior using it"
+    },
+    {
+      "Gate": "A threshold reached mid-run",
+      "Why": "The run pauses at that step and shows the confirmation card; it neither guesses nor abandons the work",
+      "Owner": "Every agent"
+    },
+    {
+      "Gate": "Any change to who can see or do what; personal data deletion",
+      "Why": "Access and deletion are obligations, not preferences",
+      "Owner": "Identity"
+    },
+    {
+      "Gate": "Any HARD cascade",
+      "Why": "Regeneration is never silent",
+      "Owner": "Aether"
+    },
+    {
+      "Gate": "Any CONTRADICT",
+      "Why": "By definition needs human judgment",
+      "Owner": "Aether"
+    }
+  ],
+  "thresholds": [
+    {
+      "Trigger": "Money is committed or charged",
+      "Rule": "Always confirm. No money moves through the platform in any release.",
+      "Why": "No remedy and no ambiguity"
+    },
+    {
+      "Trigger": "Something leaves the platform",
+      "Rule": "Always confirm — every message, document and recipient",
+      "Why": "It cannot be recalled"
+    },
+    {
+      "Trigger": "The action is irreversible",
+      "Rule": "Always confirm",
+      "Why": "The difference between a mistake and a problem"
+    },
+    {
+      "Trigger": "Deal state changes",
+      "Rule": "Always confirm",
+      "Why": "The founder's assertion, not an inference"
+    },
+    {
+      "Trigger": "Confidence is low",
+      "Rule": "Confirm, and say why",
+      "Why": "A hedged answer that looks confident is worse than an honest question"
+    },
+    {
+      "Trigger": "Two seniors disagree",
+      "Rule": "Surface to the founder. Aether does not arbitrate within a domain.",
+      "Why": "A silently resolved conflict is a decision nobody made"
+    },
+    {
+      "Trigger": "Two people in the same team disagree",
+      "Rule": "Surface to them. Aether does not choose between people.",
+      "Why": "Authority comes from each person's role in their membership"
+    },
+    {
+      "Trigger": "The founder corrected this before",
+      "Rule": "Confirm, and reference the earlier correction",
+      "Why": "Repeating a corrected mistake loses trust fastest"
+    }
+  ]
+}

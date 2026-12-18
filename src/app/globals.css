@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-surface: var(--qq-surface);
+  --color-panel: var(--qq-panel);
+  --color-border: var(--qq-border);
+  --color-text: var(--qq-text);
+  --color-action: var(--qq-action);
+  --color-agent: var(--qq-agent);
+  --color-up: var(--qq-signal-up);
+  --color-hold: var(--qq-signal-hold);
+  --color-down: var(--qq-signal-down);
+  --font-display: var(--qq-font-display);
+  --font-sans: var(--qq-font-text);
+  --font-mono: var(--qq-font-mono);
+}
+
+html { background: var(--qq-surface); color: var(--qq-text); font-family: var(--qq-font-text); }
+:focus-visible { outline: 2px solid var(--qq-action); outline-offset: 2px; }
+
+/* The agent voice: Pale Lime text on dark; on light, Carbon on a Pale Lime highlight (AA on Bone and white). */
+.text-agent { background: var(--qq-agent-mark); border-radius: 3px; padding: 0 2px; }
+
+/* Legal pages: readable prose from the drafts. */
+.legal h2 { font-family: var(--qq-font-display); font-size: 1.25rem; margin-top: 1.5rem; }
+.legal p, .legal li { margin-top: 0.5rem; line-height: 1.6; }
+.legal ul { list-style: disc; padding-left: 1.25rem; }
+.legal table { width: 100%; margin-top: 0.75rem; font-size: 0.9rem; border-collapse: collapse; }
+.legal th, .legal td { border-top: 1px solid var(--qq-border); padding: 0.4rem 0.5rem 0.4rem 0; text-align: left; vertical-align: top; }
+.legal a { text-decoration: underline; }
+[dir="rtl"] .legal th, [dir="rtl"] .legal td { text-align: right; padding: 0.4rem 0 0.4rem 0.5rem; }
+[dir="rtl"] .legal ul { padding-left: 0; padding-right: 1.25rem; }
+/* Landing: still frames crossfade between twin states; a slow pulse marks agents at work. Both stop with reduced motion. */
+@keyframes qq-fade { from { opacity: 0; } to { opacity: 1; } }
+.qq-crossfade { animation: qq-fade var(--qq-motion-slow) ease-out both; }
+@keyframes qq-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+.qq-pulse { animation: qq-pulse 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .qq-crossfade, .qq-pulse { animation: none; } }
+/* Grid items never force the page wider than the screen; wide content scrolls inside its own box. */
+.grid > * { min-width: 0; }

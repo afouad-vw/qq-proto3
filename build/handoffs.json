@@ -1,0 +1,82 @@
+{
+  "handoffs": [
+    {
+      "from": "Assessment",
+      "to": "Staffing",
+      "when": "Scores locked",
+      "travels": "The capability need and the team preview. Never the reasoning behind a score.",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Build › Investment readiness",
+      "to": "Deal Flow",
+      "when": "Readiness gate passes",
+      "travels": "The materials, the fundraising strategy and the data room sections, by reference",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Deal Flow",
+      "to": "Deal Terms",
+      "when": "Terms are negotiated",
+      "travels": "The deal and its counterpart. Deal Terms owns what is agreed; Deal Flow keeps where it stands",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Deal Flow",
+      "to": "Investor Relations",
+      "when": "A deal closes (funds received, confirmed by the recipient)",
+      "travels": "The ownership event and the new holder",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Investor Relations",
+      "to": "Deal Flow",
+      "when": "A holder shows interest in a follow-on or the next round",
+      "travels": "The holder and the interest, as a new deal",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Aether",
+      "to": "Support (Control Plane)",
+      "when": "A platform question: account, billing, how things work",
+      "travels": "The question. Venture questions stay with the seniors",
+      "source": "Aether Orchestration"
+    },
+    {
+      "from": "Market",
+      "to": "The owning senior",
+      "when": "An item or event touches a senior's domain (a competitor's raise to Deal Flow, a regulation to Build)",
+      "travels": "The item, its reason and citation, and why it matters to that senior",
+      "source": "Handoffs and Rhythm"
+    },
+    {
+      "from": "Presence",
+      "to": "Deal Flow",
+      "when": "A contact after a gathering, or an investor who engages with published copy",
+      "travels": "A Scouting Contact with its provenance",
+      "source": "Handoffs and Rhythm"
+    },
+    {
+      "from": "Staffing",
+      "to": "Build",
+      "when": "After purchase, the first three tasks of each staffed senior",
+      "travels": "The team preview, now approved to run",
+      "source": "Handoffs and Rhythm"
+    },
+    {
+      "from": "Aether",
+      "to": "Support (Control Plane)",
+      "when": "A platform question (account, billing, how things work)",
+      "travels": "The question, through Aether; Support answers, Aether relays",
+      "source": "Handoffs and Rhythm"
+    },
+    {
+      "from": "Any senior",
+      "to": "Aether",
+      "when": "Completion of direct-door work, or a redirect touching work in flight",
+      "travels": "A completion summary, or an immediate notice (PL_06)",
+      "source": "Handoffs and Rhythm"
+    }
+  ],
+  "rhythm": "Aether writes each member's morning briefing as its one scheduled run, summarising what is already in the feed; real-time messages when an event touches the case; the weekly summary for anything set to weekly; the monthly recap and the year in review. Rhythm settings sit on each membership, per agent and per event. No setting reaches a threshold (Roster and Orchestration v1.9, section 6.1; PL_02)."
+}

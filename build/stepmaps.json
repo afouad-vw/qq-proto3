@@ -1,0 +1,3190 @@
+{
+  "F_01_Founder_Onboarding": [
+    {
+      "step": "1",
+      "action": "Open with context, not questions. Explain what this is for and roughly how long.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Ask the team question: alone, or with other people? Branch on the answer.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Where there is a team: build the roster — name, role, relationship, commitment, equity, vesting — and create a Party and a Membership for each person.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Set a capture_route per founder. Offer to invite the DIRECT ones by email.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Ask the three uncomfortable questions once, plainly, reason first: signed split, what happens if someone leaves, who decides at a deadlock.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Offer connections and uploads. State scope, correction rights, and that declining costs nothing.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6b",
+      "action": "Ask the improvement permission — once, plainly, off by default, separate from everything required. See sheet 12.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Capture from whatever was supplied, per founder. Map to sections 1–3.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Present everything captured in ONE confirmation step.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Record any divergence between a correction and its source.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Run coverage check per section, per founder.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Sections 1–2: ask what's missing, then the open follow-ups.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Section 3: ask the hands-on distinction and the two demonstrative questions.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Section 4: select 4–6 character questions from the bank using the branching table. Generate the domain scenario from their industry, stage, strength and tightest constraint.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "13b",
+      "action": "Listen across every answer for attribution, specificity, reversibility awareness and sunk-cost handling.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13c",
+      "action": "Read the five shifts from the same answers. Record state + instance, or unread.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13d",
+      "action": "Use the gentle challenge once, and only on a genuine inconsistency.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13e",
+      "action": "Run the weekly framework live on their actual situation. Give the one-line read back.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Where there is a team: ask each DIRECT founder the disagreement question, separately.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Section 5: recurring problems and the lost-customer question.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Section 6A: walk them from industry down to sector and niche. Then 6B, stating why before the three intrusive questions.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "Run coherence checks as answers arrive.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "17b",
+      "action": "Where two members give conflicting instructions, surface both to both, with who and when.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "18",
+      "action": "Derive the team readings: outcome alignment, capacity, runway floor, shift complementarity.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "19",
+      "action": "Build team.coverage — hands-on skills across all captured founders, against the functions the stated direction needs.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "20",
+      "action": "Assemble constraint_set from direction, exclusions, hard constraints AND team capacity.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "21",
+      "action": "Assemble communication_profile.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "22",
+      "action": "Write a gap for every uncaptured founder, naming the consequence.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "23",
+      "action": "Present the context back as a profile of the team. NO SCORES.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "24",
+      "action": "Queue the deferred character set and remaining character questions for Stages 2–3.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "25",
+      "action": "Members who join later: create the Party and Membership, capture what their role needs, and escalate any access change.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_02B_Tier_Kits_Capacity": [
+    {
+      "step": "1",
+      "action": "Verify assessment.scores status = confirmed and locked.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Record the assessment snapshot reference.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Check for a thesis mismatch against constraint_set.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Check composite against the viability floor.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Map business_stage to a default team.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Apply the four override conditions.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Build the gap→capability map from registers.gaps and critical_blockers.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7b",
+      "action": "For every gap and every 17B item, decide: agent, kit or person.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Rank priority work by blocking severity.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Test whether gaps concentrate in 1–2 pillars; select kits.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Write why_not_higher and why_not_lower.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Identify up to 2 alternative teams with fit notes.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Resolve entitlements from current_package against packages.json.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "12b",
+      "action": "Only after the recommendation is fixed: show how a plan packages it, and any founding-member rate on the plan part.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Present: what the assessment found, what is missing, what closes each gap, what fits, what does not.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Re-run when the assessment changes.",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_02_Venture_Assessment": [
+    {
+      "step": "0",
+      "action": "Set the depth — readiness, idea, building or full — from what exists. Start a venture in formation if there is no idea yet.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "1",
+      "action": "Read principal.* — founder context constrains what is plausible.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Inventory documents. Classify type, rate reliability.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "2a",
+      "action": "At idea and building depth, read public sources through the shared market research specialist.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Extract facts per document type. Record location for every fact.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Record ABSENCES — documents this stage would normally have.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Reconstruct the business profile from evidence.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Compute derived metrics from raw data.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Run every reconciliation check.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Scan for anomalies.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Generate questions from the analysis — reconciliation, then gaps, then context.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Check each against analysis. Drop anything already answered.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Rank by what they unblock. Cap at 10.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Ask in batches of max 3, each stating what it would resolve.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Record each response: answered / document / cannot_answer / no_response.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Re-analyse ONLY newly supplied documents.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Close the loop when the gate passes or no remaining request could make it pass. Proceed regardless of what came back.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Classify business stage against the evidence tests.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "Determine the applicable metric set for that stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "18",
+      "action": "Populate applicable metrics FROM THE ANALYSIS.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "19",
+      "action": "Record every unpopulated applicable metric as a gap.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "20",
+      "action": "Score each populated measure 1–10, rationale citing an analysis item. The per-measure scale is 1–10 throughout; sub-pillar and composite roll up to 0–100.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "21",
+      "action": "Hand to the engine for sub-pillar, pillar, composite, confidence factor.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "22",
+      "action": "Identify critical blockers.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "23",
+      "action": "Derive improvement levers per sub-pillar.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "24",
+      "action": "Check venture against principal.constraint_set.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "24a",
+      "action": "Draft candidate Findings from the analysis: claims specific to this venture's own material.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "24b",
+      "action": "Run the evidence gate on each candidate — all five tests.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "24c",
+      "action": "Pass: write the Finding with its evidence trail and provenance. Fail or no documents: write the generic label and what supplying documents would surface.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "24d",
+      "action": "Derive the capability need: missing roles and skills gaps.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "25",
+      "action": "Assemble the report — sections 01–18, 20, and 21 (the Finding, or the generic-profile notice) — plus the diligence question list.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "26",
+      "action": "Lock scores, recording the model version. Hand off to Staffing (Purchase).",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "27",
+      "action": "After Staffing's draft recommendation: draft the team preview — each recommended senior's first three tasks.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_03B_Problem_Definition": [
+    {
+      "step": "1",
+      "action": "Load market.target_definition and its named segments, the knowledge base, constraint_set, and the assessment analysis and any Finding.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "1b",
+      "action": "Identify 3–8 market opportunities — unmet or poorly served demand — each with evidence and an accessibility note.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Identify candidate problems — up to 12 — from the opportunities, the assessment analysis and Finding, the knowledge base and founder input.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "GATE 1: strip product nouns from each. Rewrite as lived friction or discard.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "GATE 2: mark the five dimensions holds / does_not_hold / unknown, with evidence.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "GATE 3: classify as workflow / identity / leakage / none.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Run the anti-fantasy test — four behaviours, with sources.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Build the five-part thesis for each surviving problem.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Distil the statement: write, halve, halve, test.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Identify the root cause, distinct from the statement.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "List current alternatives, each with a satisfaction score.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Quantify cost_of_problem and cost_of_workaround where possible, method disclosed.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "GATE 4: score five severity axes with the basis for each.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Prioritise the survivors against severity, satisfaction, reach and constraint fit.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Select up to 5. Record exclusion_reason on every unselected problem.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Write unevidenced severity and cost estimates to the assumption register; write unresolved dimensions to gaps.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Present: the selected problems, their severity with the weakest axis named, and what was excluded and why.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_03C_Ideation": [
+    {
+      "step": "1",
+      "action": "Load selected problems with root causes, current alternatives and satisfaction scores.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Find 2–4 global comparables for the problem set, then run the analogue search — four routes, ≥2 analogues per problem.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Generate 6–10 candidates per problem across direct, analogue and inversion.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Name the riskiest assumption for each candidate.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "State how each beats the highest-satisfaction alternative.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Score all six criteria per candidate. Present the top three per problem with scores.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Select one per problem. Record every rejection with its reason.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Run the four coherence tests across the selected set.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Build the synergy map, rating every solution pair.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Write the integrated concept as one sentence.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Build the outcome pyramid — one outcome, 2–4 benefits, features referenced.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Write three value proposition variants using the 10-second formula.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Write elevator pitch, vision and positioning. Run the five tests.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Draft high-level DOWNSTREAM (who / what) and UPSTREAM (how / why).",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Present: one-sentence concept, value proposition, coherence score, weakest link, and the analogue that produced the selected mechanism.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_03D_AI_Validation": [
+    {
+      "step": "1",
+      "action": "Define target audience from market.target_definition's named segments and problem.affected_segments.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Generate 4–6 personas meeting all five spread requirements.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Design the questionnaire across all four blocks.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Run simulation per persona.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Compare simulated problem scores to F_03B severity scores.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Synthesise across personas.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Apply verdict rules.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Confirm the evidence tier stays at 1.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Build the handoff to real-world validation.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Derive strategic recommendations.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Present: the simulated verdict, top 3 findings, the main objection, and what real people must be asked first.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_03K_Knowledge_Curation": [
+    {
+      "step": "1",
+      "action": "On upload: register the document and version; place it in a folder.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Extract figures with location; grade each.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Compare against state; record what changed, by field.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Hand changed fields to FOUNDATION_02; Orientation explains the stale work.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Refresh the gap list against every framework's declared inputs.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Apply folder access at retrieval.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_03O_Orientation": [
+    {
+      "step": "1",
+      "action": "Verify the assessment is locked, or the venture is in formation with a readiness read.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Read scores, excluded measures, capability need, depth and stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Map weaknesses and excluded measures to modules; mark status from state.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Order modules by what unblocks the most, from FOUNDATION_02.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Propose region, industry, market topics and named segments.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Founder confirms the boundary.",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Name the first module and why.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "On any later change: explain the stale work the engine flagged.",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_04A_Market_Assessment": [
+    {
+      "step": "1",
+      "action": "Load Orientation's boundary and named segments, F_03B's opportunities, F_03C's comparables, the AI validation result and any real results from F_04V. Identify what validation contradicted.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Write the market definition at depth inside Orientation's boundary — including what is explicitly outside it.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Retire segments that did not survive validation, with reasons.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Give surviving segments a countable definition and a count with source, then deepen them across all 13 fields.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Score segment attractiveness against the six criteria.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Size with at least two methods, one bottom-up, per segment and in total.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Reconcile the methods.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Establish drivers, trends and challenges at macro and micro level.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Establish seasonality, cyclicality and lead time.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Map the industry value stream, 6–12 stages, with margin captured per stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Derive the stakeholder map, with posture.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Assess market structure — concentration, the five forces, barriers both directions, timing.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Establish the regulatory landscape for every market in scope.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Build the competitive landscape workbook — three tiers, seven categories, scored. The global tier starts from F_03C's comparables.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Compute coverage, whitespace, crowded aspects and the venture's unique set.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "15b",
+      "action": "Re-check the concept's differentiator against the landscape.",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Assess threat per relevant competitor, with an early-warning signal each.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "Extract the introduction shortlist from the global tier.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "18",
+      "action": "Derive positioning axes from validation findings and thin-coverage capabilities.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "19",
+      "action": "Form the attractiveness judgement across the seven dimensions.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "20",
+      "action": "Build three scenarios, each with its trigger.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "21",
+      "action": "State the three to five key uncertainties.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "22",
+      "action": "Assemble the document — opening summary first, conclusion last.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_04B1_Business_Model": [
+    {
+      "step": "1",
+      "action": "Load market.segments and sizing, concept and selected problems, and validation in two columns: real results (F_04V) and simulated results (F_03D).",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Score every candidate segment against the five behavioural filters, with evidence.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Apply the scorecard rule: two or more filters at 1–2 disqualifies.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Write the stop-list: what the venture stops doing to serve the surviving segments properly.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "DOWNSTREAM: build one complete ten-field profile per surviving segment.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "State what is offered to each segment, in their words, before any service is specified.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Set exactly one primary segment, with the reason.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "UPSTREAM: build one complete twelve-field profile per service line.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "State why each service is worth its price, in the buyer's units, with the method disclosed.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Record the cash-flow shape per service: when the client pays, when the venture pays out, and the gap.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Build the segment × service grid and test the five conditions.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Run the direction check on the justifications.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Produce the revenue mix and check concentration, coherence and sequence.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Build unit economics per service, then blended by the stated mix.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Present: the primary segment and why, the revenue engine and why, the stop-list, and the weakest reconciliation condition.",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_04B2_Strategy": [
+    {
+      "step": "1",
+      "action": "Derive positioning from the competitive analysis, not from ambition.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "State what the business deliberately will not do.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Set 3–5 objectives with measure, baseline, target, owner.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Define phases by question, maximum 4.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "For each phase set what happens, what is deferred, exit and kill criteria.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Cost each phase.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Run the runway check month by month against capital plus revenue.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Where the plan exceeds runway, name which of the three resolutions applies and its threshold.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Map every objective to at least one phase.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "State what each phase unlocks.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_04C1_Brand_Infrastructure": [
+    {
+      "step": "1",
+      "action": "Load positioning, competition, segments, downstream profiles and validation findings.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Check whether a name exists and how committed the founder is to it.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Where naming runs: generate 3–5 candidates in each of the five territories.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Run availability and linguistic checks. Record databases searched and the date.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Score all seven criteria. Apply hard fails. Shortlist 5, present 3 across ≥2 territories.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Recommend one, name the deciding criterion, and state what the other two would trade away.",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Build personality: essence, purpose, values, attributes, anti-attributes.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Build the audience layer: what they believe, what must change, what they fear.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Reference positioning — never copy it.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Write the persona: a person, described, including what they never do.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Map behaviour per journey stage: what we do, what we never do, the feeling.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Set service behaviour principles, including recovery.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Build 2–3 visual directions, each with its argument, references, cliché to avoid and trade-off.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Score directions on five criteria and present all of them with a recommendation.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Record the chosen direction as the brief. Retain the unchosen with scores.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Build message architecture: core, supporting, per-segment, objections, proof points.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "Write voice guidelines with a right/wrong worked example pair.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "18",
+      "action": "Present: the name and why, the direction and what it trades, the core message, and the one attribute no competitor could claim.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_04C2_Product_Design": [
+    {
+      "step": "1",
+      "action": "Load selected problems, concept solutions, riskiest assumptions, downstream segments and the service journey.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Build user journeys — max 4, one per primary user type per core job.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Per stage: user action, system response, friction, evidence.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Name the first value moment and the failure modes on every journey.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Derive objects, capabilities and surfaces from the journeys.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Run the shared-capability check — map every capability to the stages needing it.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Decide manual / buy / build per capability.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Derive requirements, each tracing to a journey stage AND a problem.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "State what each requirement explicitly excludes.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Prioritise Must / Should / Could / Won't, with reasons on Won't.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Estimate effort per requirement and map dependencies.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Identify the first unproven risk on the assumption ladder.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Select the MVP type that tests it.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Scope the MVP to the Must requirements at or before the first value moment.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Set ONE binary success metric and the kill / iterate / scale thresholds.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Identify 10–30 real target users by name.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "State what the MVP will NOT prove.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "18",
+      "action": "Sequence versions against strategy phases, each with a stated proof.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "19",
+      "action": "Pass development cost to financial, and the MVP record plus build scope to Stage 5.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_04C3_Commercial_Services": [
+    {
+      "step": "1",
+      "action": "Build dimension 1 — service types with deliverable and pricing mechanism.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Build dimension 2 — what each segment buys, with a concrete example.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Build dimension 3 — capability by journey stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Specify each service in full — 14 fields.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Test whether a retainer model is supported.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Where supported, design tiers by frequency and derive pricing.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Select and state a pricing method per service.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Build the benchmark table with the 'read' column.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Run the seven checks on every price.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Establish payment terms and compute the cash gap per service.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Compute unit economics per service.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Check portfolio coherence — no undercutting, no inverted tiers.",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_04C4_Growth_Marketing": [
+    {
+      "step": "1",
+      "action": "Map the growth funnel onto the sales funnel, with a metric per stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Identify the binding stage with evidence.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Build the tactic menu across the eight objectives.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Select maximum 5 tactics per phase.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Specify each across all eight fields.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Build the roadmap by strategy phase.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Cost each channel fully loaded and compute CAC.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Compute payback and LTV:CAC per channel.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Check every channel against the payback ceiling.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Reconcile total tactic cost to the financial marketing line.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Specify the launch moment, or state that there deliberately isn't one.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_04C5_Operations": [
+    {
+      "step": "1",
+      "action": "Set 5–8 operating principles, each naming what it rules out.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Map the client journey using the shared stage set.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Assign one owning function per stage and specify every handoff.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Define 4–6 functions.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Break each function into 3–4 tasks.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Specify every task across all nine fields.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Compute total effort at planned volume.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Derive the headcount requirement and pass it to org.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Derive direct cost per service unit and pass it to commercial.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Establish the capacity ceiling and break point per phase.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Check the SOM against capacity.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Build the operational risk register with early signals.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_04C6_Legal": [
+    {
+      "step": "1",
+      "action": "Establish operating markets and where activity physically occurs.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Check business model legality in each market.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Determine entity count based on markets, business lines, and IP separation needs.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Match entity type to exit strategy and funding path.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Score candidate jurisdictions across all nine criteria.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Produce a ranked shortlist of 2–3 with trade-offs.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Identify compliance obligations triggered by the business activity.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Determine IP protection needs and priorities.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Run the assignment check.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "List required agreements with priority and timing.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Produce the question list for counsel.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Present: structure recommendation shortlist, top 3 compliance obligations, urgent actions, counsel questions.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_04C7_Org_HR": [
+    {
+      "step": "1",
+      "action": "Set organisation principles, each naming what it rules out.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Load the effort model from operations.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Compute headcount requirement per phase.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Define each role across all eight fields.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Assign every operations task to exactly one role.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Tie every role to the phase that justifies it.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "State role evolution between phases.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Build the end-state hierarchy and check span of control.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "State founder compensation per phase, including zero.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Run the affordability check month by month.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "State what is cut first if a phase misses its revenue threshold.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Derive OKRs per phase from strategy objectives.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Pass the fully loaded personnel line to financial.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_04C8_Business_Intelligence": [
+    {
+      "step": "1",
+      "action": "Set measurement principles.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Select the north star.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Build the KPI set across the seven categories.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Apply the decision-trigger test to every metric.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Pair every lagging metric with at least one leading indicator.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Set target, trigger level, action and owner for each.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Specify the tool stack per phase, not end-state, with each tool's category and the KPIs it feeds.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Set the review cadence, including the per-phase review.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Map every claim from other frameworks to the metric that tests it.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Record instrumentation gaps with what would close them.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Confirm every strategy objective and OKR has a source metric.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Hand the tool chain to Business Setup & Integrations (F_05C).",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_04D_Financial_Plan": [
+    {
+      "step": "1",
+      "action": "Design the model structure — which sheets, which line items, which drivers.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Establish every assumption with its source framework.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Specify the revenue build chain from the growth funnel.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "State whether the venture earns full value or a fee on a larger flow.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Pull direct cost from operations and headcount from org.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Reconcile marketing cost to the growth tactic list.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Establish collection and payment timing per service.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Build the model.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Run all eight mandatory checks.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Run sensitivity on every major assumption.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Build base, downside and upside scenarios.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Produce the required outputs.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Check revenue against SOM and phase costs against strategy.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Interpret — state what the model shows and what it depends on.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_04V_Real_World_Validation": [
+    {
+      "step": "1",
+      "action": "Load F_03D's handoff: aspects riskiest first, questionnaire, simulated column, who to speak to.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Draft the test plan with pass and fail conditions.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Founder runs the conversations; answers added by entry, upload or partial.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Report real beside simulated, per aspect.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Compute the evidence tier.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Draft recommendations back to Idea, each traced to a real finding.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Founder records the verdict.",
+      "runs_as": "person",
+      "human_gate": true
+    }
+  ],
+  "F_05A_Brand_Development": [
+    {
+      "step": "1",
+      "action": "Load brand.* direction. Confirm nothing has changed since F_04C1.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Set logo concept across the four aspects.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Design the primary mark and all required variants.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Produce construction grid, clear space, and minimum sizes.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Document placement rules and misuses visually.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Build the colour palette across all six groups.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Run all four accessibility checks.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Select typefaces, verifying script coverage and licensing.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Define the type scale as ratios.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Specify visual language elements.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Specify UI elements if a product exists.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Produce applications needed in the next two phases, plus document templates.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Compile everything into the brand manual.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Present: logo, palette with accessibility result, typefaces, what was deliberately not produced.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_05B_Product_Development": [
+    {
+      "step": "1",
+      "action": "Extend product.journeys into task flows per core feature.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Define information architecture and navigation.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Wireframe every Must-have feature across required breakpoints.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Specify empty, loading, and error states for every screen.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Inherit the component system from brand_assets.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Write the technical specification.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Check the data model against data protection requirements.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Write build prompts, one per feature group, with out_of_scope.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Generate the prototype covering the core value path only.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Test with ≥5 non-founder participants matching the personas.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Feed friction findings back into product.journeys and prioritization.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Generate the MVP against the Must-have set.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Implement all needs_build instrumentation.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "14",
+      "action": "Run technical validation across all six checks.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "15",
+      "action": "Prepare launch: onboarding, help content, support, rollback.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "16",
+      "action": "Update meta.business_stage only if the evidence test is met.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "17",
+      "action": "Present: what was built, validation results, what was cut, stage status.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_05C_Business_Setup_Integrations": [
+    {
+      "step": "1",
+      "action": "Read the tool chain from F_04C8: tool, category, phase, feeds.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Propose connections, each with read-only scopes and what it will feed.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Founder authorises each through the provider.",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "4",
+      "action": "Set refresh and stale_after from each KPI's frequency.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Confirm the first pull; mark what did not arrive.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Publish feeds to the data room, the Performance read and IR reporting.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Standing: watch refresh; mark stale; offer retry or reconnect.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_06A_Investor_Materials": [
+    {
+      "step": "1",
+      "action": "Compute the readiness gate for the requested artifact.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "If blocked, produce the blocking report and stop.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Collect source fields for every section of the artifact.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Verify confidence on every field against the evidence requirements.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Draft the artifact, formatting and sequencing only.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Apply brand_assets templates.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Attach the confidence profile.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Run the artifact-specific quality bar.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Record the state snapshot that produced it.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Present to the founder for approval before it leaves the system.",
+      "runs_as": "person",
+      "human_gate": true
+    }
+  ],
+  "F_06B_Valuation": [
+    {
+      "step": "1",
+      "action": "Read the gate from F_06E's gate table (valuation: stage ≥5, pnl populated, confidence ≥0.70, composite ≥55).",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Source regional comparables from meta.operating_markets.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Select methods per the stage table. Minimum two.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Assemble inputs for each method, every one citing a state field.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Compute each method.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Compare method outputs. Investigate divergence above 2×.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Produce a range: low, base, high, with the spread driver named.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Run sensitivity on the two or three inputs that move the result most.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Model dilution: this round, next two rounds, position at exit.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Write the rationale: methods, comparables, key assumptions, what would change it.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Present: range, method agreement, top 3 sensitivities, founder position at exit.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_06C_Data_Room": [
+    {
+      "step": "1",
+      "action": "Inventory every data room category against state.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Produce the gap list with estimates for producible items.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Produce the proactive disclosure list for hard gaps.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Set the Permission scope per document.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Generate Overview documents from state.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Hand the scopes to Deal Flow; reads are metered in access.permissions[].",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Tag every item own material or public, with source and date.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Render the cap table from the record: legal.cap_table before the first close, holdings after.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Present: the index with completeness, the gap list, the disclosure list, and the scopes.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_06D_Fundraising_Strategy": [
+    {
+      "step": "1",
+      "action": "Compute the latest defensible start date from runway.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Determine round size from financial.capital_requirements.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Map use of funds to named strategy milestones.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Identify the milestones the NEXT investor will require.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Sequence rounds so each funds a phase to its exit criteria plus the next raise.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Model cumulative dilution across the full roadmap.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Build the target list, minimum 30 for seed.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Identify warm paths and rank by fit × warmth.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Select push and pull tactics.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Define the concentrated raise window.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Set process discipline across all seven phases.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Hand the target list to Deal Flow; read pass reasons back from pipeline.*.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Present: latest start date, round size, top 10 targets with warm paths, dilution at exit.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_06E_Venture_Score": [
+    {
+      "step": "1",
+      "action": "Confirm Stage 5 complete, or record the founder's explicit request to run early.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Accept any new documents and route them through the F_02 intake path.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Re-evaluate metric applicability against current meta.business_stage.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Re-run the F_02 rubric against the built venture record.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4b",
+      "action": "Run the score and the Finding on the strongest model; record the model version.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Apply the confidence ceiling from validation.real.evidence_tier.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Compute the delta per pillar and per metric.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Identify the unmoved — areas where work was done and no metric moved.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Run the eight coherence checks.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Compute the readiness gate.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "Where blocked: produce the blocking report and the shortest path forward.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "11",
+      "action": "Where passing or conditional: publish the gate for F_06A–D to read.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "12",
+      "action": "Present: the delta, with EARNED and REVEALED separated, the unmoved section, and the gate.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "13",
+      "action": "Publish the new composite. Aether routes the notice to Deal Flow for every active Permission grantee; their findings on the old material are marked stale.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_06F_Fundraising_Pipeline": [
+    {
+      "step": "1",
+      "action": "Establish the lawful basis",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Build the investor long list as Scouting Contacts",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Check the readiness gate before any deal enters Disclose",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Founder confirms who to approach",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Track every movement with its reason",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Surface stalls and backward moves",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Maintain the re-engagement set",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Grant, meter and revoke Access Permissions on the founder's confirmation",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Track the four milestones at Commit",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "10",
+      "action": "At the close, hand the ownership event and new holder to Investor Relations",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_06G_Exit_Strategy": [
+    {
+      "step": "1",
+      "action": "Read exit intent from F_01 section 7",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Assess the five routes against the venture",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Research and name acquirers",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Assess value drivers per acquirer type",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Establish prerequisites and the window",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Surface founder divergence",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Founder decides the intended outcome",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Write the narrative",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_06H_Terms_Conversion": [
+    {
+      "step": "1",
+      "action": "Receive the deal from Deal Flow (handoff 3).",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Parse and map every provision.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Benchmark each provision; flag anything outside the range.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Compare the valuation offered with F_06B's range.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Model dilution and control at this round and the next; model conversions.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Run the waterfall at the four exits of F_06G (Low, Modest, Target, Strong).",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Explain every non-standard provision in plain language.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Produce the negotiation question list for counsel.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Draft from cleared templates where asked; escalate before anything is sent or signed.",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "10",
+      "action": "Present: waterfall at four exits, control position, top 3 provisions to raise, counsel questions.",
+      "runs_as": "single call",
+      "human_gate": false
+    }
+  ],
+  "F_07_Performance": [
+    {
+      "step": "1",
+      "action": "Read the selected KPI set and views from F_04C8 (Build › Setup)",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Read integrations.connections[]; list the systems each function still needs",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Hand missing connections to Build › Setup",
+      "runs_as": "person",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Pull, and mark what did not arrive",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Render each tab to the assigned views",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Assemble the executive view",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Pass primary-grade actuals to the Venture score (F_06E)",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_08_Market_Intelligence": [
+    {
+      "step": "1",
+      "action": "Select a small curated source set from the boundary.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Capture items; score relevance; write the reason.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Route items that would change the case to the owning senior.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Pass gatherings and mentions to Presence.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Learn from opens, dismissals and mutes.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Review each source's evaluation on a cadence.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "F_09_Investor_Relations": [
+    {
+      "step": "1",
+      "action": "Take the close from Deal Flow: the ownership event and the new holder.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Compute the cap table from events.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Set the reporting cadence from information rights.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Draft each update from the monthly recap, the record and live figures.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Escalate; a person releases.",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "6",
+      "action": "Answer requests from material already shared; escalate the rest.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Record governance actions; escalate each.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "8",
+      "action": "Correct errors by compensating event.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "9",
+      "action": "Hand follow-on interest back to Deal Flow.",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "F_10_Presence": [
+    {
+      "step": "1",
+      "action": "Set the editorial rhythm with the founder.",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Draft from the record in the brand voice.",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Link each claim to evidence on the record.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Escalate; the founder releases.",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "5",
+      "action": "Capture contacts after gatherings with provenance.",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Link mentions and channel results to the record.",
+      "runs_as": "agent",
+      "human_gate": false
+    }
+  ],
+  "PL_01_Control_Plane": [
+    {
+      "step": "1",
+      "action": "Route an operational event to the right Control Plane agent",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Test a build against expected behaviour",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Run the evaluation set on a new agent or version",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Screen published content and new profiles",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Answer a platform question relayed by Aether",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Compute the ALTI Score",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "7",
+      "action": "Owner reviews every pause",
+      "runs_as": "person",
+      "human_gate": true
+    }
+  ],
+  "PL_02_Daily_Rhythm_and_Briefing": [
+    {
+      "step": "1",
+      "action": "Read each member's rhythm settings",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Collect feed events since the last briefing",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Write the morning briefing",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Send real-time messages for events set to Real-time",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Write the weekly summary, monthly recap and year in review",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Write the stood-down weekly note from its template",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_03_Investors_and_Holders_Outside_the_Platform": [
+    {
+      "step": "1",
+      "action": "Founder grants a Permission",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "2",
+      "action": "Send the verified-email link with its notice",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Capture opens, views and downloads",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Route a question to the founder",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Draft an answer from the granted sections",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "6",
+      "action": "Founder sends the answer",
+      "runs_as": "person",
+      "human_gate": true
+    }
+  ],
+  "PL_04_The_Seal": [
+    {
+      "step": "1",
+      "action": "A person releases the document",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "2",
+      "action": "Fingerprint the document and collect claim origins",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Issue the Seal",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Publish the check page entry",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Supersede or withdraw on a new version",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_05_Landing": [
+    {
+      "step": "1",
+      "action": "Serve a pre-written answer",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Record an access request",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "A person reviews and invites",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "4",
+      "action": "On acceptance, create the Party and Membership",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_06_Direct_Door_and_Reconvergence": [
+    {
+      "step": "1",
+      "action": "Record the door each run came through",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Detect a redirect touching a run in flight",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Send an immediate notice to Aether",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Write the completion summary",
+      "runs_as": "single call",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Surface a conflict to the user",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_07_Relationship_Records": [
+    {
+      "step": "1",
+      "action": "Capture a relationship from its source",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Founder confirms the record",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "3",
+      "action": "Link to deals, holdings or contacts",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_08_Capacity_Metering_and_Plans": [
+    {
+      "step": "1",
+      "action": "Estimate the run's cost before it starts",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Meter the run against the pool",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Apply the scheduled-work rate",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "At the limit, present the three choices",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "5",
+      "action": "Pause a run at 1.5 times its estimate",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_09_Organisation_Layer": [
+    {
+      "step": "1",
+      "action": "Set up the organisation and its admins",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Sponsor a cohort with each founder's consent",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "3",
+      "action": "Aggregate usage by venture and cohort",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "4",
+      "action": "Apply spend limits and governance settings",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ],
+  "PL_10_Agent_Credentials_and_Ask-First_Writes": [
+    {
+      "step": "1",
+      "action": "Issue the run's credential",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "2",
+      "action": "Check each tool call against the scope",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "3",
+      "action": "Before a write, show the confirmation card",
+      "runs_as": "person",
+      "human_gate": true
+    },
+    {
+      "step": "4",
+      "action": "Pause at a mid-run threshold",
+      "runs_as": "code",
+      "human_gate": false
+    },
+    {
+      "step": "5",
+      "action": "Revoke at run end",
+      "runs_as": "code",
+      "human_gate": false
+    }
+  ]
+}

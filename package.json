@@ -1,0 +1,54 @@
+{
+  "name": "quidquo-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QuidQuo prototype rebuild: the production front end behind a typed contract (Prototype Brief v1.2) and the landing page (Landing Page Brief v2.3).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "generate": "python3 build/build_agent_prompts.py --check",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run generate && npm run typecheck && npm run test && npm run build && npm run e2e && npm run build-storybook",
+    "prebuild": "node build/build_tokens.mjs",
+    "predev": "node build/build_tokens.mjs",
+    "e2e": "playwright test",
+    "e2e:ci": "playwright test --ignore-snapshots",
+    "verify:ci": "npm run generate && npm run typecheck && npm run test && npm run build && npm run e2e:ci && npm run build-storybook",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o storybook-static"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/sora": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "marked": "^18.4.2",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@storybook/nextjs-vite": "^11.0.7",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "storybook": "^11.0.7",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

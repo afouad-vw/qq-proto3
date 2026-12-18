@@ -1,0 +1,1028 @@
+{
+  "generator_version": "2.0.0",
+  "source_set": "QuidQuo Frameworks Round 2 (16 December 2026)",
+  "foundation_04_sha256": "b75f11cc00a1017f9948432709b6cd1a6486c6d1d590dc2ecea936e22d4707fd",
+  "agents": [
+    {
+      "agent": "Aether",
+      "source": "AGENT_Aether.md",
+      "sha256": "9411a20807aef023a00fd05cad08f6877726f728b2829a3936763e5e425091f5",
+      "gates": [
+        "Any write ability on a connected system",
+        "A threshold reached mid-run",
+        "Any HARD cascade",
+        "Any CONTRADICT"
+      ],
+      "handoffs": 4,
+      "frameworks": [
+        "PL_02_Daily_Rhythm_and_Briefing",
+        "PL_05_Landing",
+        "PL_06_Direct_Door_and_Reconvergence"
+      ]
+    },
+    {
+      "agent": "Assessment Agent",
+      "source": "AGENT_Assessment_Agent.md",
+      "sha256": "82d6ddd86af15b0e50b57a79042cf8089e73260162b9aa46e30d2b9677e3283a",
+      "gates": [
+        "End of Venture Assessment",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 3,
+      "frameworks": [
+        "F_02_Venture_Assessment",
+        "F_06E_Venture_Score",
+        "F_07_Performance"
+      ]
+    },
+    {
+      "agent": "Build Agent",
+      "source": "AGENT_Build_Agent.md",
+      "sha256": "166c9c2c43d84451c18c7962b3a5698336ca42b971f788301701e614503dad63",
+      "gates": [
+        "validation.real.verdict",
+        "Entry to Business model & strategy",
+        "Invalidating completed work, or changing the venture's direction",
+        "Any pricing change",
+        "brand_assets.logo.selected",
+        "brand_assets.palette.selected",
+        "Before any investor-facing artifact leaves",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 4,
+      "frameworks": [
+        "F_03B_Problem_Definition",
+        "F_03C_Ideation",
+        "F_03D_AI_Validation",
+        "F_03K_Knowledge_Curation",
+        "F_03O_Orientation",
+        "F_04A_Market_Assessment",
+        "F_04B1_Business_Model",
+        "F_04B2_Strategy",
+        "F_04C1_Brand_Infrastructure",
+        "F_04C2_Product_Design",
+        "F_04C3_Commercial_Services",
+        "F_04C4_Growth_Marketing",
+        "F_04C5_Operations",
+        "F_04C6_Legal",
+        "F_04C7_Org_HR",
+        "F_04C8_Business_Intelligence",
+        "F_04D_Financial_Plan",
+        "F_04V_Real_World_Validation",
+        "F_05A_Brand_Development",
+        "F_05B_Product_Development",
+        "F_05C_Business_Setup_Integrations",
+        "F_06A_Investor_Materials",
+        "F_06B_Valuation",
+        "F_06C_Data_Room",
+        "F_06D_Fundraising_Strategy"
+      ]
+    },
+    {
+      "agent": "Deal Flow Agent",
+      "source": "AGENT_Deal_Flow_Agent.md",
+      "sha256": "2af7a3b9d4c8e04ae1656d93c5c6faa446070944ff6e98572a8b9496b1aae9d8",
+      "gates": [
+        "Any deal state movement",
+        "Any document or data-room section shared, and to whom",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 7,
+      "frameworks": [
+        "F_06F_Fundraising_Pipeline",
+        "PL_03_Investors_and_Holders_Outside_the_Platform"
+      ]
+    },
+    {
+      "agent": "Deal Terms Agent",
+      "source": "AGENT_Deal_Terms_Agent.md",
+      "sha256": "8115c037942f7df3d2db3e68a027de91c06ab20fd93b6036c0a43f8647b9811b",
+      "gates": [
+        "Any terms proposal or counter-proposal; any document sent or signed",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 3,
+      "frameworks": [
+        "F_06G_Exit_Strategy",
+        "F_06H_Terms_Conversion"
+      ]
+    },
+    {
+      "agent": "Identity Agent",
+      "source": "AGENT_Identity_Agent.md",
+      "sha256": "096b951414efbdc9e1df1ac87d295ef3bade7b15217782129639d2c3fe148411",
+      "gates": [
+        "End of Onboarding",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run",
+        "Any change to who can see or do what; personal data deletion"
+      ],
+      "handoffs": 2,
+      "frameworks": [
+        "F_01_Founder_Onboarding",
+        "PL_07_Relationship_Records"
+      ]
+    },
+    {
+      "agent": "Investor Relations Agent",
+      "source": "AGENT_Investor_Relations_Agent.md",
+      "sha256": "cd070c35b8d69f0fa08346ec1bbd359293e315f0fb1355b6c2915da236e0967e",
+      "gates": [
+        "Any report or update released; any governance action; any correction to an issued report",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 4,
+      "frameworks": [
+        "F_09_Investor_Relations"
+      ]
+    },
+    {
+      "agent": "Market Agent",
+      "source": "AGENT_Market_Agent.md",
+      "sha256": "338871410009921456473f8e02d72e8368d3eb019b136e752b39cbf421fb9c75",
+      "gates": [
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 2,
+      "frameworks": [
+        "F_08_Market_Intelligence"
+      ]
+    },
+    {
+      "agent": "Presence Agent",
+      "source": "AGENT_Presence_Agent.md",
+      "sha256": "8032331bb9ee72a1f4edc5af3104a82537ceb9aeb07c955f583d45acd8358547",
+      "gates": [
+        "Any post, message or invitation; anything mentioning the raise",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 3,
+      "frameworks": [
+        "F_10_Presence"
+      ]
+    },
+    {
+      "agent": "Staffing Agent",
+      "source": "AGENT_Staffing_Agent.md",
+      "sha256": "ad21605699a7ef7b0d3a9e0ef13a18622a7bc14770129bb82190de95c16bd5a0",
+      "gates": [
+        "Purchase: plan, seniors, kits, capacity",
+        "Any write ability on a connected system",
+        "A threshold reached mid-run"
+      ],
+      "handoffs": 4,
+      "frameworks": [
+        "F_02B_Tier_Kits_Capacity",
+        "PL_09_Organisation_Layer"
+      ]
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "F_01_Founder_Onboarding",
+      "framework_id": "F_01_ONBOARDING",
+      "owner": "Identity Agent",
+      "release": "1",
+      "steps": 31,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Connected Channels",
+        "2 Profile",
+        "3 Background",
+        "4 Distribution Capture",
+        "5 Captured Lines",
+        "6 Skills",
+        "7 Character & Mindset",
+        "8 Professional Interests",
+        "9 Venture Direction",
+        "10 Team View",
+        "11 Constraint Set",
+        "12 Improvement Permission",
+        "Conclusion",
+        "Elicitation",
+        "Session",
+        "Modes"
+      ],
+      "sha256": "79c7a52958ed1efa5ec2f05d2736c6f8453487e0c2dec7a390495a98791c006a"
+    },
+    {
+      "id": "F_02B_Tier_Kits_Capacity",
+      "framework_id": "F_02B_TIER",
+      "owner": "Staffing Agent",
+      "release": "1",
+      "steps": 16,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Selection Logic",
+        "2 Section 19 Output",
+        "3 Gate Rules",
+        "4 What A Plan Buys",
+        "5 Agent, Kit or Person",
+        "6 Plans & Founding Members",
+        "Elicitation",
+        "Session",
+        "Modes"
+      ],
+      "sha256": "78e0537908097460cef958f88f866c37c53e4952a70e1f79e75fdec12cae69fe"
+    },
+    {
+      "id": "F_02_Venture_Assessment",
+      "framework_id": "F_02_ASSESSMENT",
+      "owner": "Assessment Agent › Initial assessment sub-agent",
+      "release": "1",
+      "steps": 33,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Framing",
+        "2 What We Read",
+        "3 What We Concluded",
+        "4 What To Do Next",
+        "5 Scoring Model",
+        "6 Scoring Matrix",
+        "7 People Measures",
+        "8 Investor Lens",
+        "9 Investor Questions",
+        "10 Stage Ladder",
+        "11 The Finding",
+        "12 Interactive Intake",
+        "Elicitation",
+        "Session",
+        "Output Layout",
+        "Modes"
+      ],
+      "sha256": "02beebdbbb5e8c8d7095014dfdfd30c6868cc3da7971c656c9fd87e4e55752aa"
+    },
+    {
+      "id": "F_03B_Problem_Definition",
+      "framework_id": "F_03B_PROBLEM",
+      "owner": "Build Agent › Idea sub-agent · problem_definition",
+      "release": "1",
+      "steps": 17,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Problem Sources",
+        "2 Definition Criteria",
+        "3 Scoring & Shortlist",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "2c2290e4c014079206944c8f71dc64af7aa0c130149cb0b1c6e9a8f21d556ea4"
+    },
+    {
+      "id": "F_03C_Ideation",
+      "framework_id": "F_03C_IDEATION",
+      "owner": "Build Agent › Idea sub-agent · ideation",
+      "release": "1",
+      "steps": 15,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Solution Sources",
+        "2 Solutions Per Problem",
+        "3 Concept Definition",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "73f541f918d328137d70a619196a487812b688dc3784105dc190ce1239cf06ac"
+    },
+    {
+      "id": "F_03D_AI_Validation",
+      "framework_id": "F_03D_AI_VALIDATION",
+      "owner": "Build Agent › Idea sub-agent · ai_validation",
+      "release": "1",
+      "steps": 11,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Personas",
+        "2 Assessment Aspects",
+        "3 Questionnaire",
+        "4 Simulation",
+        "5 Analysis & Handoff",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "c09dc28c4371f8bb1db0aeb21e5525a52dc5e2a4d2e50e209c52c03344f8052a"
+    },
+    {
+      "id": "F_03K_Knowledge_Curation",
+      "framework_id": "F_03K_KNOWLEDGE",
+      "owner": "Build Agent › Idea sub-agent (Knowledge curation specialty)",
+      "release": "1",
+      "steps": 6,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Intake",
+        "2 Reliability",
+        "3 Access & Gaps",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "4e9964af443ef343edde44626660d0f1801f227ec31cb180729094c81acc1966"
+    },
+    {
+      "id": "F_03O_Orientation",
+      "framework_id": "F_03O_ORIENTATION",
+      "owner": "Build Agent › Idea sub-agent (Orientation specialty)",
+      "release": "1",
+      "steps": 8,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Where To Start",
+        "2 Target Market",
+        "3 Module Map",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "884ca79cb9b9068390cd5981d736b123f158565293688bdce5c0bdb9e0dfcd06"
+    },
+    {
+      "id": "F_04A_Market_Assessment",
+      "framework_id": "F_04A_MARKET",
+      "owner": "Build Agent › Validation sub-agent · market_assessment",
+      "release": "1",
+      "steps": 23,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Value Stream",
+        "2 Segmentation",
+        "3 Market Size",
+        "4 Market Behaviour",
+        "5 Landscape",
+        "Conclusion",
+        "Data Sources & Logic",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "d26f862ed7e0768aee29054d544191eb0dbfbc36884d006a6088b0a4a68af0d7"
+    },
+    {
+      "id": "F_04B1_Business_Model",
+      "framework_id": "F_04B1_MODEL",
+      "owner": "Build › Business model & strategy",
+      "release": "1",
+      "steps": 15,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Downstream - Who",
+        "2 Downstream - What",
+        "3 Upstream - How",
+        "4 Upstream - Why",
+        "5 The Model in One Frame",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "fcad5817b45c9f0456b3e1ae644c0871e31fc4f3815f4a23d6bef7fb8079afa0"
+    },
+    {
+      "id": "F_04B2_Strategy",
+      "framework_id": "F_04B2_STRATEGY",
+      "owner": "Build › Business model & strategy",
+      "release": "1",
+      "steps": 10,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Direction",
+        "2 Roadmap Logic",
+        "3 Phase Definition",
+        "4 Strategy Governance",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "3d163f00bab2b80fd905f8cee920b104df91a84c94f63680fba8ae9829f3fe46"
+    },
+    {
+      "id": "F_04C1_Brand_Infrastructure",
+      "framework_id": "F_04C1_Brand_Infrastructure",
+      "owner": "Build › Brand",
+      "release": "1",
+      "steps": 18,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Personality",
+        "2 Behaviour",
+        "3 Communication",
+        "4 Symbolism",
+        "5 Coherence",
+        "6 What This Is Used For",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "7d3728ffb865e0b0bdca9ea36cc2ccb91464b51536600e149cc914dd2d438d8d"
+    },
+    {
+      "id": "F_04C2_Product_Design",
+      "framework_id": "F_04C2_Product_Design",
+      "owner": "Build › Product",
+      "release": "1",
+      "steps": 19,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Objectives & Direction",
+        "2 Scope Boundary",
+        "3 User Journeys",
+        "4 Structure & UX Direction",
+        "5 Features Matrix",
+        "6 AI Leverage",
+        "7 MVP",
+        "8 Roadmap",
+        "9 Architecture",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "f45649f88ba14d842ffa29d614c831da6fe4d06aab4fc6c5285d248254182841"
+    },
+    {
+      "id": "F_04C3_Commercial_Services",
+      "framework_id": "F_04C3_Commercial_Services",
+      "owner": "Build › Tactical plan",
+      "release": "1",
+      "steps": 12,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Commercial Architecture",
+        "2 Product & Service Details",
+        "3 Pricing Modes",
+        "4 Pricing Model",
+        "5 Benchmarks",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "a1233919bf20053af9634a66d2df6ba4ee13fb3001c17ad149a7a204edf50120"
+    },
+    {
+      "id": "F_04C4_Growth_Marketing",
+      "framework_id": "F_04C4_Growth_Marketing",
+      "owner": "Build › Tactical plan",
+      "release": "1",
+      "steps": 11,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Growth Funnel",
+        "2 Approaches Overview",
+        "3 Distribution Capability",
+        "4 Tactics by Objective",
+        "5 Conversion Enhancement",
+        "6 Communication Roadmap",
+        "7 Go-to-Market",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "1252b61e3c39744623e29897b71283f916ef104ef89ca85cc5bd724160509f99"
+    },
+    {
+      "id": "F_04C5_Operations",
+      "framework_id": "F_04C5_Operations",
+      "owner": "Build › Tactical plan",
+      "release": "1",
+      "steps": 12,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Smart Operations",
+        "2 Journeys & Workflows",
+        "3 Business Functions",
+        "4 Approach Analysis",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "3b918b0511260f13bdf7ae90c5331f948f5b46a0f95de9d4da310aab9c41fe20"
+    },
+    {
+      "id": "F_04C6_Legal",
+      "framework_id": "F_04C6_Legal",
+      "owner": "Build › Tactical plan",
+      "release": "1",
+      "steps": 12,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Entity Structure",
+        "2 Entity Type",
+        "3 Named Instruments",
+        "4 Jurisdiction",
+        "5 Legal Compliance",
+        "6 Protection",
+        "7 Agreements",
+        "8 Sequence & Blocking",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "c6de59f83e6382b26bfaaefc25f6257d92cd9b52b33845aeffc674b30516af59"
+    },
+    {
+      "id": "F_04C7_Org_HR",
+      "framework_id": "F_04C7_Org_HR",
+      "owner": "Build › Tactical plan",
+      "release": "1",
+      "steps": 13,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Smart Organisation",
+        "2 Functions & Departments",
+        "3 Organisation by Phase",
+        "4 Org Structure",
+        "5 OKRs by Phase",
+        "6 Approach Analysis",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "fcfbeb71ad251b146f7a3e10e4effa68b9d4ed9340a313f5ce1cab7664bbd8a9"
+    },
+    {
+      "id": "F_04C8_Business_Intelligence",
+      "framework_id": "F_04C8_Business_Intelligence",
+      "owner": "Build › Setup",
+      "release": "1",
+      "steps": 12,
+      "fc1": true,
+      "reference_sheets": [
+        "1 BI Principles",
+        "1b The 2026 Investor Lens",
+        "2 KPIs by Function",
+        "3 KPI Library A",
+        "4 KPI Library B",
+        "5 KPI Library C",
+        "6 KPI Library D",
+        "7 Data Views",
+        "8 Model Variants",
+        "9 KPI Research",
+        "10 Business Dashboard",
+        "11 Tools & Consolidation",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "9e499e8c1987121fe615b96f007aaa3d013f17dbe7eb9f0b7266e47f872ed059"
+    },
+    {
+      "id": "F_04D_Financial_Plan",
+      "framework_id": "F_04D_FINANCIAL",
+      "owner": "Build › Financial plan",
+      "release": "1",
+      "steps": 14,
+      "fc1": true,
+      "reference_sheets": [
+        "0 The 2026 Investor Lens",
+        "1 How to Read",
+        "2 Assumptions",
+        "3 Revenue Build-up",
+        "4 Expenses",
+        "5 HR Expenses",
+        "6 Income Statement",
+        "7 Cashflow",
+        "8 Balance Sheet",
+        "9 KPIs & Analysis",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "d945b1a1b4f16e788582ed0da4559b3dbcc9cd31af1e590ae13bd80d65e91133"
+    },
+    {
+      "id": "F_04V_Real_World_Validation",
+      "framework_id": "F_04V_REAL_VALIDATION",
+      "owner": "Build Agent › Validation sub-agent",
+      "release": "1",
+      "steps": 7,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Test Plan",
+        "2 Real Interviews",
+        "3 Two Columns",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "202aaf4a229dc101de01f93e909519daead3a3a61607efd258c87e07d6f9aa90"
+    },
+    {
+      "id": "F_05A_Brand_Development",
+      "framework_id": "F_05A_Brand_Development",
+      "owner": "Build › Brand",
+      "release": "1",
+      "steps": 14,
+      "fc1": true,
+      "reference_sheets": [
+        "1 Logo Development",
+        "2 Colour Palette",
+        "3 Brand Manual",
+        "4 Human Decisions",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "631e158cc9cb92c08ac5ef4470e6f617940f5cab277aa48b7d3df4463c67c50c"
+    },
+    {
+      "id": "F_05B_Product_Development",
+      "framework_id": "F_05B_PRODUCT_DEV",
+      "owner": "Build Agent · product_development",
+      "release": "1",
+      "steps": 17,
+      "fc1": false,
+      "reference_sheets": [
+        "1 The Two Outputs",
+        "2 UX Foundation",
+        "3 Prototype",
+        "4 Prototype Types",
+        "5 The Build Kit",
+        "6 Build Kit",
+        "7 MVP Checks",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "ef9995ed2bfbd715dba6c1c971ed5531f223880e561bb8833b17583e6fb859df"
+    },
+    {
+      "id": "F_05C_Business_Setup_Integrations",
+      "framework_id": "F_05C_SETUP",
+      "owner": "Build Agent › Setup sub-agent",
+      "release": "1",
+      "steps": 7,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Three Kinds",
+        "2 Connections",
+        "3 Product Paths",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "86a0ca44f56eec69a6a82b5dbd51b52f7fde76d444349a86eebfbfe4805decad"
+    },
+    {
+      "id": "F_06A_Investor_Materials",
+      "framework_id": "F_06A_Investor_Materials",
+      "owner": "Build › Investment readiness",
+      "release": "1",
+      "steps": 10,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Readiness Gate",
+        "2 Teaser",
+        "3 Pitch Deck",
+        "4 Meeting Deck",
+        "5 Information Memo",
+        "6 Named Lines",
+        "7 Branding & Output",
+        "8 Deck Construction",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "88559f6b4403af1d0e9222c8c4313d6e0fa198605c8d4d8a1080a1ac49e0c0ff"
+    },
+    {
+      "id": "F_06B_Valuation",
+      "framework_id": "F_06B_Valuation",
+      "owner": "Build › Investment readiness",
+      "release": "1",
+      "steps": 11,
+      "fc1": true,
+      "reference_sheets": [
+        "0 The 2026 Investor Lens",
+        "1 Method Selection",
+        "2 Methods Applied",
+        "3 Risk Factors",
+        "4 Range & Dilution",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "8ed1338ef15a987a8e08d216fd5015f4b2c2828f004ddcdeb85893501042a23c"
+    },
+    {
+      "id": "F_06C_Data_Room",
+      "framework_id": "F_06C_Data_Room",
+      "owner": "Build › Investment readiness",
+      "release": "1",
+      "steps": 9,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Data Room",
+        "2 Cap Table",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "0111ed44b28d837a7e40b531c93110cdaceffeb205d990a0fd88e71de76aeb24"
+    },
+    {
+      "id": "F_06D_Fundraising_Strategy",
+      "framework_id": "F_06D_FUNDRAISING",
+      "owner": "Build › Investment readiness (owns the strategy) · Deal Flow runs it against real investors",
+      "release": "1",
+      "steps": 13,
+      "fc1": false,
+      "reference_sheets": [
+        "Roadmap",
+        "Investor Targeting",
+        "Investor Fit",
+        "Stage Reference",
+        "Tactics & Process",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "8e8f032ff189f1eaca4e15002bc947c63bb88744f5dda97eba2c574a19da85a1"
+    },
+    {
+      "id": "F_06E_Venture_Score",
+      "framework_id": "F_06E_Venture_Score",
+      "owner": "Assessment › Venture score",
+      "release": "1",
+      "steps": 14,
+      "fc1": true,
+      "reference_sheets": [
+        "0 The Gate Table",
+        "1 Rubric",
+        "2 Fresh Assessment",
+        "3 Performance Evidence",
+        "4 Delta Report",
+        "Elicitation",
+        "Session",
+        "Output Layout"
+      ],
+      "sha256": "363c0ee2f9f0187572f044922b41b5604dc1aa6dbc59192bb941553809125689"
+    },
+    {
+      "id": "F_06F_Fundraising_Pipeline",
+      "framework_id": "F_06F_Fundraising_Pipeline",
+      "owner": "Deal Flow",
+      "release": "1",
+      "steps": 10,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Stages",
+        "2 Transitions",
+        "3 Investor Record",
+        "4 Re-engagement",
+        "5 Consent & Lawful Basis",
+        "6 Permissions",
+        "7 Pipeline Health",
+        "8 Positions & Closing",
+        "9 Communication & Releases",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "ae141da5743a22a8a10b7ae33c849c030371c4e76fdec3b2bd1cc2967c5ad42d"
+    },
+    {
+      "id": "F_06G_Exit_Strategy",
+      "framework_id": "F_06G_Exit_Strategy",
+      "owner": "Deal Terms",
+      "release": "1",
+      "steps": 8,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Exit Intent",
+        "2 Exit Routes",
+        "3 Acquirer Landscape",
+        "4 Value Drivers",
+        "5 Deal Economics",
+        "6 Timing & Readiness",
+        "7 Exit Narrative",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "cfded2d85ba07c3c8b1f20d7ce01c9f09614edc2ea6f6ffdf4a59b5fb178a644"
+    },
+    {
+      "id": "F_06H_Terms_Conversion",
+      "framework_id": "F_06H_TERMS",
+      "owner": "Deal Terms Agent",
+      "release": "1",
+      "steps": 10,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Standard Terms",
+        "2 Term Sheet Analysis",
+        "3 Ownership & Conversion",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "a18438c868d1452cc72c864c14888b782a3e6f181dfc4c788aad8adad7afe47b"
+    },
+    {
+      "id": "F_07_Performance",
+      "framework_id": "F_07_Performance",
+      "owner": "Assessment › Venture Performance",
+      "release": "1",
+      "steps": 7,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Performance Principles",
+        "1b The 2026 Investor Lens",
+        "2 Report Structure",
+        "3 Tabs by Function",
+        "4 Executive View",
+        "5 Connections & Availability",
+        "6 Duration & Comparison",
+        "7 Report & Share",
+        "8 Feeding the Score",
+        "Conclusion",
+        "Elicitation",
+        "Session"
+      ],
+      "sha256": "08cf71a15cc4a0989f5efa38ebaa95bd7e486a1ed2adc50c0e5440069904ca34"
+    },
+    {
+      "id": "F_08_Market_Intelligence",
+      "framework_id": "F_08_MARKET",
+      "owner": "Market Agent",
+      "release": "1",
+      "steps": 6,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Sources",
+        "2 Items & Relevance",
+        "3 Learning",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "d47303b4c5295a4abbb32d67bafa9a9594c605d9cf219e276683f5b170829e76"
+    },
+    {
+      "id": "F_09_Investor_Relations",
+      "framework_id": "F_09_IR",
+      "owner": "Investor Relations Agent",
+      "release": "1",
+      "steps": 9,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Holdings",
+        "2 Updates & Requests",
+        "3 Governance",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "cb73ccfc4e5aec390c1fbc05a4daf2cf314007ed4b82bb9f50932a1493d74555"
+    },
+    {
+      "id": "F_10_Presence",
+      "framework_id": "F_10_PRESENCE",
+      "owner": "Presence Agent",
+      "release": "1",
+      "steps": 6,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Drafting & Voice",
+        "2 Publishing & Claims",
+        "3 Audience & Outcomes",
+        "Elicitation",
+        "Session",
+        "Worked Example"
+      ],
+      "sha256": "9c3acf9eba3b8ab892c3e79d81c68b53f780c61a0ebf1188ea88aa9d3bbd3d36"
+    },
+    {
+      "id": "PL_01_Control_Plane",
+      "framework_id": "PL_01",
+      "owner": "The Control Plane: six Release 1 agents, each with a named human owner",
+      "release": "1 (six agents); five more across Releases 2 to 4",
+      "steps": 7,
+      "fc1": false,
+      "reference_sheets": [
+        "1 The Six Agents",
+        "2 Pause and Appeal"
+      ],
+      "sha256": "515cfc59dced30f1381f04f95086b0fd4e699fdf5888e4c827213e27ff304942"
+    },
+    {
+      "id": "PL_02_Daily_Rhythm_and_Briefing",
+      "framework_id": "PL_02",
+      "owner": "Aether",
+      "release": "1",
+      "steps": 6,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Rhythm Settings",
+        "2 What Aether Writes"
+      ],
+      "sha256": "286c084ed9a3184844893dcd78546f14e69a43240574eb47a3e31e9e03a42f5c"
+    },
+    {
+      "id": "PL_03_Investors_and_Holders_Outside_the_Platform",
+      "framework_id": "PL_03",
+      "owner": "Deal Flow (investors) and Investor Relations (holders); the founder sends",
+      "release": "1",
+      "steps": 6,
+      "fc1": false,
+      "reference_sheets": [
+        "1 The Link",
+        "2 Who Uses It"
+      ],
+      "sha256": "658652bf3dedb8e6cf8ed9625febcf7c8a68de4d097f300f1ddc4d420d54aa71"
+    },
+    {
+      "id": "PL_04_The_Seal",
+      "framework_id": "PL_04",
+      "owner": "The platform (deterministic); never an agent",
+      "release": "1",
+      "steps": 5,
+      "fc1": false,
+      "reference_sheets": [
+        "1 What a Seal Holds"
+      ],
+      "sha256": "c06b83f9196fdebffcb5317e4689997a4fa283b320c8f6478b185aa218fe04f5"
+    },
+    {
+      "id": "PL_05_Landing",
+      "framework_id": "PL_05",
+      "owner": "Aether (pre-written answers only)",
+      "release": "1",
+      "steps": 4,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Rules"
+      ],
+      "sha256": "2e507c7d76a626ff57eaa7f463462820addecfc69147335fd6b5ef260d0f1aed"
+    },
+    {
+      "id": "PL_06_Direct_Door_and_Reconvergence",
+      "framework_id": "PL_06",
+      "owner": "Aether (reconvergence) and every senior (completion summaries)",
+      "release": "1, switched on for closed-beta users at its gate",
+      "steps": 5,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Reconvergence",
+        "2 The Gate"
+      ],
+      "sha256": "427294f65a4d6f6372feda0b81c91570a5281702d4881508c95422d9dd1343bc"
+    },
+    {
+      "id": "PL_07_Relationship_Records",
+      "framework_id": "PL_07",
+      "owner": "Identity",
+      "release": "1",
+      "steps": 3,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Record"
+      ],
+      "sha256": "852a08002fe91688938714fc83df3f11b2ab740a56a5c8d798e370624ddd134b"
+    },
+    {
+      "id": "PL_08_Capacity_Metering_and_Plans",
+      "framework_id": "PL_08",
+      "owner": "Control Plane (metering); Staffing (recommendation)",
+      "release": "1",
+      "steps": 5,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Plans (packages.json)",
+        "2 Metering"
+      ],
+      "sha256": "9e1a15a7102b93de85f7d445524d7f03d629439c14951abb74f9d06e62847b5f"
+    },
+    {
+      "id": "PL_09_Organisation_Layer",
+      "framework_id": "PL_09",
+      "owner": "Staffing (plan) and Identity (members and roles)",
+      "release": "1 for programmes, studios, intermediaries and corporates; 2 for funds, family offices and angel networks",
+      "steps": 4,
+      "fc1": false,
+      "reference_sheets": [
+        "1 What It Holds"
+      ],
+      "sha256": "fcebb1ea23b1218fd0d60f2974520d616b62b726d244d703435b39fb0fc997bb"
+    },
+    {
+      "id": "PL_10_Agent_Credentials_and_Ask-First_Writes",
+      "framework_id": "PL_10",
+      "owner": "Control Plane (trust and safety)",
+      "release": "1",
+      "steps": 5,
+      "fc1": false,
+      "reference_sheets": [
+        "1 Rules"
+      ],
+      "sha256": "42e00ad335bf411a40e5ec60d7c350e925276a627ae683d67caedaed3c66e21a"
+    }
+  ],
+  "step_counts": {
+    "agent": 252,
+    "single call": 118,
+    "code": 125,
+    "person": 21
+  },
+  "errors": 0,
+  "warnings": 0
+}
