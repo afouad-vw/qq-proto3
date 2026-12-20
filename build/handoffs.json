@@ -78,5 +78,5 @@
       "source": "Handoffs and Rhythm"
     }
   ],
-  "rhythm": "Aether writes each member's morning briefing as its one scheduled run, summarising what is already in the feed; real-time messages when an event touches the case; the weekly summary for anything set to weekly; the monthly recap and the year in review. Rhythm settings sit on each membership, per agent and per event. No setting reaches a threshold (Roster and Orchestration v1.9, section 6.1; PL_02)."
+  "rhythm": "Aether writes each member's morning briefing as its default scheduled run, and the noon and night briefings a member switches on, each summarising what is already in the feed; it takes up any reply to a briefing as a thread on Home; real-time messages when an event touches the case; the weekly summary for anything set to weekly; the monthly recap and the year in review. Rhythm settings sit on each membership, per agent and per event. No setting reaches a threshold (Roster and Orchestration v1.10, section 6.1; PL_02)."
 }

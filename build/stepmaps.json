@@ -1316,13 +1316,13 @@
     },
     {
       "step": "13",
-      "action": "Select the MVP type that tests it.",
+      "action": "Select the first release type that tests it.",
       "runs_as": "agent",
       "human_gate": false
     },
     {
       "step": "14",
-      "action": "Scope the MVP to the Must requirements at or before the first value moment.",
+      "action": "Scope the first release to the Must requirements at or before the first value moment.",
       "runs_as": "agent",
       "human_gate": false
     },
@@ -1340,7 +1340,7 @@
     },
     {
       "step": "17",
-      "action": "State what the MVP will NOT prove.",
+      "action": "State what the first release will NOT prove.",
       "runs_as": "agent",
       "human_gate": false
     },
@@ -1352,7 +1352,7 @@
     },
     {
       "step": "19",
-      "action": "Pass development cost to financial, and the MVP record plus build scope to Stage 5.",
+      "action": "Pass development cost to financial, and the first release record plus build scope to Stage 5.",
       "runs_as": "single call",
       "human_gate": false
     }
@@ -2086,7 +2086,7 @@
     },
     {
       "step": "12",
-      "action": "Generate the MVP against the Must-have set.",
+      "action": "Generate the first release against the Must-have set.",
       "runs_as": "single call",
       "human_gate": false
     },
@@ -2926,24 +2926,30 @@
     },
     {
       "step": "3",
-      "action": "Write the morning briefing",
+      "action": "Write the morning briefing, and the noon and night briefings a member switched on",
       "runs_as": "single call",
       "human_gate": false
     },
     {
       "step": "4",
+      "action": "Take up a reply to a briefing as a thread on Home",
+      "runs_as": "agent",
+      "human_gate": false
+    },
+    {
+      "step": "5",
       "action": "Send real-time messages for events set to Real-time",
       "runs_as": "code",
       "human_gate": false
     },
     {
-      "step": "5",
+      "step": "6",
       "action": "Write the weekly summary, monthly recap and year in review",
       "runs_as": "single call",
       "human_gate": false
     },
     {
-      "step": "6",
+      "step": "7",
       "action": "Write the stood-down weekly note from its template",
       "runs_as": "code",
       "human_gate": false

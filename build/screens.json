@@ -10,121 +10,128 @@
     {
       "id": "S1",
       "title": "Sign-up: accepting the invitation",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S2",
       "title": "The notice and the improvement permission",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S3",
       "title": "Onboarding",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S4",
       "title": "The free assessment (Know Your Venture)",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S5",
       "title": "Purchase: staffing the team",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S6",
       "title": "The team forms (the seventh key moment)",
-      "chapter": "day1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "entry"
     },
     {
       "id": "S7",
       "title": "The Command Centre, first depth: today",
-      "chapter": "week1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "home"
     },
     {
       "id": "S8",
       "title": "The Command Centre, second depth: the team",
-      "chapter": "week1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "home"
     },
     {
       "id": "S9",
       "title": "The direct door: talking to a senior",
-      "chapter": "week1",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "home"
     },
     {
       "id": "S10",
       "title": "The venture record: Venture Development",
-      "chapter": "month3",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "record"
     },
     {
       "id": "S11",
       "title": "Capital Formation: the pipeline",
-      "chapter": "raise",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "capital"
     },
     {
       "id": "S12",
       "title": "The investor's view of the data room",
-      "chapter": "raise",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "capital"
     },
     {
       "id": "S13",
       "title": "The Seal on every outgoing document",
-      "chapter": "raise",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "capital"
     },
     {
       "id": "S14",
       "title": "Investor Relations",
-      "chapter": "close",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "capital"
     },
     {
       "id": "S15",
       "title": "Intelligence and Presence",
-      "chapter": "between",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "capital"
     },
     {
       "id": "S16",
       "title": "The workspace underneath",
-      "chapter": "month3",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "record"
     },
     {
       "id": "S17",
       "title": "The Control Plane console (internal)",
-      "chapter": "internal",
       "status": "built",
-      "acceptance": "Prototype Brief v1.2, section 4"
+      "acceptance": "Prototype Brief v1.3, section 4",
+      "group": "internal"
     }
-  ]
+  ],
+  "groups": {
+    "entry": "Joining by invitation",
+    "home": "Home",
+    "record": "The venture record",
+    "capital": "Capital, holders and the market",
+    "internal": "Internal"
+  }
 }

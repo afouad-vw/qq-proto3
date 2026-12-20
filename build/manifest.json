@@ -1,12 +1,12 @@
 {
   "generator_version": "2.0.0",
   "source_set": "QuidQuo Frameworks Round 2 (16 December 2026)",
-  "foundation_04_sha256": "b75f11cc00a1017f9948432709b6cd1a6486c6d1d590dc2ecea936e22d4707fd",
+  "foundation_04_sha256": "8dbc1cf651feb9924f12a8a48d0a349c1972477ebfd72a3e7ca8fe269750079d",
   "agents": [
     {
       "agent": "Aether",
       "source": "AGENT_Aether.md",
-      "sha256": "9411a20807aef023a00fd05cad08f6877726f728b2829a3936763e5e425091f5",
+      "sha256": "0cdc940d21828c0b6bd2a839050d67d571511eeba86d8ca64223a64e1f8ad8a9",
       "gates": [
         "Any write ability on a connected system",
         "A threshold reached mid-run",
@@ -23,7 +23,7 @@
     {
       "agent": "Assessment Agent",
       "source": "AGENT_Assessment_Agent.md",
-      "sha256": "82d6ddd86af15b0e50b57a79042cf8089e73260162b9aa46e30d2b9677e3283a",
+      "sha256": "dc3b8b1595f00f60dafee7921c68dddbd380cc653349f1563eb8918e9b094175",
       "gates": [
         "End of Venture Assessment",
         "Any write ability on a connected system",
@@ -39,7 +39,7 @@
     {
       "agent": "Build Agent",
       "source": "AGENT_Build_Agent.md",
-      "sha256": "166c9c2c43d84451c18c7962b3a5698336ca42b971f788301701e614503dad63",
+      "sha256": "9bad9b650076a13401828a969fbbb357add8cecd65d2a58df8e9516b9ba1f176",
       "gates": [
         "validation.real.verdict",
         "Entry to Business model & strategy",
@@ -83,7 +83,7 @@
     {
       "agent": "Deal Flow Agent",
       "source": "AGENT_Deal_Flow_Agent.md",
-      "sha256": "2af7a3b9d4c8e04ae1656d93c5c6faa446070944ff6e98572a8b9496b1aae9d8",
+      "sha256": "6ec135866314968a54d0f188247c70e1ff0c41867b54611807592b07b7468671",
       "gates": [
         "Any deal state movement",
         "Any document or data-room section shared, and to whom",
@@ -99,7 +99,7 @@
     {
       "agent": "Deal Terms Agent",
       "source": "AGENT_Deal_Terms_Agent.md",
-      "sha256": "8115c037942f7df3d2db3e68a027de91c06ab20fd93b6036c0a43f8647b9811b",
+      "sha256": "95fee4c0f2617c4c6e9edab21dcaf0c145fd0a45af0ee469b08ceec92ffafadc",
       "gates": [
         "Any terms proposal or counter-proposal; any document sent or signed",
         "Any write ability on a connected system",
@@ -114,7 +114,7 @@
     {
       "agent": "Identity Agent",
       "source": "AGENT_Identity_Agent.md",
-      "sha256": "096b951414efbdc9e1df1ac87d295ef3bade7b15217782129639d2c3fe148411",
+      "sha256": "9d27f64167aa9c3cf1cd8d65cef29d9669b14403d1a45dee0212f0b2093769bb",
       "gates": [
         "End of Onboarding",
         "Any write ability on a connected system",
@@ -130,7 +130,7 @@
     {
       "agent": "Investor Relations Agent",
       "source": "AGENT_Investor_Relations_Agent.md",
-      "sha256": "cd070c35b8d69f0fa08346ec1bbd359293e315f0fb1355b6c2915da236e0967e",
+      "sha256": "9926c07a36d7188b7aa774876615103427c1c3da704f82a4d88763a6ad6c9a24",
       "gates": [
         "Any report or update released; any governance action; any correction to an issued report",
         "Any write ability on a connected system",
@@ -144,7 +144,7 @@
     {
       "agent": "Market Agent",
       "source": "AGENT_Market_Agent.md",
-      "sha256": "338871410009921456473f8e02d72e8368d3eb019b136e752b39cbf421fb9c75",
+      "sha256": "46499fd90c0e8bd88172fb45d00a01a3afa960c38c7e6d07a43a555c9518e6a8",
       "gates": [
         "Any write ability on a connected system",
         "A threshold reached mid-run"
@@ -157,7 +157,7 @@
     {
       "agent": "Presence Agent",
       "source": "AGENT_Presence_Agent.md",
-      "sha256": "8032331bb9ee72a1f4edc5af3104a82537ceb9aeb07c955f583d45acd8358547",
+      "sha256": "a0bfe86fb75c3ae4b65c5fdfd1fe9747dbf8dd28328fa4592dfb7b9283ce4425",
       "gates": [
         "Any post, message or invitation; anything mentioning the raise",
         "Any write ability on a connected system",
@@ -171,7 +171,7 @@
     {
       "agent": "Staffing Agent",
       "source": "AGENT_Staffing_Agent.md",
-      "sha256": "ad21605699a7ef7b0d3a9e0ef13a18622a7bc14770129bb82190de95c16bd5a0",
+      "sha256": "dd34b4f89ae8dd72139cf5521b153c8daf9ecae832faac549a35b711df8e3209",
       "gates": [
         "Purchase: plan, seniors, kits, capacity",
         "Any write ability on a connected system",
@@ -210,7 +210,7 @@
         "Session",
         "Modes"
       ],
-      "sha256": "79c7a52958ed1efa5ec2f05d2736c6f8453487e0c2dec7a390495a98791c006a"
+      "sha256": "2cfebe16f22342c3ad456f2c5a34125dac315694b43d2017cb76d94c76d64425"
     },
     {
       "id": "F_02B_Tier_Kits_Capacity",
@@ -230,7 +230,7 @@
         "Session",
         "Modes"
       ],
-      "sha256": "78e0537908097460cef958f88f866c37c53e4952a70e1f79e75fdec12cae69fe"
+      "sha256": "34841335f2617031ed6dcee63ef5c5d77807289372b7141782ce5fd295ca02aa"
     },
     {
       "id": "F_02_Venture_Assessment",
@@ -257,7 +257,7 @@
         "Output Layout",
         "Modes"
       ],
-      "sha256": "02beebdbbb5e8c8d7095014dfdfd30c6868cc3da7971c656c9fd87e4e55752aa"
+      "sha256": "680fbdf1d94ed92e58845375bbd789f757c6785c2dc7865b7914b583205f876f"
     },
     {
       "id": "F_03B_Problem_Definition",
@@ -274,7 +274,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "2c2290e4c014079206944c8f71dc64af7aa0c130149cb0b1c6e9a8f21d556ea4"
+      "sha256": "2b4a9cbf4a8d16ec3fa544ef5dae1a0de8e472ff8d4a69916783fa2bbcff22e2"
     },
     {
       "id": "F_03C_Ideation",
@@ -291,7 +291,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "73f541f918d328137d70a619196a487812b688dc3784105dc190ce1239cf06ac"
+      "sha256": "b197057231cb3a206ca2e29f131698f907f7dc5752e8c6f72ef43385adcb154f"
     },
     {
       "id": "F_03D_AI_Validation",
@@ -310,7 +310,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "c09dc28c4371f8bb1db0aeb21e5525a52dc5e2a4d2e50e209c52c03344f8052a"
+      "sha256": "8a6528a8ef6891aba7ce734e51380441af5c6e24d110c0bc1f0aab35c20cd1a3"
     },
     {
       "id": "F_03K_Knowledge_Curation",
@@ -327,7 +327,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "4e9964af443ef343edde44626660d0f1801f227ec31cb180729094c81acc1966"
+      "sha256": "77ae8b61ee6d0db294ccfc86ecabd727dd846ab0b1b7457b3a1de231382aaac1"
     },
     {
       "id": "F_03O_Orientation",
@@ -344,7 +344,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "884ca79cb9b9068390cd5981d736b123f158565293688bdce5c0bdb9e0dfcd06"
+      "sha256": "86fbe809b0f20bb7ec4c06e1024a3cabdd00699c44c6238dfeba02ffe4200dce"
     },
     {
       "id": "F_04A_Market_Assessment",
@@ -364,7 +364,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "d26f862ed7e0768aee29054d544191eb0dbfbc36884d006a6088b0a4a68af0d7"
+      "sha256": "bb240249ad3c74bb4164209defee027d16371bbef394abfa5dcecc03ea58534c"
     },
     {
       "id": "F_04B1_Business_Model",
@@ -383,7 +383,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "fcad5817b45c9f0456b3e1ae644c0871e31fc4f3815f4a23d6bef7fb8079afa0"
+      "sha256": "faa6d73d32211d6592b3ac859e320c88f59b52dfb1c4627d521dfbd86c467899"
     },
     {
       "id": "F_04B2_Strategy",
@@ -401,7 +401,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "3d163f00bab2b80fd905f8cee920b104df91a84c94f63680fba8ae9829f3fe46"
+      "sha256": "c0c88a97db191e0833e1bf153e0220f5278d911a87826371e3521a069b1d4f67"
     },
     {
       "id": "F_04C1_Brand_Infrastructure",
@@ -421,7 +421,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "7d3728ffb865e0b0bdca9ea36cc2ccb91464b51536600e149cc914dd2d438d8d"
+      "sha256": "62ef70625bb9242148ad9280a53fd6c927c4bec2fc8d243955b79efccd2609f6"
     },
     {
       "id": "F_04C2_Product_Design",
@@ -437,14 +437,14 @@
         "4 Structure & UX Direction",
         "5 Features Matrix",
         "6 AI Leverage",
-        "7 MVP",
+        "7 first release",
         "8 Roadmap",
         "9 Architecture",
         "Conclusion",
         "Elicitation",
         "Session"
       ],
-      "sha256": "f45649f88ba14d842ffa29d614c831da6fe4d06aab4fc6c5285d248254182841"
+      "sha256": "53a7a4318cc2c38d4ba79976d4a0fda1c1e4cf9d79cc4886e642f54bf7a75bf8"
     },
     {
       "id": "F_04C3_Commercial_Services",
@@ -463,7 +463,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "a1233919bf20053af9634a66d2df6ba4ee13fb3001c17ad149a7a204edf50120"
+      "sha256": "90c20a08322815b86b8ca700d140ee373f32743563014c6de2be5c850b638f17"
     },
     {
       "id": "F_04C4_Growth_Marketing",
@@ -484,7 +484,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "1252b61e3c39744623e29897b71283f916ef104ef89ca85cc5bd724160509f99"
+      "sha256": "57b5c52b421e4ffe2353c1d6b6a46e363830ac8010f245ce3ba5915952884386"
     },
     {
       "id": "F_04C5_Operations",
@@ -502,7 +502,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "3b918b0511260f13bdf7ae90c5331f948f5b46a0f95de9d4da310aab9c41fe20"
+      "sha256": "f9f71bee9542a8a81e95aaf27b0af87ada5762529f6f74b07237e1ee17fbe31e"
     },
     {
       "id": "F_04C6_Legal",
@@ -524,7 +524,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "c6de59f83e6382b26bfaaefc25f6257d92cd9b52b33845aeffc674b30516af59"
+      "sha256": "e2f91b004d2ac0bbf648a201d9b8c2c922a6913656856f1b250c3b5bfdcaca62"
     },
     {
       "id": "F_04C7_Org_HR",
@@ -544,7 +544,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "fcfbeb71ad251b146f7a3e10e4effa68b9d4ed9340a313f5ce1cab7664bbd8a9"
+      "sha256": "387a3369705471614bbc130fb80f8d9d4c7a0cdaff15384faee4fff4a2bab815"
     },
     {
       "id": "F_04C8_Business_Intelligence",
@@ -570,7 +570,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "9e499e8c1987121fe615b96f007aaa3d013f17dbe7eb9f0b7266e47f872ed059"
+      "sha256": "aa6b83994f79fb928fed604fbfb655a5257899065557418c8cf0cb59fd613c7f"
     },
     {
       "id": "F_04D_Financial_Plan",
@@ -594,7 +594,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "d945b1a1b4f16e788582ed0da4559b3dbcc9cd31af1e590ae13bd80d65e91133"
+      "sha256": "65db9c02af50a26062bbde8d64bdc502518657427415818aa850da05e957370e"
     },
     {
       "id": "F_04V_Real_World_Validation",
@@ -611,7 +611,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "202aaf4a229dc101de01f93e909519daead3a3a61607efd258c87e07d6f9aa90"
+      "sha256": "71b60d42fb4468a5a3558188b068de41a5d3c9f4114fab9e954b5a43429fd32a"
     },
     {
       "id": "F_05A_Brand_Development",
@@ -628,7 +628,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "631e158cc9cb92c08ac5ef4470e6f617940f5cab277aa48b7d3df4463c67c50c"
+      "sha256": "c1be14f26698d86e31a956c693e77ef7b5c0b550449d5131571134937f740f58"
     },
     {
       "id": "F_05B_Product_Development",
@@ -644,11 +644,11 @@
         "4 Prototype Types",
         "5 The Build Kit",
         "6 Build Kit",
-        "7 MVP Checks",
+        "7 First-release Checks",
         "Elicitation",
         "Session"
       ],
-      "sha256": "ef9995ed2bfbd715dba6c1c971ed5531f223880e561bb8833b17583e6fb859df"
+      "sha256": "6d7302f798118450d42b529bece64eea2d99cf72889772dce12a3df714dd8719"
     },
     {
       "id": "F_05C_Business_Setup_Integrations",
@@ -665,7 +665,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "86a0ca44f56eec69a6a82b5dbd51b52f7fde76d444349a86eebfbfe4805decad"
+      "sha256": "3da89e77c02eeefceb0158d642285bfcd72db1ec8f7da491fc4b859e7c76ee75"
     },
     {
       "id": "F_06A_Investor_Materials",
@@ -686,7 +686,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "88559f6b4403af1d0e9222c8c4313d6e0fa198605c8d4d8a1080a1ac49e0c0ff"
+      "sha256": "10b8e84c1b8dc9b43084ef00eba5bf61cc715aa337e199f185677978b3c03db5"
     },
     {
       "id": "F_06B_Valuation",
@@ -704,7 +704,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "8ed1338ef15a987a8e08d216fd5015f4b2c2828f004ddcdeb85893501042a23c"
+      "sha256": "28240c540df36d62fc947ee5f8e0a53f7228343159121ad75a6dd75865a2b336"
     },
     {
       "id": "F_06C_Data_Room",
@@ -719,7 +719,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "0111ed44b28d837a7e40b531c93110cdaceffeb205d990a0fd88e71de76aeb24"
+      "sha256": "5c7a41ba4cc6ae72a6ecb666c6482b62720428134b69f40538fbb66936427626"
     },
     {
       "id": "F_06D_Fundraising_Strategy",
@@ -737,7 +737,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "8e8f032ff189f1eaca4e15002bc947c63bb88744f5dda97eba2c574a19da85a1"
+      "sha256": "91351dcc43e1f8af7fa58711c3a3d2d63c4eaf24aa3d0b27d6a03ba5a210ca8e"
     },
     {
       "id": "F_06E_Venture_Score",
@@ -756,7 +756,7 @@
         "Session",
         "Output Layout"
       ],
-      "sha256": "363c0ee2f9f0187572f044922b41b5604dc1aa6dbc59192bb941553809125689"
+      "sha256": "3f792d2de50b2645fc55cb49e3d84e9be5dda4b3511ec701db2612d443d659ef"
     },
     {
       "id": "F_06F_Fundraising_Pipeline",
@@ -778,7 +778,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "ae141da5743a22a8a10b7ae33c849c030371c4e76fdec3b2bd1cc2967c5ad42d"
+      "sha256": "1b564fb10d4e5c74f62fb181170269d1cead02f5a94e5d8beda91e7461dd1f02"
     },
     {
       "id": "F_06G_Exit_Strategy",
@@ -798,7 +798,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "cfded2d85ba07c3c8b1f20d7ce01c9f09614edc2ea6f6ffdf4a59b5fb178a644"
+      "sha256": "7a1182d1b9194e27edd3c22f0094ae989d2e42d19a5999c3d8f8aa246d1e1639"
     },
     {
       "id": "F_06H_Terms_Conversion",
@@ -815,7 +815,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "a18438c868d1452cc72c864c14888b782a3e6f181dfc4c788aad8adad7afe47b"
+      "sha256": "55801337f55cc51865c78629ae93e8bb95cee4a7ede5bbffc2fa2d4f211c6c3f"
     },
     {
       "id": "F_07_Performance",
@@ -838,7 +838,7 @@
         "Elicitation",
         "Session"
       ],
-      "sha256": "08cf71a15cc4a0989f5efa38ebaa95bd7e486a1ed2adc50c0e5440069904ca34"
+      "sha256": "4752959694cdbe7aed524119f9daee384358794da4fb28278ef81bc567de390f"
     },
     {
       "id": "F_08_Market_Intelligence",
@@ -855,7 +855,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "d47303b4c5295a4abbb32d67bafa9a9594c605d9cf219e276683f5b170829e76"
+      "sha256": "2cca4d584ad1c009f08a43c181fbc47f2409eca477d957e279d04760536a1600"
     },
     {
       "id": "F_09_Investor_Relations",
@@ -872,7 +872,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "cb73ccfc4e5aec390c1fbc05a4daf2cf314007ed4b82bb9f50932a1493d74555"
+      "sha256": "ec6bc731a5111c85f84c15ff9af7334f0f25d5f463c0dd1e653e45944fedba2e"
     },
     {
       "id": "F_10_Presence",
@@ -889,7 +889,7 @@
         "Session",
         "Worked Example"
       ],
-      "sha256": "9c3acf9eba3b8ab892c3e79d81c68b53f780c61a0ebf1188ea88aa9d3bbd3d36"
+      "sha256": "6d3aad814d7e153f699ca2456714a80a0bc83127aa075d3cc6fbbf5bcd47ea06"
     },
     {
       "id": "PL_01_Control_Plane",
@@ -902,20 +902,20 @@
         "1 The Six Agents",
         "2 Pause and Appeal"
       ],
-      "sha256": "515cfc59dced30f1381f04f95086b0fd4e699fdf5888e4c827213e27ff304942"
+      "sha256": "e4366ca7d6255be5e9cb0daca3717efbe35414213c0a09051953af942f9804af"
     },
     {
       "id": "PL_02_Daily_Rhythm_and_Briefing",
       "framework_id": "PL_02",
       "owner": "Aether",
       "release": "1",
-      "steps": 6,
+      "steps": 7,
       "fc1": false,
       "reference_sheets": [
         "1 Rhythm Settings",
         "2 What Aether Writes"
       ],
-      "sha256": "286c084ed9a3184844893dcd78546f14e69a43240574eb47a3e31e9e03a42f5c"
+      "sha256": "c4946a5b3937772243e50487bab839495511fd3fba37f19af4335ce40b371f57"
     },
     {
       "id": "PL_03_Investors_and_Holders_Outside_the_Platform",
@@ -928,7 +928,7 @@
         "1 The Link",
         "2 Who Uses It"
       ],
-      "sha256": "658652bf3dedb8e6cf8ed9625febcf7c8a68de4d097f300f1ddc4d420d54aa71"
+      "sha256": "377b9152db8c8967c23144b381b4a7f10ab551dbc19c3052e727347e52c88154"
     },
     {
       "id": "PL_04_The_Seal",
@@ -940,7 +940,7 @@
       "reference_sheets": [
         "1 What a Seal Holds"
       ],
-      "sha256": "c06b83f9196fdebffcb5317e4689997a4fa283b320c8f6478b185aa218fe04f5"
+      "sha256": "bde61115e6545344936fdc98fa934c0cddf59a7f8055aa344b3ea0ef40a9c2f7"
     },
     {
       "id": "PL_05_Landing",
@@ -952,7 +952,7 @@
       "reference_sheets": [
         "1 Rules"
       ],
-      "sha256": "2e507c7d76a626ff57eaa7f463462820addecfc69147335fd6b5ef260d0f1aed"
+      "sha256": "63e542e4da03779e64514868ae16861342e63bb308c6891227bf7a84cbb13d7b"
     },
     {
       "id": "PL_06_Direct_Door_and_Reconvergence",
@@ -965,7 +965,7 @@
         "1 Reconvergence",
         "2 The Gate"
       ],
-      "sha256": "427294f65a4d6f6372feda0b81c91570a5281702d4881508c95422d9dd1343bc"
+      "sha256": "7721de81b64672061a5c732c389372b6be535147917c3f76570786bd2b01efe3"
     },
     {
       "id": "PL_07_Relationship_Records",
@@ -977,7 +977,7 @@
       "reference_sheets": [
         "1 Record"
       ],
-      "sha256": "852a08002fe91688938714fc83df3f11b2ab740a56a5c8d798e370624ddd134b"
+      "sha256": "04b5347cb127b0b11e17b44d637824e0f69958a90723e160ff863b58158566f7"
     },
     {
       "id": "PL_08_Capacity_Metering_and_Plans",
@@ -990,7 +990,7 @@
         "1 Plans (packages.json)",
         "2 Metering"
       ],
-      "sha256": "9e1a15a7102b93de85f7d445524d7f03d629439c14951abb74f9d06e62847b5f"
+      "sha256": "123e6899030e8b0da8f39b1a6af507fbeb4fa6ea64e57d75be5d98a4ed9ba778"
     },
     {
       "id": "PL_09_Organisation_Layer",
@@ -1002,7 +1002,7 @@
       "reference_sheets": [
         "1 What It Holds"
       ],
-      "sha256": "fcebb1ea23b1218fd0d60f2974520d616b62b726d244d703435b39fb0fc997bb"
+      "sha256": "9a381a844eed4f3c43d55a053090cd2d572d6fd792c923bc64a05a57d3198857"
     },
     {
       "id": "PL_10_Agent_Credentials_and_Ask-First_Writes",
@@ -1014,11 +1014,11 @@
       "reference_sheets": [
         "1 Rules"
       ],
-      "sha256": "42e00ad335bf411a40e5ec60d7c350e925276a627ae683d67caedaed3c66e21a"
+      "sha256": "24025de59bff20b22b98472a244c2249ff1cdc578047f43bb847f57263af3e39"
     }
   ],
   "step_counts": {
-    "agent": 252,
+    "agent": 253,
     "single call": 118,
     "code": 125,
     "person": 21
