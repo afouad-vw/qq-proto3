@@ -2,16 +2,19 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const SEQ: [string, string][] = [["day1","S1"],["day1","S2"],["day1","S3"],["day1","S4"],["day1","S5"],["day1","S6"],["week1","S7"],["week1","S8"],["week1","S9"],["month3","S10"],["month3","S16"],["raise","S11"],["raise","S12"],["raise","S13"],["close","S14"],["between","S15"],["between","S17"]];
+// Pharma Cold Chain Record, the deepest record, on all 17 screens; the original's other ventures on the screens their record carries.
+const SEQ: [string, string][] = [...Array.from({ length: 17 }, (_, k) => ["pharma_cold_chain", `S${k + 1}`] as [string, string]),
+  ["haulvine", "S7"], ["haulvine", "S11"], ["approqa", "S14"], ["harfora", "S7"], ["routanza", "S10"], ["crunavi_foods", "S15"]];
 
 for (const mode of ["dark", "light"] as const) {
-  for (const [chapter, screen] of SEQ) {
-    test(`${screen} ${mode}: loads, accessible, matches snapshot`, async ({ page }) => {
+  for (const [venture, screen] of SEQ) {
+    const name = venture === "pharma_cold_chain" ? screen : `${venture}-${screen}`;
+    test(`${name} ${mode}: loads, accessible, matches snapshot`, async ({ page }) => {
       const errors: string[] = [];
       page.on("pageerror", (e) => errors.push(e.message));
       page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("favicon")) errors.push(m.text()); });
       await page.emulateMedia({ colorScheme: mode, reducedMotion: "reduce" });
-      await page.goto(`/?chapter=${chapter}&screen=${screen}&still`, { waitUntil: "networkidle" });
+      await page.goto(`/?venture=${venture}&screen=${screen}&still`, { waitUntil: "networkidle" });
       await expect(page.locator("main h1")).toContainText(screen);
       // Nothing on the screen may be left transparent (opacity counts as visible to Playwright, not to people).
       await page.waitForTimeout(400);
@@ -22,7 +25,7 @@ for (const mode of ["dark", "light"] as const) {
       const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
       expect(axe.violations.map((v) => `${v.id}: ${v.nodes.length} × ${v.help}`)).toEqual([]);
       expect(errors).toEqual([]);
-      await expect(page).toHaveScreenshot(`${screen}-${mode}.png`, { fullPage: true });
+      await expect(page).toHaveScreenshot(`${name}-${mode}.png`, { fullPage: true });
     });
   }
 }

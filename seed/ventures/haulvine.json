@@ -1,0 +1,189 @@
+{
+ "$comment": "Haulvine's record in the canonical seed (/seed/ventures/): one of the original prototype's ventures, at a real point in its year. Illustrative example. Not a real venture's data.",
+ "id": "haulvine",
+ "name": "Haulvine",
+ "description": "A freight marketplace for business shippers",
+ "city": "Cairo",
+ "sector": "Logistics",
+ "owner": "Hana Rifaay",
+ "members": [
+  "Hana Rifaay",
+  "Tamer Saad"
+ ],
+ "state": "raising",
+ "state_label": "Raising its seed round",
+ "present_on": "2026-12-12",
+ "round": {
+  "label": "Seed",
+  "target": 111500,
+  "currency": "USD",
+  "local": "EGP 6.0M"
+ },
+ "kyv": {
+  "composite": 52,
+  "confidence": 0.58
+ },
+ "vital_signs": [
+  {
+   "id": "desirability",
+   "label": "Desirability",
+   "value": 60,
+   "confidence": 0.62
+  },
+  {
+   "id": "viability",
+   "label": "Viability",
+   "value": 48,
+   "confidence": 0.55
+  },
+  {
+   "id": "feasibility",
+   "label": "Feasibility",
+   "value": 55,
+   "confidence": 0.6
+  },
+  {
+   "id": "impact",
+   "label": "Impact",
+   "value": 45,
+   "confidence": 0.55
+  },
+  {
+   "id": "readiness",
+   "label": "Readiness",
+   "value": null,
+   "text": "Seed bar: 3 of 4 items; a second customer reference is missing"
+  },
+  {
+   "id": "runway",
+   "label": "Runway",
+   "value": null,
+   "text": "9 months, from connected accounting"
+  }
+ ],
+ "plan": "full_team",
+ "seniors": [
+  "build",
+  "deal_flow",
+  "deal_terms",
+  "investor_relations",
+  "market",
+  "presence"
+ ],
+ "home": {
+  "venture_context": "14 of 16 done",
+  "agents": 2,
+  "pipeline": "Zemvora Seed Partners has the data room",
+  "knowledge_base": 22,
+  "connectors": "Accounting connected",
+  "decisions": 1
+ },
+ "modules": [
+  {
+   "name": "Problem and market",
+   "status": "Done"
+  },
+  {
+   "name": "Business model",
+   "status": "Done"
+  },
+  {
+   "name": "Validation",
+   "status": "Done, with real evidence"
+  },
+  {
+   "name": "Financial plan",
+   "status": "Done"
+  },
+  {
+   "name": "Brand",
+   "status": "Done"
+  },
+  {
+   "name": "Investment readiness",
+   "status": "In progress: a second customer reference"
+  }
+ ],
+ "knowledge": [
+  "Deck v5",
+  "Shipper contracts, three",
+  "Carrier onboarding policy"
+ ],
+ "connectors": [
+  {
+   "name": "Accounting",
+   "status": "Connected, read only"
+  },
+  {
+   "name": "Email",
+   "status": "Draft only; sending asks first"
+  }
+ ],
+ "deals": [
+  {
+   "name": "Zemvora Seed Partners (fictional)",
+   "state": "disclose",
+   "reason": "fit_confirmed_on_call",
+   "on": "2026-12-03"
+  },
+  {
+   "name": "Lumarra Angels (fictional)",
+   "state": "connect",
+   "reason": "asked_for_materials",
+   "on": "2026-11-27"
+  },
+  {
+   "name": "Vantrell Ventures (fictional)",
+   "state": "scouting",
+   "reason": null,
+   "on": "2026-12-09"
+  },
+  {
+   "name": "Kalvessa Capital (fictional)",
+   "state": "passed",
+   "reason": "sector_out_of_mandate",
+   "on": "2026-11-18"
+  }
+ ],
+ "briefings": [
+  {
+   "slot": "morning",
+   "on": "2026-12-12",
+   "items": [
+    {
+     "agent": "deal_flow",
+     "text": "Zemvora Seed Partners opened the data room's financial plan twice yesterday."
+    },
+    {
+     "agent": "build",
+     "text": "The second customer reference is the one item left on the seed bar."
+    },
+    {
+     "agent": "deal_flow",
+     "text": "A follow-up to Lumarra Angels, drafted and waiting for you.",
+     "state": "awaiting_approval"
+    }
+   ]
+  }
+ ],
+ "escalations": [
+  {
+   "id": "haulvine_esc_1",
+   "agent": "deal_flow",
+   "action": "Send Lumarra Angels the follow-up with the updated deck",
+   "state": "awaiting_approval",
+   "values": [
+    [
+     "To",
+     "Lumarra Angels, by verified-email link"
+    ],
+    [
+     "Attached",
+     "Deck v5, Sealed on QuidQuo"
+    ]
+   ],
+   "consequence": "It leaves the platform and cannot be recalled.",
+   "affirm": "Send"
+  }
+ ]
+}

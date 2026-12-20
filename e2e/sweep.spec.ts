@@ -1,25 +1,25 @@
-// The pre-deploy sweep: every screen in every chapter, at phone, tablet and desktop widths.
+// The pre-deploy sweep: every screen on every sample venture, at phone, tablet and desktop widths.
 // No page error, no console error, nothing wider than the screen, every interactive element named,
 // and the keyboard can reach the main action. Run on its own: `npx playwright test e2e/sweep.spec.ts`.
 import { test, expect } from "@playwright/test";
-import seed from "../seed/venture.json";
+import seed from "../seed";
 
-// Each chapter shows its own screens (the seed's chapter list); S17, internal, is reached at the last chapter.
-const CHAPTERS = seed.chapters.map((c) => c.id);
-const screensOf = (chapter: string) => [...seed.chapters.find((c) => c.id === chapter)!.screens, ...(chapter === "between" ? ["S17"] : [])];
+// Every venture in the switcher, on every screen: its own surfaces, and a pointer to Pharma Cold Chain Record's where its record has none.
+const VENTURES = ["pharma_cold_chain", ...seed.sample_ventures.map((v) => v.id)];
+const screensOf = () => Array.from({ length: 17 }, (_, k) => `S${k + 1}`);
 const SIZES = { phone: { width: 360, height: 780 }, tablet: { width: 820, height: 1180 }, desktop: { width: 1440, height: 900 } };
 
 for (const [size, viewport] of Object.entries(SIZES)) {
   test.describe(size, () => {
     test.use({ viewport });
-    for (const chapter of CHAPTERS) {
-      test(`every screen at ${chapter}`, async ({ page }) => {
+    for (const venture of VENTURES) {
+      test(`every screen on ${venture}`, async ({ page }) => {
         test.setTimeout(180_000);
         const problems: string[] = [];
         page.on("pageerror", (e) => problems.push(`pageerror: ${e.message}`));
         page.on("console", (m) => { if (m.type() === "error" && !m.text().includes("favicon")) problems.push(`console: ${m.text()}`); });
-        for (const screen of screensOf(chapter)) {
-          await page.goto(`/?chapter=${chapter}&screen=${screen}&still`, { waitUntil: "networkidle" });
+        for (const screen of screensOf()) {
+          await page.goto(`/?venture=${venture}&screen=${screen}&still`, { waitUntil: "networkidle" });
           await expect(page.locator("main h1")).toContainText(screen);
           const issues = await page.evaluate(() => {
             const out: string[] = [];
@@ -65,8 +65,8 @@ test("the landing page at every size has no overflow, errors or unnamed controls
   }
 });
 
-test("keyboard only: the demo steps, a confirmation confirms, focus is always visible", async ({ page }) => {
-  await page.goto("/?chapter=day1&screen=S5&still", { waitUntil: "networkidle" });
+test("keyboard only: a confirmation confirms, and focus is always visible", async ({ page }) => {
+  await page.goto("/?venture=pharma_cold_chain&screen=S5&still", { waitUntil: "networkidle" });
   let reached = false;
   for (let k = 0; k < 80 && !reached; k++) {
     await page.keyboard.press("Tab");
@@ -81,5 +81,5 @@ test("keyboard only: the demo steps, a confirmation confirms, focus is always vi
   }
   expect(reached).toBe(true);
   await page.keyboard.press("Enter");
-  await expect(page.getByText("Confirmed by Nour Halim")).toBeVisible();
+  await expect(page.getByText("Confirmed by Nour Ghoneimy")).toBeVisible();
 });

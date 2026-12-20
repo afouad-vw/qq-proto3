@@ -2,7 +2,7 @@
   "name": "quidquo-prototype",
   "version": "0.1.0",
   "private": true,
-  "description": "QuidQuo prototype rebuild: the production front end behind a typed contract (Prototype Brief v1.2) and the landing page (Landing Page Brief v2.3).",
+  "description": "QuidQuo build pack: what the screens do not show, a reference build of the screens behind a typed contract (Prototype Brief v1.3), and the landing page (Landing Page Brief v2.4).",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

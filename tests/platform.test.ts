@@ -29,6 +29,15 @@ describe("plans (packages.json)", () => {
   });
   it("never names a plan QuidQuo", () => expect(pkgs.plans.every((p) => !/quidquo/i.test(p.label))).toBe(true));
   it("never discounts metered capacity for founding members", () => expect(pkgs.founding_members.applies_to_metered_capacity).toBe(false));
+  it("carries the terms set on 19 December: senior prices, a capped cohort and a cap that pauses, never locks out", () => {
+    const team = pkgs.plans.find((p) => p.id === "team") as any;
+    const s = team.senior_prices_monthly;
+    expect(79 + s.build + s.market + s.presence).toBe(199);
+    expect(79 + s.build + s.deal_flow + s.deal_terms + s.investor_relations + s.market + s.presence).toBeLessThan(499);
+    expect((pkgs as any).founding_members.cohort).toEqual({ founder_side_first_wave: 5, founder_side_cap: 15, investor_side_cap_from_release_2: 10 });
+    expect((pkgs as any).spend_controls.at_daily_cap).toMatch(/never lock out/);
+    expect((pkgs as any).overflow.pack_valid_months).toBe(12);
+  });
 });
 
 describe("invariants", () => {
@@ -43,13 +52,12 @@ describe("invariants", () => {
   });
 });
 
-describe("the contract replays chapters", () => {
-  it("shows no assessment before it is scored and the team only after purchase", async () => {
-    expect((await seedAdapter.roster("day1")).staffed).toEqual(["build", "market", "presence"]);
-    expect(await seedAdapter.deals("month3")).toEqual([]);
-    expect((await seedAdapter.deals("raise")).length).toBe(3);
-    expect((await seedAdapter.venture("month3")).company_formed).toBe(false);
-    expect((await seedAdapter.venture("raise")).company_formed).toBe(true);
+describe("the contract, at each venture's present", () => {
+  it("shows Pharma Cold Chain Record's team, deals and company as its record has them", async () => {
+    expect((await seedAdapter.roster("pharma_cold_chain")).staffed).toEqual(["build", "market", "presence", "deal_flow", "deal_terms", "investor_relations"]);
+    expect((await seedAdapter.deals("pharma_cold_chain")).length).toBe(4);
+    expect((await seedAdapter.venture("pharma_cold_chain")).company_formed).toBe(true);
+    expect(await seedAdapter.deals("haulvine")).toEqual([]);
   });
   it("defaults an unknown capability flag to off", async () => expect(await seedAdapter.capabilityFlag("SA", "assessment")).toBe("off"));
 });
@@ -68,11 +76,11 @@ describe("evaluation set", () => {
 });
 
 import screens from "../build/screens.json";
-import seedRaw from "../seed/venture.json";
-describe("the demo", () => {
-  it("lists all 17 screens and places every chapter's screens in the list", () => {
+import seedRaw from "../seed";
+describe("the prototype", () => {
+  it("lists all 17 screens, each in a known group, with no chapter", () => {
     expect(screens.screens.map((s) => s.id)).toEqual(Array.from({ length: 17 }, (_, k) => `S${k + 1}`));
-    for (const c of seedRaw.chapters) for (const s of c.screens) expect(screens.screens.some((x) => x.id === s)).toBe(true);
+    for (const s of screens.screens) { expect(Object.keys(screens.groups)).toContain(s.group); expect("chapter" in s).toBe(false); }
   });
   it("keeps every name invented and every figure labelled", () => {
     const text = JSON.stringify(seedRaw);

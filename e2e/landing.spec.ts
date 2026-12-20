@@ -36,7 +36,7 @@ test("the hero's stage lights up How it works and fills the form; both steps sen
   await page.getByLabel("Name", { exact: true }).fill("Test Founder");
   await page.getByRole("button", { name: "Let's QuidQuo" }).click();
   await expect(page.locator("#err-ticks")).toContainText("Both ticks are needed");
-  await page.getByLabel("I can share real documents during the beta").check();
+  await page.getByLabel("I can share real documents").check();
   await page.getByLabel("I can join a short interview").check();
   await page.getByRole("button", { name: "Let's QuidQuo" }).click();
   await expect(page.getByText("Request received.")).toBeVisible();

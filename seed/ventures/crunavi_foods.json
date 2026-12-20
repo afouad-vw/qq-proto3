@@ -1,0 +1,244 @@
+{
+ "$comment": "Crunavi Foods's record in the canonical seed (/seed/ventures/): one of the original prototype's ventures, at a real point in its year. Illustrative example. Not a real venture's data.",
+ "id": "crunavi_foods",
+ "name": "Crunavi Foods",
+ "description": "Healthy packaged snacks for supermarkets",
+ "city": "Giza",
+ "sector": "Consumer",
+ "owner": "Rana Shokeiry",
+ "members": [
+  "Rana Shokeiry",
+  "Hossam Wahba"
+ ],
+ "state": "between_rounds",
+ "state_label": "Between rounds, below plan",
+ "present_on": "2026-12-16",
+ "round": {
+  "label": "Pre-seed",
+  "target": 400000,
+  "currency": "USD",
+  "closed_on": "2025-06-25"
+ },
+ "kyv": {
+  "composite": 44,
+  "confidence": 0.55
+ },
+ "vital_signs": [
+  {
+   "id": "desirability",
+   "label": "Desirability",
+   "value": 56,
+   "confidence": 0.6
+  },
+  {
+   "id": "viability",
+   "label": "Viability",
+   "value": 33,
+   "confidence": 0.52
+  },
+  {
+   "id": "feasibility",
+   "label": "Feasibility",
+   "value": 49,
+   "confidence": 0.55
+  },
+  {
+   "id": "impact",
+   "label": "Impact",
+   "value": 38,
+   "confidence": 0.5
+  },
+  {
+   "id": "readiness",
+   "label": "Readiness",
+   "value": null,
+   "text": "Seed bar: 1 of 4 items"
+  },
+  {
+   "id": "runway",
+   "label": "Runway",
+   "value": null,
+   "text": "6 months, from connected accounting"
+  }
+ ],
+ "plan": "team",
+ "seniors": [
+  "build",
+  "investor_relations",
+  "market"
+ ],
+ "home": {
+  "venture_context": "13 of 16 done",
+  "agents": 2,
+  "pipeline": "Between rounds; two holders",
+  "knowledge_base": 27,
+  "connectors": "Accounting connected",
+  "decisions": 1
+ },
+ "modules": [
+  {
+   "name": "Problem and market",
+   "status": "Stale after the reassessment"
+  },
+  {
+   "name": "Business model",
+   "status": "Stale after the reassessment"
+  },
+  {
+   "name": "Validation",
+   "status": "Done, with real evidence"
+  },
+  {
+   "name": "Financial plan",
+   "status": "Done; live from accounting"
+  },
+  {
+   "name": "Brand",
+   "status": "Done"
+  },
+  {
+   "name": "Investment readiness",
+   "status": "Seed bar: 1 of 4"
+  }
+ ],
+ "knowledge": [
+  "Deck v3",
+  "Supermarket listing terms, two chains",
+  "Production cost workings"
+ ],
+ "connectors": [
+  {
+   "name": "Accounting",
+   "status": "Connected, read only"
+  },
+  {
+   "name": "Email",
+   "status": "Draft only; sending asks first"
+  }
+ ],
+ "ir": {
+  "closed_on": "2025-06-25",
+  "milestones": [
+   "Terms agreed",
+   "Documents signed",
+   "Funds received",
+   "Receipt confirmed by the founders"
+  ],
+  "holdings": [
+   {
+    "on": "2025-06-25",
+    "event": "Instrument issued",
+    "holder": "Sandrel Angels (fictional)",
+    "amount": 250000
+   },
+   {
+    "on": "2025-06-25",
+    "event": "Instrument issued",
+    "holder": "Tessarine Fund (fictional)",
+    "amount": 150000
+   }
+  ],
+  "recap": [
+   "Revenue below plan for the second quarter running",
+   "One supermarket chain cut shelf space by a third",
+   "Runway of six months, read from connected accounting"
+  ],
+  "update": {
+   "title": "Update to holders: runway and the plan",
+   "state": "awaiting_approval",
+   "sealed": true,
+   "note": "Drafted by Investor Relations from the reassessment"
+  },
+  "year_in_review": [
+   {
+    "on": "2025-06-25",
+    "what": "The pre-seed round closed"
+   },
+   {
+    "on": "2026-03-02",
+    "what": "A second supermarket chain listed the range"
+   },
+   {
+    "on": "2026-12-02",
+    "what": "Reassessed at 44, confidence 0.55"
+   }
+  ]
+ },
+ "reassessment": {
+  "on": "2026-12-02",
+  "note": "Re-scored after two quarters below plan",
+  "moved": [
+   {
+    "what": "Composite",
+    "from": 51,
+    "to": 44
+   },
+   {
+    "what": "Viability",
+    "from": 45,
+    "to": 33
+   }
+  ],
+  "did_not_move": "Desirability holds at 56: repeat purchases are steady where the range is on shelf",
+  "staffing": "Staffing proposes keeping the team and adding Deal Flow early, so a bridge can be prepared before runway reaches four months"
+ },
+ "intelligence": [
+  {
+   "text": "A supermarket chain announced a private-label snack range",
+   "source": "Regional Retail Brief (fictional)",
+   "on": "2026-12-08",
+   "why": "Your shelf space"
+  },
+  {
+   "text": "Sugar import duties rise in January",
+   "source": "Official gazette summary (fictional)",
+   "on": "2026-12-04",
+   "why": "Sent to Build: your cost of goods"
+  }
+ ],
+ "presence": {
+  "page": "Crunavi Foods: healthy packaged snacks",
+  "last_post": "None since the reassessment; Presence waits for the plan"
+ },
+ "briefings": [
+  {
+   "slot": "morning",
+   "on": "2026-12-16",
+   "items": [
+    {
+     "agent": "investor_relations",
+     "text": "The update to holders on runway and the plan is drafted and waiting for you.",
+     "state": "awaiting_approval"
+    },
+    {
+     "agent": "market",
+     "text": "Sugar import duties rise in January; sent to Build for the cost of goods."
+    },
+    {
+     "agent": "build",
+     "text": "The financial plan shows six months of runway at the current burn."
+    }
+   ]
+  }
+ ],
+ "escalations": [
+  {
+   "id": "crunavi_esc_1",
+   "agent": "investor_relations",
+   "action": "Release the update on runway and the plan to holders",
+   "state": "awaiting_approval",
+   "values": [
+    [
+     "To",
+     "Two holders, by verified-email link"
+    ],
+    [
+     "Sealed",
+     "Yes, by the platform"
+    ]
+   ],
+   "consequence": "Holders act on what they receive; a correction later needs your confirmation too.",
+   "affirm": "Release update"
+  }
+ ]
+}

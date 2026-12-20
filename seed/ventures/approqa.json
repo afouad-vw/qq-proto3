@@ -1,0 +1,200 @@
+{
+ "$comment": "Approqa's record in the canonical seed (/seed/ventures/): one of the original prototype's ventures, at a real point in its year. Illustrative example. Not a real venture's data.",
+ "id": "approqa",
+ "name": "Approqa",
+ "description": "Purchase approvals for mid-size firms",
+ "city": "Cairo",
+ "sector": "B2B SaaS",
+ "owner": "Laila Gaafary",
+ "members": [
+  "Laila Gaafary",
+  "Ramy Lotfy",
+  "Nada Kamel"
+ ],
+ "state": "after_close",
+ "state_label": "After the close of its seed round",
+ "present_on": "2026-12-14",
+ "round": {
+  "label": "Seed",
+  "target": 750000,
+  "currency": "USD"
+ },
+ "kyv": {
+  "composite": 68,
+  "confidence": 0.71
+ },
+ "vital_signs": [
+  {
+   "id": "desirability",
+   "label": "Desirability",
+   "value": 74,
+   "confidence": 0.78
+  },
+  {
+   "id": "viability",
+   "label": "Viability",
+   "value": 66,
+   "confidence": 0.72
+  },
+  {
+   "id": "feasibility",
+   "label": "Feasibility",
+   "value": 70,
+   "confidence": 0.7
+  },
+  {
+   "id": "impact",
+   "label": "Impact",
+   "value": 62,
+   "confidence": 0.64
+  },
+  {
+   "id": "readiness",
+   "label": "Readiness",
+   "value": null,
+   "text": "Series A bar: 2 of 5 items"
+  },
+  {
+   "id": "runway",
+   "label": "Runway",
+   "value": null,
+   "text": "18 months, from connected accounting"
+  }
+ ],
+ "plan": "full_team",
+ "seniors": [
+  "build",
+  "deal_flow",
+  "deal_terms",
+  "investor_relations",
+  "market",
+  "presence"
+ ],
+ "home": {
+  "venture_context": "16 of 16 done",
+  "agents": 1,
+  "pipeline": "Round closed, two holders",
+  "knowledge_base": 41,
+  "connectors": "Accounting and billing connected",
+  "decisions": 0
+ },
+ "modules": [
+  {
+   "name": "Problem and market",
+   "status": "Done"
+  },
+  {
+   "name": "Business model",
+   "status": "Done"
+  },
+  {
+   "name": "Validation",
+   "status": "Done, with real evidence"
+  },
+  {
+   "name": "Financial plan",
+   "status": "Done; live from billing"
+  },
+  {
+   "name": "Brand",
+   "status": "Done"
+  },
+  {
+   "name": "Investment readiness",
+   "status": "Done for the seed; the Series A bar is next"
+  }
+ ],
+ "knowledge": [
+  "Deck v7",
+  "Seed closing documents",
+  "Net retention workings",
+  "Customer contracts, twelve"
+ ],
+ "connectors": [
+  {
+   "name": "Accounting",
+   "status": "Connected, read only"
+  },
+  {
+   "name": "Billing",
+   "status": "Connected, read only"
+  },
+  {
+   "name": "Email",
+   "status": "Draft only; sending asks first"
+  }
+ ],
+ "ir": {
+  "closed_on": "2026-11-20",
+  "milestones": [
+   "Terms agreed",
+   "Documents signed",
+   "Funds received",
+   "Receipt confirmed by the founders"
+  ],
+  "holdings": [
+   {
+    "on": "2026-11-20",
+    "event": "Instrument issued",
+    "holder": "Calvaro Seed Fund (fictional)",
+    "amount": 500000
+   },
+   {
+    "on": "2026-11-20",
+    "event": "Instrument issued",
+    "holder": "Sandrel Angels (fictional)",
+    "amount": 250000
+   }
+  ],
+  "recap": [
+   "The seed round closed on 20 November 2026 with two holders",
+   "Net retention reached 118%, read from connected billing",
+   "Two enterprise pilots started in Riyadh"
+  ],
+  "update": {
+   "title": "Update to holders, November",
+   "state": "released",
+   "released_on": "2026-12-10",
+   "sealed": true
+  },
+  "year_in_review": [
+   {
+    "on": "2026-02-02",
+    "what": "The team formed"
+   },
+   {
+    "on": "2026-06-15",
+    "what": "Net retention passed 110%"
+   },
+   {
+    "on": "2026-09-08",
+    "what": "The raise seniors joined"
+   },
+   {
+    "on": "2026-11-20",
+    "what": "The seed round closed"
+   }
+  ]
+ },
+ "briefings": [
+  {
+   "slot": "morning",
+   "on": "2026-12-14",
+   "items": [
+    {
+     "agent": "investor_relations",
+     "text": "Both holders opened the November update by their links."
+    },
+    {
+     "agent": "market",
+     "text": "A Gulf procurement platform announced a Series A; sent to Build."
+    },
+    {
+     "agent": "build",
+     "text": "The financial model now runs from connected billing every week."
+    }
+   ]
+  }
+ ],
+ "escalations": []
+}

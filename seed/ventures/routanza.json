@@ -1,0 +1,236 @@
+{
+ "$comment": "Routanza Freight's record in the canonical seed (/seed/ventures/): one of the original prototype's ventures, at a real point in its year. Illustrative example. Not a real venture's data.",
+ "id": "routanza",
+ "name": "Routanza Freight",
+ "description": "Route planning for regional trucking",
+ "city": "Port Said",
+ "sector": "Logistics",
+ "owner": "Sherif Mahrousy",
+ "members": [
+  "Sherif Mahrousy",
+  "Mona Ezzat"
+ ],
+ "state": "between_rounds",
+ "state_label": "Between rounds, on plan",
+ "present_on": "2026-12-15",
+ "round": {
+  "label": "Seed",
+  "target": 550000,
+  "currency": "USD",
+  "closed_on": "2025-11-12"
+ },
+ "kyv": {
+  "composite": 63,
+  "confidence": 0.66
+ },
+ "vital_signs": [
+  {
+   "id": "desirability",
+   "label": "Desirability",
+   "value": 67,
+   "confidence": 0.7
+  },
+  {
+   "id": "viability",
+   "label": "Viability",
+   "value": 60,
+   "confidence": 0.64
+  },
+  {
+   "id": "feasibility",
+   "label": "Feasibility",
+   "value": 66,
+   "confidence": 0.68
+  },
+  {
+   "id": "impact",
+   "label": "Impact",
+   "value": 59,
+   "confidence": 0.62
+  },
+  {
+   "id": "readiness",
+   "label": "Readiness",
+   "value": null,
+   "text": "Series A bar: 3 of 5 items"
+  },
+  {
+   "id": "runway",
+   "label": "Runway",
+   "value": null,
+   "text": "10 months, from connected accounting"
+  }
+ ],
+ "plan": "team",
+ "seniors": [
+  "build",
+  "investor_relations",
+  "market",
+  "presence"
+ ],
+ "home": {
+  "venture_context": "16 of 16 done",
+  "agents": 2,
+  "pipeline": "Between rounds; two holders",
+  "knowledge_base": 36,
+  "connectors": "Accounting connected",
+  "decisions": 0
+ },
+ "modules": [
+  {
+   "name": "Problem and market",
+   "status": "Done; refreshed after the reassessment"
+  },
+  {
+   "name": "Business model",
+   "status": "Done"
+  },
+  {
+   "name": "Validation",
+   "status": "Done, with real evidence"
+  },
+  {
+   "name": "Financial plan",
+   "status": "Done; live from accounting"
+  },
+  {
+   "name": "Brand",
+   "status": "Done"
+  },
+  {
+   "name": "Investment readiness",
+   "status": "Series A bar: 3 of 5"
+  }
+ ],
+ "knowledge": [
+  "Deck v6",
+  "Carrier contracts, nine",
+  "Quarterly reports to holders, four"
+ ],
+ "connectors": [
+  {
+   "name": "Accounting",
+   "status": "Connected, read only"
+  },
+  {
+   "name": "Email",
+   "status": "Draft only; sending asks first"
+  }
+ ],
+ "ir": {
+  "closed_on": "2025-11-12",
+  "milestones": [
+   "Terms agreed",
+   "Documents signed",
+   "Funds received",
+   "Receipt confirmed by the founders"
+  ],
+  "holdings": [
+   {
+    "on": "2025-11-12",
+    "event": "Instrument issued",
+    "holder": "Zemvora Seed Partners (fictional)",
+    "amount": 400000
+   },
+   {
+    "on": "2025-11-12",
+    "event": "Instrument issued",
+    "holder": "Lumarra Angels (fictional)",
+    "amount": 150000
+   }
+  ],
+  "recap": [
+   "Revenue on plan for the fourth quarter running",
+   "Two new carriers signed in Ismailia",
+   "Runway of ten months, read from connected accounting"
+  ],
+  "update": {
+   "title": "Quarterly report to holders, Q4",
+   "state": "released",
+   "released_on": "2026-12-05",
+   "sealed": true
+  },
+  "year_in_review": [
+   {
+    "on": "2025-11-12",
+    "what": "The seed round closed"
+   },
+   {
+    "on": "2026-04-20",
+    "what": "Ismailia added as a second hub"
+   },
+   {
+    "on": "2026-12-01",
+    "what": "Reassessed at 63, confidence 0.66"
+   }
+  ]
+ },
+ "reassessment": {
+  "on": "2026-12-01",
+  "note": "Re-scored after four quarters on plan",
+  "moved": [
+   {
+    "what": "Composite",
+    "from": 58,
+    "to": 63
+   },
+   {
+    "what": "Confidence",
+    "from": 0.6,
+    "to": 0.66
+   },
+   {
+    "what": "Viability",
+    "from": 54,
+    "to": 60
+   }
+  ],
+  "did_not_move": "Impact stays at 59: no new evidence on emissions saved"
+ },
+ "intelligence": [
+  {
+   "text": "Egypt's transport ministry consults on weight limits for regional trucks",
+   "source": "Official gazette summary (fictional)",
+   "on": "2026-12-09",
+   "why": "Sent to Build: a regulation"
+  },
+  {
+   "text": "A regional logistics platform raised a Series A",
+   "source": "Regional Venture Wire (fictional)",
+   "on": "2026-11-28",
+   "why": "Your market, for the Series A case"
+  }
+ ],
+ "presence": {
+  "page": "Routanza Freight: route planning for regional trucking",
+  "last_post": "Four quarters on plan, published 8 December 2026"
+ },
+ "briefings": [
+  {
+   "slot": "morning",
+   "on": "2026-12-15",
+   "items": [
+    {
+     "agent": "market",
+     "text": "The transport ministry consults on weight limits for regional trucks; sent to Build."
+    },
+    {
+     "agent": "build",
+     "text": "The financial model is up to date from accounting."
+    }
+   ]
+  },
+  {
+   "slot": "night",
+   "on": "2026-12-15",
+   "items": [
+    {
+     "agent": "investor_relations",
+     "text": "Nothing new since the morning from holders."
+    }
+   ],
+   "quiet": true
+  }
+ ],
+ "escalations": []
+}

@@ -30,8 +30,8 @@ Contact: hello@quidquo.com. Data Protection Officer: [name, once registered with
 
 | What | Why | Basis |
 |---|---|---|
-| Your work email, who you are (founder, programme, adviser, organisation or investor) and your venture's stage | To review your request for access to the closed beta and reply to you | [Your consent, given when you send the form, or another basis counsel confirms] |
-| Your name, venture name, sector, who referred you, and whether you will share real documents and join an interview | To choose a varied closed beta and arrange your interview | [As above] |
+| Your work email, who you are (founder, programme, adviser, organisation or investor) and your venture's stage | To review your request for access and reply to you | [Your consent, given when you send the form, or another basis counsel confirms] |
+| Your name, venture name, sector, who referred you, and whether you will share real documents and join an interview | To choose a varied first group and arrange your interview | [As above] |
 | The interview slot you book | To hold the interview | [As above] |
 | The emails we exchange | To follow up on your request | [As above] |
 | Which link brought you here | To know which channels work | [As above] |
@@ -51,7 +51,7 @@ Your request and your booking are stored in Egypt. Emails we send you pass throu
 
 ## How long we keep it
 
-We keep an access request for [12 months] after our last contact, then delete it, unless you join the closed beta. If you join, your account starts fresh and only what you confirm carries over. You can ask us to delete your request at any time.
+We keep an access request for [12 months] after our last contact, then delete it, unless you accept an invitation. If you do, your account starts fresh and only what you confirm carries over. You can ask us to delete your request at any time.
 
 ## Your rights
 
@@ -63,7 +63,7 @@ If you are not satisfied, you can complain to the Personal Data Protection Centr
 
 We email news only if you tick the box, and only once we hold the licence the law requires for it. Every message names QuidQuo as the sender, says it is news from us, and carries a free, one-click way to stop.
 
-## When you join the closed beta
+## When you accept an invitation
 
 Inside the product, a notice explains how the venture data you share is handled, and your design-partner agreement sets the terms. In short: your data is stored in Egypt; personal data in your documents is replaced with tokens in Egypt before any AI model sees it, and restored in Egypt; the AI models run in one fixed region under terms that forbid training on your data; and you can export or delete your data at any time.
 
@@ -93,7 +93,7 @@ Design partners see the real plan and price and complete a real checkout; a foun
 
 ## 4. Examples on this website
 
-Sanad, and every figure, name and document about it, is an illustrative example, not a real venture's data.
+Pharma Cold Chain Record, and every figure, name and document about it, is an illustrative example, not a real venture's data.
 
 ## 5. Your content
 
